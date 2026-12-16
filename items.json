@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T16:56:11+00:00",
+  "updated": "2026-12-16T22:05:46+00:00",
   "keywords": [
    "border",
    "ceasefire",
@@ -34,6 +34,269 @@
   ]
  },
  "items": [
+  {
+   "id": "ee5cd3c87fb33729",
+   "source": "Al Jazeera",
+   "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 21:04:10 +0000",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "eb6b36e81acb350b",
+   "source": "The Guardian",
+   "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+   "link": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+   "published": "Wed, 16 Dec 2026 20:48:09 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "f60684537abbcc68",
+   "source": "The Guardian",
+   "title": "Australian cyber-attacks: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+   "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "published": "Wed, 16 Dec 2026 21:44:22 GMT",
+   "matched": [
+    "conflict",
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "e3f940939fdf5e82",
+   "source": "The Guardian",
+   "title": "‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack",
+   "link": "https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack",
+   "published": "Wed, 16 Dec 2026 06:46:05 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "b3b62c33a921bc79",
+   "source": "The Guardian",
+   "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+   "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+   "published": "Wed, 16 Dec 2026 20:19:39 GMT",
+   "matched": [
+    "ceasefire",
+    "military",
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "170c7c3a378b5971",
+   "source": "The Guardian",
+   "title": "An abbreviated month-by-month timeline of Donald Trump’s very Trumpian 2026",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/trump-timeline-year",
+   "published": "Wed, 16 Dec 2026 19:52:10 GMT",
+   "matched": [
+    "war",
+    "conflict",
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "38a94514355a0d26",
+   "source": "The Guardian",
+   "title": "Congress urged to grill Musk over surge in hate speech on X after mosque attack",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/musk-anti-muslim-posts-x",
+   "published": "Wed, 16 Dec 2026 19:15:24 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "e555485c710ee7cf",
+   "source": "DW",
+   "title": "Ukraine wants to boost mobilization despite war fatigue",
+   "link": "https://www.dw.com/en/ukraine-wants-to-boost-mobilization-despite-war-fatigue/a-80245135?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 20:36:00 GMT",
+   "matched": [
+    "military",
+    "war"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "0a2f26f020349dd4",
+   "source": "DW",
+   "title": "Could US President Trump push for military intervention in Cuba?",
+   "link": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 17:22:00 GMT",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "c57c44dbad102b97",
+   "source": "DW",
+   "title": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+   "link": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 16:30:00 GMT",
+   "matched": [
+    "military",
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "5544a0870539c05f",
+   "source": "France 24",
+   "title": "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
+   "link": "https://www.france24.com/en/hybrid-war-we-have-to-have-consequences-that-matter-to-russia-former-cia-officer-says",
+   "published": "Wed, 16 Dec 2026 20:52:44 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "36ee42d5454a22e3",
+   "source": "France 24",
+   "title": "Did Trump really say he has 'no respect' for Emmanuel Macron at the G20?",
+   "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261216-did-trump-really-say-he-has-no-respect-for-emmanuel-macron-at-the-g20",
+   "published": "Wed, 16 Dec 2026 20:34:51 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "e22d904cbd0cf4ad",
+   "source": "France 24",
+   "title": "How to fight a hybrid war? What's the answer to Russian disinformation and sabotage?",
+   "link": "https://www.france24.com/en/tv-shows/the-debate/20261216-how-to-fight-a-hybrid-war-what-s-the-answer-to-russian-disinformation-and-sabotage",
+   "published": "Wed, 16 Dec 2026 19:28:22 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "375e468d34363b7c",
+   "source": "France 24",
+   "title": "Is Europe ready to fight a hybrid war?",
+   "link": "https://www.france24.com/en/video/20261216-is-europe-ready-to-fight-a-hybrid-war",
+   "published": "Wed, 16 Dec 2026 18:03:29 GMT",
+   "matched": [
+    "war",
+    "election"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "c92e524a61b7b0c5",
+   "source": "France 24",
+   "title": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
+   "link": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
+   "published": "Wed, 16 Dec 2026 17:19:06 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "3742b5585a41858b",
+   "source": "France 24",
+   "title": "\"We can never be complacent about the risk of interference in our elections\"",
+   "link": "https://www.france24.com/en/europe/20261216-we-can-never-be-complacent-about-the-risk-of-interference-in-our-elections",
+   "published": "Wed, 16 Dec 2026 17:18:24 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "81e19e8ab12dbc5f",
+   "source": "France 24",
+   "title": "\"There are a lot of attacks and disinformation against gender equality\"",
+   "link": "https://www.france24.com/en/europe/20261216-there-are-a-lot-of-attacks-and-disinformation-against-gender-equality",
+   "published": "Wed, 16 Dec 2026 16:45:47 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "abf474b84d4518c8",
+   "source": "France 24",
+   "title": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\"",
+   "link": "https://www.france24.com/en/europe/20261216-democracy-is-under-attack-both-from-outside-and-from-inside-the-eu-we-need-to-defend-it",
+   "published": "Wed, 16 Dec 2026 16:41:39 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "ab3066b6ef8b82da",
+   "source": "UN News",
+   "title": "Two Nepalese peacekeepers killed after Israeli military strikes UN position in the Golan",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169017",
+   "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "border",
+    "military"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "67000dbab5e7cf82",
+   "source": "UN News",
+   "title": "UN rights chief urges enforceable global rules as AI agents risk ‘covering their tracks’",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169016",
+   "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "protest"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "81088eb39cc9d24a",
+   "source": "UN News",
+   "title": "From AI to global conflicts, Guterres reflects on a ‘decade of extremes’",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169015",
+   "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war",
+    "conflict"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "b0bc938d9fa565f4",
+   "source": "UN News",
+   "title": "Security Council LIVE: How do we make peace last?",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169013",
+   "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
+  {
+   "id": "9db4b87f50d017a2",
+   "source": "UN News",
+   "title": "Ukraine: War and cold forced nearly 4 million to flee",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169012",
+   "published": "Wed, 16 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T22:05:46+00:00"
+  },
   {
    "id": "26c198d2b25344c0",
    "source": "BBC World",
