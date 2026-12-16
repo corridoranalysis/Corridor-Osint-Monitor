@@ -1,0 +1,969 @@
+{
+ "meta": {
+  "updated": "2026-12-16T13:45:00+00:00",
+  "keywords": [
+   "border",
+   "ceasefire",
+   "sanctions",
+   "missile",
+   "troops",
+   "military",
+   "war",
+   "conflict",
+   "airstrike",
+   "attack",
+   "nuclear",
+   "drone",
+   "hostage",
+   "refugee",
+   "humanitarian",
+   "coup",
+   "protest",
+   "election",
+   "treaty",
+   "summit"
+  ],
+  "sources": [
+   "BBC World",
+   "Al Jazeera",
+   "The Guardian",
+   "DW",
+   "France 24",
+   "UN News",
+   "NPR World"
+  ]
+ },
+ "items": [
+  {
+   "id": "751a9a2c623a52f9",
+   "source": "BBC World",
+   "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 10:02:36 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "2186d160e5c36550",
+   "source": "BBC World",
+   "title": "G20 exposes rifts between Trump and allies on Russia",
+   "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 01:44:27 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "35cdc5e19a42b6b1",
+   "source": "BBC World",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 13:16:43 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "293c17ada0fe1734",
+   "source": "BBC World",
+   "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 15 Dec 2026 21:32:38 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "55069ff24b617857",
+   "source": "BBC World",
+   "title": "Israel and EU's top diplomats promise to repair strained relations",
+   "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 15 Dec 2026 14:46:47 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "376a2a301006b058",
+   "source": "BBC World",
+   "title": "Venezuela pardons more than 1,000 people detained over political protests",
+   "link": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 15 Dec 2026 11:21:45 GMT",
+   "matched": [
+    "protest"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "53c0d85767b99638",
+   "source": "BBC World",
+   "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 15 Dec 2026 17:42:03 GMT",
+   "matched": [
+    "border"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a3c172be46a15101",
+   "source": "BBC World",
+   "title": "How India became the world's 'protest capital'",
+   "link": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 15 Dec 2026 00:31:52 GMT",
+   "matched": [
+    "protest"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "14951339487a180d",
+   "source": "Al Jazeera",
+   "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+   "link": "https://www.aljazeera.com/news/2026/12/16/modis-mega-diaspora-rallies-cause-backlash-over-conflict-of-interest?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 12:49:57 +0000",
+   "matched": [
+    "conflict"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "14ce425f32cedaaa",
+   "source": "Al Jazeera",
+   "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+   "link": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 10:01:50 +0000",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "ce73da09a509843c",
+   "source": "Al Jazeera",
+   "title": "Why have sanctions failed to make Iran and Russia back down?",
+   "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 09:43:27 +0000",
+   "matched": [
+    "sanctions"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "55e592b3aa05443c",
+   "source": "Al Jazeera",
+   "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+   "link": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 09:11:53 +0000",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "c5266713749ba880",
+   "source": "Al Jazeera",
+   "title": "Mapping the growing threats facing mosques across the US",
+   "link": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 08:56:33 +0000",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "3e87d7f85f288871",
+   "source": "The Guardian",
+   "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+   "link": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+   "published": "Mon, 14 Dec 2026 13:33:39 GMT",
+   "matched": [
+    "protest",
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "05d20490505b3db2",
+   "source": "The Guardian",
+   "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+   "link": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+   "published": "Mon, 14 Dec 2026 09:57:54 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "8d7896e056a154df",
+   "source": "The Guardian",
+   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+   "published": "Mon, 14 Dec 2026 05:00:27 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "1b8b5752478dc230",
+   "source": "The Guardian",
+   "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+   "link": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+   "published": "Wed, 16 Dec 2026 01:50:29 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "4f2db08f3fdf0260",
+   "source": "The Guardian",
+   "title": "Woolworths says online shopping won’t return until 2027 as court injunction granted over ‘potentially impacted data’",
+   "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+   "published": "Wed, 16 Dec 2026 11:02:10 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "6d41dc156fca3ef7",
+   "source": "The Guardian",
+   "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
+   "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+   "published": "Wed, 16 Dec 2026 06:22:27 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a66b5da8e2a0110f",
+   "source": "The Guardian",
+   "title": "Kunmanara (Betty) Muffler, renowned Indigenous artist, healer and activist, dies aged 82",
+   "link": "https://www.theguardian.com/artanddesign/2026/dec/16/kunmanara-betty-muffler-renowned-indigenous-artist-healer-and-activist-dies-aged-82",
+   "published": "Wed, 16 Dec 2026 01:36:31 GMT",
+   "matched": [
+    "nuclear"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "0c2dd9d2d3787ebf",
+   "source": "The Guardian",
+   "title": "Jailing of former People’s party minister puts Spain’s likely PM on back foot",
+   "link": "https://www.theguardian.com/world/2026/dec/16/jailing-of-former-peoples-party-minister-puts-spains-likely-pm-on-back-foot",
+   "published": "Wed, 16 Dec 2026 11:18:18 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "df7c9f8363d444be",
+   "source": "The Guardian",
+   "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
+   "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+   "published": "Wed, 16 Dec 2026 07:12:46 GMT",
+   "matched": [
+    "election",
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "7d355cb6eae89f9f",
+   "source": "The Guardian",
+   "title": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
+   "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
+   "published": "Wed, 16 Dec 2026 11:00:37 GMT",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "cf9e8ab7e2ccc131",
+   "source": "The Guardian",
+   "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
+   "published": "Tue, 15 Dec 2026 12:00:07 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "be6816bf432e3d30",
+   "source": "The Guardian",
+   "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+   "link": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+   "published": "Tue, 15 Dec 2026 06:00:12 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "4de42dd81dd3c1cd",
+   "source": "The Guardian",
+   "title": "Point-blank headshots and dead children: revelations from SAS Afghan killings inquiry so far",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far",
+   "published": "Wed, 16 Dec 2026 12:00:39 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "d64b287624dd481d",
+   "source": "The Guardian",
+   "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
+   "published": "Wed, 16 Dec 2026 12:52:22 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "b8ec26472682ec85",
+   "source": "DW",
+   "title": "Ukraine: US hails record prisoner swap as Russia's strikes continue",
+   "link": "https://www.dw.com/en/ukraine-us-hails-record-prisoner-swap-as-russia-s-strikes-continue/live-80238867?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 11:26:00 GMT",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "13368da1f8b80894",
+   "source": "DW",
+   "title": "Pakistan: 10 dead in Balochistan militant attack, army says",
+   "link": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 09:54:00 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "bdaf463f1306098e",
+   "source": "DW",
+   "title": "Israel's Eisenkot vows crackdown after attacks on Arab motorists",
+   "link": "https://www.dw.com/en/israel-s-eisenkot-vows-crackdown-after-attacks-on-arab-motorists/a-80236407?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 09:44:00 GMT",
+   "matched": [
+    "attack",
+    "protest"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "64622ba4adc9c535",
+   "source": "DW",
+   "title": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan",
+   "link": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 07:45:00 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "c6ce123e6c562472",
+   "source": "DW",
+   "title": "US: ICE agent who killed Alex Pretti charged with murder",
+   "link": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 05:47:00 GMT",
+   "matched": [
+    "border"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a3ea83a66a478ad9",
+   "source": "DW",
+   "title": "G20: No mention of Ukraine in final 'Doral Declaration'",
+   "link": "https://www.dw.com/en/g20-no-mention-of-ukraine-in-final-doral-declaration/live-80214236?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 15 Dec 2026 17:16:00 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "cd13ad577d5bccec",
+   "source": "DW",
+   "title": "EU sanctions bar Russia's flag and anthem at sports events",
+   "link": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 15 Dec 2026 10:52:00 GMT",
+   "matched": [
+    "sanctions"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "2aa3cdbc2d848bed",
+   "source": "DW",
+   "title": "Germany news: Anti-AfD protests take place nationwide",
+   "link": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 13 Dec 2026 08:27:00 GMT",
+   "matched": [
+    "protest",
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "c362c3c0633293fd",
+   "source": "DW",
+   "title": "Friedrich Merz has low expectations for Trump's G20 summit in Miami",
+   "link": "https://www.dw.com/en/friedrich-merz-has-low-expectations-for-trump-s-g20-summit-in-miami/a-80204695?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 13 Dec 2026 07:25:00 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "f5d0b651e15c1de8",
+   "source": "DW",
+   "title": "Ukrainian steel town in dire straits as Russia's war grinds on",
+   "link": "https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 13 Dec 2026 06:48:00 GMT",
+   "matched": [
+    "war",
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "5e80c3159955d518",
+   "source": "DW",
+   "title": "What LGBTQ+, migrant and disability communities fear under AfD",
+   "link": "https://www.dw.com/en/what-lgbtq-migrant-and-disability-communities-fear-under-afd/a-80198115?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sat, 12 Dec 2026 15:28:00 GMT",
+   "matched": [
+    "refugee"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "23eb79ff9f7bc798",
+   "source": "DW",
+   "title": "Nationalist gains in Germany and Spain embolden France's Le Pen and RN",
+   "link": "https://www.dw.com/en/nationalist-gains-in-germany-and-spain-embolden-france-s-le-pen-and-rn/a-80173387?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sat, 12 Dec 2026 08:17:00 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "c42a75346ba861aa",
+   "source": "DW",
+   "title": "New AfD state premier shakes Berlin's political establishment",
+   "link": "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Fri, 11 Dec 2026 15:56:00 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "bbbe877b39c8688e",
+   "source": "DW",
+   "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
+   "link": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Thu, 10 Dec 2026 05:46:00 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "42024b9f5a3b32aa",
+   "source": "DW",
+   "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+   "link": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 9 Dec 2026 15:04:00 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "8578f63b2d0db024",
+   "source": "DW",
+   "title": "G20 summit: Can it overcome growing geopolitical divisions?",
+   "link": "https://www.dw.com/en/g20-summit-can-it-overcome-growing-geopolitical-divisions/a-80174194?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 9 Dec 2026 11:26:00 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "358feb134922b020",
+   "source": "DW",
+   "title": "Serbia: Muted presidential race after a political earthquake",
+   "link": "https://www.dw.com/en/serbia-muted-presidential-race-after-a-political-earthquake/a-80167991?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 8 Dec 2026 14:36:00 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "edca0b10659368c1",
+   "source": "DW",
+   "title": "Ukraine updates: Zelenskyy, Finnish PM host civil defense summit",
+   "link": "https://www.dw.com/en/ukraine-updates-zelenskyy-finnish-pm-host-civil-defense-summit/live-80164143?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 8 Dec 2026 09:14:00 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "75b0c24db2b0804f",
+   "source": "DW",
+   "title": "Germany is desperately seeking its fighter jet of the future",
+   "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 6 Dec 2026 06:10:00 GMT",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "3a6c173b521f6ab2",
+   "source": "DW",
+   "title": "Gündogan, Götze and Özil lead push for player voice at FIFA",
+   "link": "https://www.dw.com/en/gündogan-götze-and-özil-lead-push-for-player-voice-at-fifa/a-80127172?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Thu, 3 Dec 2026 11:54:00 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "b487709bc9592ff1",
+   "source": "DW",
+   "title": "Poland's amber industry faces fight for survival after EU sanctions cut off Russian supplies",
+   "link": "https://www.dw.com/en/poland-s-amber-industry-faces-fight-for-survival-after-eu-sanctions-cut-off-russian-supplies/a-80001352?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Mon, 30 Nov 2026 12:35:00 GMT",
+   "matched": [
+    "sanctions"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "8720e5fc1e09106a",
+   "source": "DW",
+   "title": "Airline Norse Atlantic files for bankruptcy, succumbing to aviation fuel costs",
+   "link": "https://www.dw.com/en/airline-norse-atlantic-files-for-bankruptcy-succumbing-to-aviation-fuel-costs/a-80076728?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Fri, 27 Nov 2026 14:20:00 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "6ebde0b404d24e05",
+   "source": "DW",
+   "title": "What happens if a nuclear weapon explodes in space?",
+   "link": "https://www.dw.com/en/what-happens-if-a-nuclear-weapon-explodes-in-space/a-80025827?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 24 Nov 2026 08:34:00 GMT",
+   "matched": [
+    "nuclear"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "18781f3ecd2e7fa4",
+   "source": "DW",
+   "title": "COP31 climate talks end without consensus on how to fund vulnerable countries or move the world away from coal, oil and gas use",
+   "link": "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 22 Nov 2026 13:18:00 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "0f14b817ccc66d91",
+   "source": "DW",
+   "title": "COP31: No agreement on climate science, disinformation spreading",
+   "link": "https://www.dw.com/en/cop31-no-agreement-on-climate-science-disinformation-spreading/a-80004894?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Fri, 20 Nov 2026 20:34:00 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a7126110a4b4a44f",
+   "source": "DW",
+   "title": "No mention of fossil fuels in latest COP31 draft deal",
+   "link": "https://www.dw.com/en/no-mention-of-fossil-fuels-in-latest-cop31-draft-deal/a-79992394?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Thu, 19 Nov 2026 16:03:00 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "af468f2d1765342a",
+   "source": "France 24",
+   "title": "‘Nobody knew what to do’: From schools to essential services, Italy battles growing cyber-attacks",
+   "link": "https://www.france24.com/en/video/20261216-nobody-knew-what-to-do-from-schools-to-essential-services-italy-battles-growing-cyber-attacks",
+   "published": "Wed, 16 Dec 2026 13:24:31 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "d8b0e9002ade4a99",
+   "source": "France 24",
+   "title": "‘Political warfare’: Inside Russian ‘hybrid’ attacks in Europe",
+   "link": "https://www.france24.com/en/europe/20261216-political-warfare-inside-russian-hybrid-attacks-in-europe",
+   "published": "Wed, 16 Dec 2026 13:11:51 GMT",
+   "matched": [
+    "attack",
+    "drone"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "23fcedcd787ffba7",
+   "source": "France 24",
+   "title": "🔴 Macron hosts Zelensky at Ukraine anti-ballistic missile coalition meeting",
+   "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+   "published": "Wed, 16 Dec 2026 12:36:10 GMT",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "6414485198375cdd",
+   "source": "France 24",
+   "title": "Russian strikes Kyiv as Zelensky seeks air defence deal in Paris",
+   "link": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris",
+   "published": "Wed, 16 Dec 2026 12:01:03 GMT",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "02f08fd79a1455ac",
+   "source": "France 24",
+   "title": "Zelensky to discuss air defence project on Paris visit",
+   "link": "https://www.france24.com/en/video/20261216-zelensky-to-discuss-air-defence-project-on-paris-visit",
+   "published": "Wed, 16 Dec 2026 11:32:22 GMT",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "6c334a496539b92f",
+   "source": "France 24",
+   "title": "US-China trade tensions run high as tariff truce deadline looms",
+   "link": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms",
+   "published": "Wed, 16 Dec 2026 11:06:40 GMT",
+   "matched": [
+    "war",
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "b5604cd53d0a0677",
+   "source": "France 24",
+   "title": "Hundreds of thousands flee as fighting between Houthis and S Arabia intensifies",
+   "link": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
+   "published": "Wed, 16 Dec 2026 10:51:12 GMT",
+   "matched": [
+    "missile",
+    "attack",
+    "humanitarian"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "258ee00aa22b9fe0",
+   "source": "France 24",
+   "title": "Ukraine war absent from declaration as G20 talks wrap up",
+   "link": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up",
+   "published": "Wed, 16 Dec 2026 10:33:49 GMT",
+   "matched": [
+    "war",
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "08059fd766f8ba87",
+   "source": "France 24",
+   "title": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
+   "link": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
+   "published": "Wed, 16 Dec 2026 10:02:26 GMT",
+   "matched": [
+    "missile",
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "2596a9dccc6ffd50",
+   "source": "France 24",
+   "title": "Succession crisis? G20 leaders at odds over next UN chief",
+   "link": "https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief",
+   "published": "Wed, 16 Dec 2026 09:33:20 GMT",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a5d3fa81683d1ef9",
+   "source": "France 24",
+   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "link": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+   "published": "Wed, 16 Dec 2026 03:18:17 GMT",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "74b883f08ac20fd1",
+   "source": "UN News",
+   "title": "Cuba facing its ‘most difficult year’ in decades",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169010",
+   "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "sanctions"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "135e3a25ab16d8ae",
+   "source": "UN News",
+   "title": "Occupied Ukraine: Russia used schools to erode children’s identity, UN inquiry finds",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169007",
+   "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "621b8cdb9aee7b57",
+   "source": "UN News",
+   "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169006",
+   "published": "Tue, 15 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "conflict",
+    "election"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "8f21469eee8a250e",
+   "source": "UN News",
+   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+   "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "0dae9ced4e78e54f",
+   "source": "UN News",
+   "title": "World News in Brief: Ukraine war ‘waged against civilians’, DR Congo fighting disrupts health care, Afghanistan winter hardship",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169001",
+   "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "833b62c7f2354e71",
+   "source": "UN News",
+   "title": "Security Council LIVE: Ukraine under fire",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+   "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "attack",
+    "drone"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "7ae9c8727c1ef636",
+   "source": "UN News",
+   "title": "Serbia: UN official calls for investigation after deadly blast",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168995",
+   "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "fb38fcd8510a602e",
+   "source": "UN News",
+   "title": "Bringing war-torn Gaza’s historic Firas Market back to life",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168987",
+   "published": "Sat, 12 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "3f9fdac87208f379",
+   "source": "UN News",
+   "title": "‘The world can change’: Children take centre stage as UNICEF turns 80",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168992",
+   "published": "Fri, 11 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "fb2f0cdf528044ba",
+   "source": "UN News",
+   "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+   "published": "Fri, 11 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "attack",
+    "humanitarian"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a0c75272eb797c7a",
+   "source": "UN News",
+   "title": "Security Council LIVE: Syria’s fragile progress",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168990",
+   "published": "Fri, 11 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war",
+    "humanitarian"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "b3cfed40c2152945",
+   "source": "UN News",
+   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "published": "Fri, 11 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "269f970e20a3ff54",
+   "source": "UN News",
+   "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+   "published": "Thu, 10 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "war",
+    "attack",
+    "humanitarian"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "b50ff7230f2ad1f7",
+   "source": "UN News",
+   "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+   "published": "Thu, 10 Dec 2026 12:00:00 +0000",
+   "matched": [
+    "conflict"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "f670447966ddc493",
+   "source": "NPR World",
+   "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+   "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+   "published": "Wed, 16 Dec 2026 07:21:39 -0500",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "06fcf04ca7e7d9a9",
+   "source": "NPR World",
+   "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+   "published": "Wed, 16 Dec 2026 01:48:18 -0500",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "a4e201268fa11213",
+   "source": "NPR World",
+   "title": "Takeaways from the Trump-hosted G20 summit",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+   "published": "Tue, 15 Dec 2026 12:01:00 -0500",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "da3dbd5e7f9f000b",
+   "source": "NPR World",
+   "title": "G20 begins with notable absences. And, teen to be charged as adult in Liang killing",
+   "link": "https://www.npr.org/2026/12/15/g-s1-159259/up-first-newsletter-g20-james-comey-ten-commandments-liang-jiecai",
+   "published": "Tue, 15 Dec 2026 07:31:01 -0500",
+   "matched": [
+    "attack",
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  },
+  {
+   "id": "998d6a05c3b6c97b",
+   "source": "NPR World",
+   "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+   "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+   "published": "Tue, 15 Dec 2026 05:16:20 -0500",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T13:45:00+00:00"
+  }
+ ]
+}
