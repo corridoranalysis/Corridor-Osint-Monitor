@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T13:45:00+00:00",
+  "updated": "2026-12-16T16:56:11+00:00",
   "keywords": [
    "border",
    "ceasefire",
@@ -34,6 +34,334 @@
   ]
  },
  "items": [
+  {
+   "id": "26c198d2b25344c0",
+   "source": "BBC World",
+   "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 16:46:13 GMT",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "912a0daed4ad3a68",
+   "source": "BBC World",
+   "title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 07:38:40 GMT",
+   "matched": [
+    "sanctions"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "96e6a95e594d2b8a",
+   "source": "BBC World",
+   "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 16:02:12 GMT",
+   "matched": [
+    "attack",
+    "protest"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "d933257d418baec1",
+   "source": "BBC World",
+   "title": "US immigration agent charged with murder over Alex Pretti shooting",
+   "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+   "published": "Wed, 16 Dec 2026 00:07:01 GMT",
+   "matched": [
+    "border",
+    "protest"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "e968f3e9181a7284",
+   "source": "Al Jazeera",
+   "title": "Beyond politics: Viral moments from this year’s G20 summit",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 15:47:14 +0000",
+   "matched": [
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "0532dc63ea10d782",
+   "source": "Al Jazeera",
+   "title": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 15:42:52 +0000",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "eb2b672a55872a2f",
+   "source": "Al Jazeera",
+   "title": "Israeli fire hits UN post in Syria, UN sources say two killed",
+   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 14:53:16 +0000",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "590a5156599b9f0b",
+   "source": "Al Jazeera",
+   "title": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+   "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 14:16:44 +0000",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "8a237db1683e7e92",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 14:04:07 +0000",
+   "matched": [
+    "ceasefire",
+    "war"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "66130c59e5ef3a3e",
+   "source": "Al Jazeera",
+   "title": "What’s behind killings of state-linked Muslim leaders near Iran’s borders?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
+   "published": "Wed, 16 Dec 2026 13:09:47 +0000",
+   "matched": [
+    "border",
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "ed6f2b32baa820d2",
+   "source": "The Guardian",
+   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+   "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+   "published": "Wed, 16 Dec 2026 16:31:39 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "4a9e5bad9ac05723",
+   "source": "The Guardian",
+   "title": "Terrorist who plotted to behead soldier and attack royals jailed for 20 years",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/16/terrorist-plot-behead-soldier-attack-royal-family-sentence",
+   "published": "Wed, 16 Dec 2026 16:14:03 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "155eda4608727014",
+   "source": "The Guardian",
+   "title": "Four states sue US and Chinese AI giants in demand for safety oversight",
+   "link": "https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety",
+   "published": "Wed, 16 Dec 2026 15:25:57 GMT",
+   "matched": [
+    "nuclear"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "6aac7c7b4a9ed9cf",
+   "source": "DW",
+   "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
+   "link": "https://www.dw.com/en/un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 16:30:00 GMT",
+   "matched": [
+    "military"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "07e74dcd61134645",
+   "source": "DW",
+   "title": "Iran: How war and poverty are militarizing classrooms",
+   "link": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 16 Dec 2026 14:31:00 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "1a1ccaee5b078f6e",
+   "source": "France 24",
+   "title": "Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
+   "link": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers",
+   "published": "Wed, 16 Dec 2026 16:24:39 GMT",
+   "matched": [
+    "military",
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "f2eb1525bc053829",
+   "source": "France 24",
+   "title": "Hybrid warfare: What is it and who is being targeted?",
+   "link": "https://www.france24.com/en/video/20261216-hybrid-warfare-what-is-it-and-who-is-being-targeted",
+   "published": "Wed, 16 Dec 2026 15:58:47 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "a89fda6d1e06a19b",
+   "source": "France 24",
+   "title": "What is Europe's Freya missile system for Ukraine?",
+   "link": "https://www.france24.com/en/video/20261216-what-is-europe-s-freya-missile-system-for-ukraine",
+   "published": "Wed, 16 Dec 2026 15:49:21 GMT",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "56e6c8ee89c220e4",
+   "source": "France 24",
+   "title": "Le Pen awaits key court ruling ahead of French vote",
+   "link": "https://www.france24.com/en/video/20261216-le-pen-awaits-key-court-ruling-ahead-of-french-vote",
+   "published": "Wed, 16 Dec 2026 15:48:05 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "c571d78ef05313b0",
+   "source": "France 24",
+   "title": "Australian retailer Woolworths hit by huge cyber attack",
+   "link": "https://www.france24.com/en/video/20261216-australian-retailer-woolworths-hit-by-huge-cyber-attack",
+   "published": "Wed, 16 Dec 2026 15:25:37 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "59fe501e8805f02c",
+   "source": "France 24",
+   "title": "Hybrid attacks: How reliance on US systems makes Europe vulnerable",
+   "link": "https://www.france24.com/en/video/20261216-hybrid-attacks-how-reliance-on-us-systems-makes-europe-vulnerable",
+   "published": "Wed, 16 Dec 2026 15:23:47 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "31d9ba4497e09262",
+   "source": "France 24",
+   "title": "Romania on the front line against Russian hybrid warfare",
+   "link": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
+   "published": "Wed, 16 Dec 2026 15:10:45 GMT",
+   "matched": [
+    "border",
+    "troops",
+    "war",
+    "drone"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "c2412895452932fe",
+   "source": "France 24",
+   "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
+   "link": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
+   "published": "Wed, 16 Dec 2026 14:26:50 GMT",
+   "matched": [
+    "war"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "8ae110c4fc04d019",
+   "source": "France 24",
+   "title": "Le Pen seeks to overturn embezzlement conviction ahead of French presidential election",
+   "link": "https://www.france24.com/en/france/20261216-le-pen-seeks-to-overturn-embezzlement-conviction-ahead-of-french-presidential-election",
+   "published": "Wed, 16 Dec 2026 14:19:24 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "1040bc5403e93f9e",
+   "source": "France 24",
+   "title": "From crematoriums to fridges, hackers turn everyday machines into targets",
+   "link": "https://www.france24.com/en/europe/20261216-from-crematoriums-to-fridges-hackers-turn-everyday-machines-into-targets",
+   "published": "Wed, 16 Dec 2026 14:19:16 GMT",
+   "matched": [
+    "attack"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "79700b1ff76e7c39",
+   "source": "France 24",
+   "title": "France battles disinformation ahead of elections",
+   "link": "https://www.france24.com/en/video/20261216-france-battles-disinformation-ahead-of-elections",
+   "published": "Wed, 16 Dec 2026 14:12:47 GMT",
+   "matched": [
+    "election"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "be1d8572e79b909b",
+   "source": "France 24",
+   "title": "Trump says he believes Zelensky doesn't want deal as Ukraine war overshadows G20",
+   "link": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20",
+   "published": "Wed, 16 Dec 2026 14:07:09 GMT",
+   "matched": [
+    "war",
+    "summit"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "f7d4bdb573df2d73",
+   "source": "France 24",
+   "title": "Money and missiles on agenda as Zelensky heads to Paris",
+   "link": "https://www.france24.com/en/video/20261216-money-and-missiles-on-agenda-as-zelensky-heads-to-paris",
+   "published": "Wed, 16 Dec 2026 14:03:36 GMT",
+   "matched": [
+    "missile"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
+  {
+   "id": "ffcd13317601bcca",
+   "source": "NPR World",
+   "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+   "published": "Wed, 16 Dec 2026 08:58:16 -0500",
+   "matched": [
+    "border"
+   ],
+   "fetched_at": "2026-12-16T16:56:11+00:00"
+  },
   {
    "id": "751a9a2c623a52f9",
    "source": "BBC World",
