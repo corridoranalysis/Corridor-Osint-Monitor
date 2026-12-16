@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OSINT://monitor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { color-scheme: dark; --bg:#050a06; --card:#0b140d; --text:#c8f7d0; --muted:#6fa87a; --line:#16301b; --accent:#22c55e; --accent-text:#04120a; --tag:#0f2a15; --tag-text:#4ade80; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; line-height:1.45; }
+  .wrap { max-width:820px; margin:0 auto; padding:20px 16px 40px; }
+  h1 { font-size:18px; margin:0 0 4px; color:var(--accent); }
+  .cursor { display:inline-block; width:9px; height:1em; background:var(--accent); vertical-align:text-bottom; animation:blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity:0; } }
+  .updated { font-size:12px; color:var(--muted); }
+  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:14px 0; }
+  .stat { background:var(--card); border:1px solid var(--line); padding:10px 12px; }
+  .stat b { display:block; font-size:22px; color:var(--accent); }
+  .stat span { font-size:12px; color:var(--muted); }
+  .controls { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
+  input, select { padding:9px 11px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:14px; }
+  #q { flex:1; min-width:160px; }
+  .chip { display:inline-block; padding:3px 10px; margin:0 6px 6px 0; background:var(--card); border:1px solid var(--line); font-size:13px; cursor:pointer; user-select:none; }
+  .chip.on { background:var(--accent); border-color:var(--accent); color:var(--accent-text); }
+  #count { font-size:12px; color:var(--muted); margin:6px 0; }
+  .item { background:var(--card); border:1px solid var(--line); padding:12px 14px; margin-bottom:8px; }
+  .item a { color:var(--text); text-decoration:none; font-weight:600; }
+  .item a:hover { color:var(--accent); }
+  .meta { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px; font-size:12px; color:var(--muted); }
+  .tag { padding:1px 8px; background:var(--tag); color:var(--tag-text); }
+  .msg { text-align:center; color:var(--muted); padding:30px 0; }
+  #err { padding:8px 12px; border:1px solid #7f1d1d; color:#fca5a5; font-size:13px; margin:12px 0; }
+  footer { margin-top:24px; font-size:12px; color:var(--muted); text-align:center; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>&gt; osint-monitor --watch <span class="cursor"></span></h1>
+  <div class="updated">last new items: <span id="updated">…</span></div>
+  <div id="err" hidden>Could not load items.json. It may not exist yet. Run the workflow once from the Actions tab.</div>
+
+  <div class="stats">
+    <div class="stat"><b id="s-total">0</b><span>items tracked</span></div>
+    <div class="stat"><b id="s-sources">0</b><span>sources</span></div>
+    <div class="stat"><b id="s-kw">0</b><span>keywords</span></div>
+  </div>
+
+  <div class="controls">
+    <input id="q" placeholder="search headlines…" aria-label="Search headlines">
+    <select id="source" aria-label="Filter by source"><option value="">all sources</option></select>
+  </div>
+  <div id="chips"></div>
+  <div id="count"></div>
+  <div id="list"></div>
+  <footer>public RSS feeds · checked automatically every few minutes</footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let DATA = { items: [], meta: {} }, activeKw = null;
+
+function ago(iso) {
+  const m = Math.round((Date.now() - new Date(iso)) / 60000);
+  if (isNaN(m)) return "";
+  if (m < 60) return Math.max(m, 1) + "m ago";
+  if (m < 1440) return Math.round(m / 60) + "h ago";
+  return Math.round(m / 1440) + "d ago";
+}
+
+async function load() {
+  try {
+    const r = await fetch("items.json?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    DATA = await r.json();
+    $("err").hidden = true;
+  } catch (e) { $("err").hidden = false; return; }
+  const m = DATA.meta || {};
+  $("updated").textContent = m.updated ? new Date(m.updated).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "unknown";
+  $("s-total").textContent = DATA.items.length;
+  $("s-sources").textContent = (m.sources || []).length;
+  $("s-kw").textContent = (m.keywords || []).length;
+  const sel = $("source"), cur = sel.value;
+  sel.innerHTML = '<option value="">all sources</option>';
+  (m.sources || []).forEach(s => { const o = document.createElement("option"); o.value = o.textContent = s; sel.appendChild(o); });
+  sel.value = cur;
+  renderChips(); render();
+}
+
+function renderChips() {
+  const box = $("chips"); box.innerHTML = "";
+  ((DATA.meta || {}).keywords || []).forEach(k => {
+    const c = document.createElement("span");
+    c.className = "chip" + (k === activeKw ? " on" : "");
+    c.textContent = k;
+    c.onclick = () => { activeKw = activeKw === k ? null : k; renderChips(); render(); };
+    box.appendChild(c);
+  });
+}
+
+function render() {
+  const q = $("q").value.toLowerCase(), src = $("source").value;
+  const rows = DATA.items.filter(i =>
+    (!q || i.title.toLowerCase().includes(q)) &&
+    (!src || i.source === src) &&
+    (!activeKw || i.matched.includes(activeKw)));
+  $("count").textContent = rows.length + " result" + (rows.length === 1 ? "" : "s");
+  const list = $("list"); list.innerHTML = "";
+  if (!rows.length) { const e = document.createElement("div"); e.className = "msg"; e.textContent = "no matching items"; list.appendChild(e); return; }
+  rows.forEach(i => {
+    const d = document.createElement("div"); d.className = "item";
+    const a = document.createElement("a"); a.href = i.link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = i.title;
+    const m = document.createElement("div"); m.className = "meta";
+    const s = document.createElement("span"); s.textContent = "[" + i.source + "] " + ago(i.fetched_at);
+    m.appendChild(s);
+    i.matched.forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
+    d.append(a, m); list.appendChild(d);
+  });
+}
+
+$("q").addEventListener("input", render);
+$("source").addEventListener("change", render);
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
