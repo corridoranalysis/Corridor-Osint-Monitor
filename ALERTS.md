@@ -1,26 +1,42 @@
-# Telegram alerts (optional, free)
+# Alerts (email recommended, Telegram optional)
 
-You get a Telegram message when a new HIGH-priority story appears (coup, martial law, missile test, internet shutdown, and so on).
-Only stories published in the last 6 hours are sent, at most 8 per run. The first run never sends alerts, so you are not flooded with old news.
+When a new HIGH-priority story appears (coup attempt, martial law, missile test, internet shutdown, and so on),
+the monitor sends ONE email per run listing all new HIGH stories, with country, headline, source and link.
+Only stories published in the last 6 hours are included. The very first run never sends alerts.
 
-## Setup (about 5 minutes)
-1. In Telegram, open **@BotFather**, send `/newbot`, choose a name and a username ending in `bot`. BotFather replies with a **token**. Treat it like a password.
-2. Open your new bot and press **Start**. A bot cannot message you until you do this.
-3. Find your **chat ID**: message **@userinfobot**, which replies with your numeric ID.
-4. In your GitHub repo: **Settings -> Secrets and variables -> Actions -> New repository secret**. Create two secrets:
-   - `TELEGRAM_BOT_TOKEN` = the token from step 1
-   - `TELEGRAM_CHAT_ID` = the number from step 3
-5. Upload the new `update.yml` (it passes the secrets to the script) and `fetch.py`.
-6. **Actions -> Update feed -> Run workflow**, tick **"Also send a Telegram test message"**, run. You should get a test message within a minute.
+## Email setup with Gmail (about 5 minutes)
+Use a separate Gmail account just for sending (for example corridor.alerts@gmail.com), not your main one.
+1. Sign in to that Gmail account and open https://myaccount.google.com/security
+2. Turn on **2-Step Verification** (required for app passwords).
+3. Open https://myaccount.google.com/apppasswords, name it "OSINT monitor", click Create.
+   Google shows a 16-character password. Copy it WITHOUT the spaces.
+4. In your GitHub repo: **Settings -> Secrets and variables -> Actions -> Repository secrets -> New repository secret**.
+   Create these:
+   - `SMTP_USER` = the sender Gmail address
+   - `SMTP_PASSWORD` = the 16-character app password
+   - `ALERT_EMAIL_TO` = where alerts go (your own address; several allowed, separated by commas). Optional: if missing, alerts go to SMTP_USER.
+5. Make sure `fetch.py` and `.github/workflows/update.yml` are the latest versions.
+6. **Actions -> Update feed -> Run workflow**, tick "Also send a test alert", run.
+   The step "Test alert" should print `Email test: sent`. Check Inbox and Spam.
+
+## Other email providers (optional secrets)
+`SMTP_HOST` and `SMTP_PORT` default to Gmail (smtp.gmail.com, 465). For another provider set both secrets,
+for example Brevo: host `smtp-relay.brevo.com`, port `587`, and use that service's SMTP login and key as SMTP_USER / SMTP_PASSWORD.
+Port 465 uses SSL; any other port uses STARTTLS.
 
 ## Choosing what you get
 In `fetch.py`, near `ALERT_COUNTRIES`:
-- `ALERT_COUNTRIES = []` alerts on every HIGH story.
-- `ALERT_COUNTRIES = ["Pakistan", "India", "Afghanistan"]` alerts only for HIGH stories that mention those countries.
-- `ALERT_MAX_AGE_H` and `ALERT_MAX_PER_RUN` control freshness and volume.
+- `ALERT_COUNTRIES = []` means every HIGH story.
+- `ALERT_COUNTRIES = ["Pakistan", "India", "Afghanistan"]` means only HIGH stories mentioning those countries.
+- `ALERT_MAX_AGE_H` (freshness) and `ALERT_MAX_PER_RUN` (stories per email) can be changed too.
 Which phrases count as HIGH is set in the `HIGH` list in `fetch.py`.
 
+## Telegram (optional extra)
+Create a bot with @BotFather, press Start on it, get your numeric ID from @userinfobot, and save secrets
+`TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`. Works alongside email.
+
 ## Good to know
-- Alerts arrive after the next scheduled run, usually 15 to 45 minutes after the story is published.
-- Never put the token in a file in the repo. If it leaks, send `/revoke` to BotFather to get a new one, and update the GitHub secret.
-- No secrets set means alerts are skipped silently; the site still works.
+- Alerts arrive after the next scheduled run, usually 15 to 45 minutes after publication.
+- Credentials live only in GitHub Secrets. Never put them in a file in the repo.
+- With no secrets set, alerts are skipped and the site still works.
+- Emails are automatic keyword matches from public feeds and are not verified.

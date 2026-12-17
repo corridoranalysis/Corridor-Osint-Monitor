@@ -3,17 +3,21 @@ Global OSINT news collector. Reads public RSS/Atom feeds in parallel, keeps
 items that match the THEMES phrases, and writes items.json for the static site.
 Standard library only.   Run locally:  python fetch.py
 """
+import gzip
 import hashlib
 import html
 import json
 import os
 import re
+import smtplib
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from email.message import EmailMessage
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -151,6 +155,42 @@ FEEDS = [
     ("Australia & NZ", "Guardian Australia", "https://www.theguardian.com/australia-news/rss"),
     ("Australia & NZ", "RNZ National", "https://www.rnz.co.nz/rss/national.xml"),
 ]
+
+# Home country of each outlet. A country's own media count half when scoring it, and only
+# outside outlets count as independent confirmation. Outlets that cover a whole region
+# (UN News, Euronews, Middle East Eye, ...) are left out on purpose.
+SOURCE_HOME = {
+    "BBC World": "United Kingdom", "Al Jazeera": "Qatar", "The Guardian": "United Kingdom",
+    "DW": "Germany", "France 24": "France", "NPR World": "United States",
+    "CBC World": "Canada", "PBS NewsHour": "United States", "Mexico News Daily": "Mexico",
+    "Global News Canada": "Canada", "Tico Times": "Costa Rica", "Newsroom Panama": "Panama",
+    "Jamaica Gleaner": "Jamaica", "Jamaica Observer": "Jamaica", "Stabroek News": "Guyana",
+    "Haitian Times": "Haiti", "Havana Times": "Cuba", "MercoPress": "Uruguay",
+    "Rio Times": "Brazil", "Buenos Aires Times": "Argentina", "Colombia Reports": "Colombia",
+    "Kyiv Independent": "Ukraine", "Notes from Poland": "Poland", "Brussels Times": "Belgium",
+    "TheJournal.ie": "Ireland", "Premium Times": "Nigeria", "Guardian Nigeria": "Nigeria",
+    "TheCable": "Nigeria", "Capital FM Kenya": "Kenya", "MyJoyOnline": "Ghana",
+    "Addis Standard": "Ethiopia", "Nile Post": "Uganda", "Sudan Tribune": "Sudan",
+    "Mail & Guardian": "South Africa", "Daily Maverick": "South Africa", "News24": "South Africa",
+    "NewZimbabwe": "Zimbabwe", "Club of Mozambique": "Mozambique", "The Namibian": "Namibia",
+    "Lusaka Times": "Zambia", "Times of Israel": "Israel", "Jerusalem Post": "Israel",
+    "Arab News": "Saudi Arabia", "Asharq Al-Awsat": "Saudi Arabia", "Egypt Independent": "Egypt",
+    "Morocco World News": "Morocco", "The National (UAE)": "United Arab Emirates",
+    "L'Orient Today": "Lebanon", "Dawn": "Pakistan", "Express Tribune": "Pakistan",
+    "The Hindu": "India", "Hindustan Times": "India", "Indian Express": "India",
+    "Daily Star Bangladesh": "Bangladesh", "Kathmandu Post": "Nepal",
+    "Pajhwok Afghan News": "Afghanistan", "Ariana News": "Afghanistan", "TOLOnews": "Afghanistan",
+    "EconomyNext (Sri Lanka)": "Sri Lanka", "Straits Times": "Singapore", "CNA": "Singapore",
+    "Antara": "Indonesia", "Bangkok Post": "Thailand", "Rappler": "Philippines",
+    "VnExpress International": "Vietnam", "The Irrawaddy": "Myanmar", "Mizzima": "Myanmar",
+    "Khmer Times": "Cambodia", "SCMP Asia": "Hong Kong", "Japan Times": "Japan",
+    "Yonhap": "South Korea", "Korea Herald": "South Korea", "Taipei Times": "Taiwan",
+    "Focus Taiwan": "Taiwan", "Hong Kong Free Press": "Hong Kong", "Nikkei Asia": "Japan",
+    "NHK World": "Japan", "The Astana Times": "Kazakhstan", "The Moscow Times": "Russia",
+    "Meduza": "Russia", "Civil.ge": "Georgia", "Hurriyet Daily News": "Turkey",
+    "PNG Post-Courier": "Papua New Guinea", "ABC News Australia": "Australia",
+    "SBS News": "Australia", "Guardian Australia": "Australia", "RNZ National": "New Zealand",
+}
 # Each theme holds phrases. A phrase is either a string or a tuple of wording
 # variants (the first one is the label shown on the site).
 # Matching ignores case, hyphens and punctuation, and allows simple plurals.
@@ -419,10 +459,44 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 REGION_OF = {name: region for region, name, _ in FEEDS}
 
 
+CTRL_CHARS = re.compile(rb"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+
+
 def fetch_xml(url):
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-        return ET.fromstring(resp.read())
+    """Download and parse a feed. Retries once on transient errors (not on 401/403/404/410)."""
+    last = None
+    for _ in range(2):
+        try:
+            req = urllib.request.Request(url, headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5",
+                "Accept-Language": "en",
+            })
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                raw = resp.read()
+                if resp.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+            return ET.fromstring(CTRL_CHARS.sub(b"", raw).lstrip())
+        except urllib.error.HTTPError as e:
+            last = e
+            if e.code in (401, 403, 404, 410):
+                break
+        except Exception as e:
+            last = e
+    raise last
+
+
+def describe_error(e):
+    """Short human-readable reason a feed failed (shown on the site)."""
+    if isinstance(e, urllib.error.HTTPError):
+        return f"HTTP {e.code}"
+    if isinstance(e, ET.ParseError):
+        return "not a valid feed (blocked or moved?)"
+    if isinstance(e, urllib.error.URLError):
+        return "timeout" if "timed out" in str(getattr(e, "reason", "")) else "connection or DNS error"
+    if isinstance(e, TimeoutError) or "timed out" in str(e):
+        return "timeout"
+    return type(e).__name__
 
 
 def parse(root):
@@ -705,11 +779,49 @@ def make_item(region, source, it, hits, now, themes=(), high=False, countries=()
     }
 
 
-# ---- Telegram alerts (optional) ----
-# Needs two GitHub secrets: TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID. Without them, alerts are skipped.
+# ---- Alerts: email (recommended) and/or Telegram. Both optional. ----
+# Email needs GitHub secrets SMTP_USER and SMTP_PASSWORD (and ALERT_EMAIL_TO to send somewhere else).
+# Without any secrets, alerts are skipped and the site still works.
 ALERT_COUNTRIES = []     # e.g. ["Pakistan", "India"]; empty = alert on every HIGH story
 ALERT_MAX_AGE_H = 6      # ignore stories published longer ago than this
-ALERT_MAX_PER_RUN = 8    # avoid flooding your phone
+ALERT_MAX_PER_RUN = 15   # stories listed in one email
+TELEGRAM_MAX = 8         # separate Telegram messages per run
+DASHBOARD_URL = "https://corridoranalysis.github.io/Corridor-Osint-Monitor/"
+
+
+def email_configured():
+    return bool(os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD"))
+
+
+def telegram_configured():
+    return bool(os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID"))
+
+
+def send_email(subject, body):
+    user = os.environ.get("SMTP_USER")
+    password = os.environ.get("SMTP_PASSWORD")
+    if not (user and password):
+        return False
+    to = [a.strip() for a in (os.environ.get("ALERT_EMAIL_TO") or user).split(",") if a.strip()]
+    host = os.environ.get("SMTP_HOST") or "smtp.gmail.com"
+    port = int(os.environ.get("SMTP_PORT") or 465)
+    msg = EmailMessage()
+    msg["From"], msg["To"], msg["Subject"] = user, ", ".join(to), subject
+    msg.set_content(body)
+    try:
+        if port == 465:
+            with smtplib.SMTP_SSL(host, port, timeout=20) as s:
+                s.login(user, password)
+                s.send_message(msg)
+        else:
+            with smtplib.SMTP(host, port, timeout=20) as s:
+                s.starttls()
+                s.login(user, password)
+                s.send_message(msg)
+        return True
+    except Exception as e:
+        print(f"[!] Email send failed: {type(e).__name__}")   # type only, never the credentials
+        return False
 
 
 def send_telegram(text):
@@ -724,15 +836,20 @@ def send_telegram(text):
         urllib.request.urlopen(req, timeout=15).read()
         return True
     except Exception as e:
-        print(f"[!] Telegram send failed: {type(e).__name__}")   # never print the URL: it holds the token
+        print(f"[!] Telegram send failed: {type(e).__name__}")   # the URL holds the token: never print it
         return False
+
+
+def _format_item(it):
+    where = ", ".join(it["countries"]) if it.get("countries") else it["region"]
+    return f"HIGH | {where}\n{it['title']}\n[{it['source']}] {', '.join(it['matched'][:3])}\n{it['link']}"
 
 
 def send_alerts(new_high):
     if not new_high:
         return
-    if not (os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
-        print(f"[i] {len(new_high)} new HIGH item(s); Telegram not configured, no alerts sent")
+    if not (email_configured() or telegram_configured()):
+        print(f"[i] {len(new_high)} new HIGH item(s); no alert channel configured, nothing sent")
         return
     cutoff = datetime.now(timezone.utc) - timedelta(hours=ALERT_MAX_AGE_H)
     todo = []
@@ -746,14 +863,42 @@ def send_alerts(new_high):
         if ALERT_COUNTRIES and not set(ALERT_COUNTRIES) & set(it.get("countries", [])):
             continue
         todo.append(it)
-    sent = 0
-    for it in todo[:ALERT_MAX_PER_RUN]:
-        where = ", ".join(it["countries"]) if it.get("countries") else it["region"]
-        msg = f"\U0001F534 HIGH | {where}\n{it['title']}\n[{it['source']}] {', '.join(it['matched'][:3])}\n{it['link']}"
-        sent += send_telegram(msg)
-    if len(todo) > ALERT_MAX_PER_RUN:
-        send_telegram(f"+{len(todo) - ALERT_MAX_PER_RUN} more HIGH stories this run. Open the dashboard for the full list.")
-    print(f"Alerts: {sent} sent, {len(todo)} eligible")
+    if not todo:
+        print("Alerts: no eligible HIGH stories this run")
+        return
+    sent = []
+    if email_configured():
+        places = list(dict.fromkeys(c for it in todo for c in it.get("countries", [])))[:4]
+        subject = f"OSINT HIGH alert: {len(todo)} new" + (f" ({', '.join(places)})" if places else "")
+        body = "\n\n".join(_format_item(it) for it in todo[:ALERT_MAX_PER_RUN])
+        if len(todo) > ALERT_MAX_PER_RUN:
+            body += f"\n\n+{len(todo) - ALERT_MAX_PER_RUN} more HIGH stories on the dashboard."
+        body += f"\n\nDashboard: {DASHBOARD_URL}\nAutomatic keyword matches from public feeds, not verified."
+        if send_email(subject, body):
+            sent.append("email")
+    if telegram_configured():
+        ok = sum(send_telegram("\U0001F534 " + _format_item(it)) for it in todo[:TELEGRAM_MAX])
+        if ok:
+            sent.append(f"telegram x{ok}")
+    print(f"Alerts: {len(todo)} eligible, sent via: {', '.join(sent) or 'nothing (see errors above)'}")
+
+
+def test_alerts():
+    if not (email_configured() or telegram_configured()):
+        print("Alert test: no channel configured. Add SMTP_USER and SMTP_PASSWORD (email) or the Telegram secrets.")
+        sys.exit(1)
+    failed = False
+    if email_configured():
+        ok = send_email("OSINT monitor: test alert",
+                        f"Email alerts are working.\n\nDashboard: {DASHBOARD_URL}")
+        print("Email test:", "sent" if ok else "FAILED (check SMTP_USER, SMTP_PASSWORD, ALERT_EMAIL_TO)")
+        failed = failed or not ok
+    if telegram_configured():
+        ok = send_telegram("\u2705 OSINT monitor: Telegram alerts are working.")
+        print("Telegram test:", "sent" if ok else "FAILED (check the two Telegram secrets)")
+        failed = failed or not ok
+    if failed:
+        sys.exit(1)
 
 
 def fetch_one(feed):
@@ -761,7 +906,7 @@ def fetch_one(feed):
     try:
         return feed, list(parse(fetch_xml(url))), None
     except Exception as e:
-        return feed, None, str(e)[:100]
+        return feed, None, describe_error(e)
 
 
 def load_existing():
@@ -784,8 +929,7 @@ def load_existing():
 
 def main():
     if "--test-alert" in sys.argv:
-        ok = send_telegram("\u2705 OSINT monitor: Telegram alerts are working.")
-        print("Telegram test:", "sent" if ok else "FAILED (check the two secrets)")
+        test_alerts()
         return
     existing, old_meta = load_existing()
     first_run = not existing
@@ -796,7 +940,7 @@ def main():
         results = list(pool.map(fetch_one, FEEDS))
 
     for (region, source, _url), entries, err in results:
-        status[source] = {"region": region, "ok": err is None}
+        status[source] = {"region": region, "ok": err is None, **({"err": err} if err else {})}
         if err:
             failed.append(source)
             print(f"[!] {source}: {err}")
@@ -833,7 +977,7 @@ def main():
 
     if not first_run:        # the very first run would flood you with old stories
         send_alerts(new_high)
-    status_changed = status != old_meta.get("feed_status")
+    status_changed = status != old_meta.get("feed_status") or SOURCE_HOME != old_meta.get("source_home")
     if new_count or status_changed or not OUT.exists():
         items = sorted(existing.values(), key=lambda i: i.get("ts") or "", reverse=True)[:MAX_ITEMS]
         regions = list(dict.fromkeys(r for r, _, _ in FEEDS))
@@ -842,6 +986,7 @@ def main():
                 "updated": now, "schema": SCHEMA, "themes": list(THEMES),
                 "keyword_count": KEYWORD_COUNT, "regions": regions,
                 "sources": [n for _, n, _ in FEEDS], "feed_status": status,
+                "source_home": SOURCE_HOME,
             },
             "items": items,
         }

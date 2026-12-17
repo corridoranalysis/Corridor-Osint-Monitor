@@ -21,7 +21,9 @@ saves matches to `items.json`, and GitHub Pages serves `index.html`.
 7. Open `https://<username>.github.io/<repo>/` (the first Pages deploy can take a few minutes).
 
 ## Customize
-- Sources and keywords: top of `fetch.py` (`FEEDS`, `KEYWORDS`).
+- Keywords: the `THEMES` block in `fetch.py` (see `KEYWORDS.md` for the full list). Add phrases as `"my phrase"` or `("my phrase", "other wording")`. Add exclusions in `EXCLUDE`.
+- Sources: the `FEEDS` list in `fetch.py`. Each source is one line: `("Region", "Name", "feed URL")`. `SOURCES.md` lists them all.
+- After a run, the site shows how many sources responded and lists any that failed. Fix or delete those lines.
 - Colors: the `:root { ... }` block at the top of the CSS in `index.html`.
 - Schedule: the `cron` line in `update.yml` (`*/30 * * * *` = every 30 min; keep it 15 min or more).
 
@@ -34,3 +36,12 @@ saves matches to `items.json`, and GitHub Pages serves `index.html`.
 - Workflow fails when pushing: do step 5.
 - One feed fails: it is skipped and retried next run; check the Actions log for its error.
 - Updates stop after ~60 days of repo inactivity: re-enable the workflow in the Actions tab.
+
+## Country filter, threat score, alerts
+- Each story is tagged with the countries it mentions. The site has a country filter and a country threat panel (scored in your browser from the last 72 hours of stories).
+- Email (and optional Telegram) alerts for HIGH stories: see `ALERTS.md`.
+
+## Reading the threat panel
+- Bars are coloured by level (green Low, yellow Guarded, orange Elevated, red High, pink-red Severe). Arrows compare with 24 hours ago.
+- A country's own media count half and do not count as independent confirmation (`SOURCE_HOME` in `fetch.py`).
+- Sources that failed in the last run are listed on the site with the reason (HTTP 403, timeout, not a valid feed...).

@@ -5,7 +5,8 @@
 <title>OSINT://monitor</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
-  :root { color-scheme: dark; --bg:#050a06; --card:#0b140d; --text:#c8f7d0; --muted:#6fa87a; --line:#16301b; --accent:#22c55e; --accent-text:#04120a; --tag:#0f2a15; --tag-text:#4ade80; }
+  :root { color-scheme: dark; --bg:#05090c; --card:#0b1317; --text:#d4e7ee; --muted:#6f8f9c; --line:#16303a; --accent:#22d3ee; --accent-text:#031a20; --tag:#0c2b34; --tag-text:#67e8f9;
+    --lvl-low:#22c55e; --lvl-guarded:#eab308; --lvl-elevated:#f97316; --lvl-high:#ef4444; --lvl-severe:#ff2d6f; }
   body { margin:0; background:var(--bg); color:var(--text); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; line-height:1.45; }
   .wrap { max-width:860px; margin:0 auto; padding:20px 16px 40px; }
   h1 { font-size:18px; margin:0 0 4px; color:var(--accent); }
@@ -14,13 +15,15 @@
   .updated { font-size:12px; color:var(--muted); }
   .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
   @media (max-width:560px) { .stats { grid-template-columns:repeat(2,1fr); } }
-  .trow { display:grid; grid-template-columns:110px 1fr 230px; gap:8px; align-items:center; padding:3px 0; cursor:pointer; font-size:12px; }
+  .trow { display:grid; grid-template-columns:110px 1fr 280px; gap:8px; align-items:center; padding:3px 0; cursor:pointer; font-size:12px; }
   .trow:hover .tname { color:var(--accent); }
   .tbar { height:8px; background:var(--line); }
-  .tbar i { display:block; height:100%; background:var(--accent); }
+  .tbar i { display:block; height:100%; }
   @media (max-width:560px) { .trow { grid-template-columns:100px 1fr; } .tval { grid-column:1 / -1; } }
   .ctag { background:transparent; border:1px solid var(--line); color:var(--text); cursor:pointer; }
   .note { margin-top:8px; line-height:1.5; }
+  .linkbtn { background:none; border:none; color:var(--accent); padding:6px 0; cursor:pointer; font:inherit; font-size:12px; }
+  .ttrend { white-space:nowrap; }
   .stat { background:var(--card); border:1px solid var(--line); padding:10px 12px; }
   .stat b { display:block; font-size:22px; color:var(--accent); }
   .stat span { font-size:12px; color:var(--muted); }
@@ -36,7 +39,7 @@
   .item a:hover { color:var(--accent); }
   .meta { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px; font-size:12px; color:var(--muted); }
   .tag { padding:1px 8px; background:var(--tag); color:var(--tag-text); }
-  .tag.hi { background:var(--accent); color:var(--accent-text); font-weight:700; }
+  .tag.hi { background:var(--lvl-high); color:#fff; font-weight:700; }
   .msg { text-align:center; color:var(--muted); padding:30px 0; }
   #more { display:block; margin:14px auto; }
   #err { padding:8px 12px; border:1px solid #7f1d1d; color:#fca5a5; font-size:13px; margin:12px 0; }
@@ -50,6 +53,7 @@
 <div class="wrap">
   <h1>&gt; osint-monitor --watch <span class="cursor"></span></h1>
   <div class="updated">last update: <span id="updated">…</span></div>
+  <div class="updated" id="checked-row" hidden>last checked: <span id="checked"></span></div>
   <div id="err" hidden>Could not load items.json. It may not exist yet. Run the workflow once from the Actions tab.</div>
 
   <div class="stats">
@@ -61,7 +65,7 @@
   <details id="health" hidden><summary id="hsum"></summary><div id="hlist"></div></details>
   <details id="threat" open><summary>country threat levels (last 72 hours, click a country to filter)</summary>
     <div id="tlist"></div>
-    <div class="note">How the score works: each story from the last 72 hours counts by its theme (armed conflict and weapons count most), doubles if it is HIGH priority, and fades with a 24-hour half-life. A country scores higher when more independent sources report on it. The global figure is the average of the ten highest country scores. Scores run 0 to 100: Low, Guarded, Elevated, High, Severe. This measures recent news volume and severity from the monitored sources. It is not a prediction and not an assessment of real-world risk.</div>
+    <div class="note">How the score works: each story from the last 72 hours counts by its theme (armed conflict and weapons count most), doubles if it is HIGH priority, and fades with a 24-hour half-life. Stories an outlet publishes about its own country count half, and only outside outlets count as independent confirmation. The global figure is the average of the ten highest country scores. Arrows compare with 24 hours ago (they appear once a day of history is stored). Scores run 0 to 100: Low, Guarded, Elevated, High, Severe. This measures recent news volume and severity from the monitored sources. It is not a prediction and not an assessment of real-world risk.</div>
   </details>
 
   <div class="controls">
@@ -118,13 +122,13 @@ async function load() {
   if (bad.length) {
     $("hsum").textContent = bad.length + " source(s) unreachable in the last run";
     const box = $("hlist"); box.innerHTML = "";
-    bad.forEach(n => { const d = document.createElement("div"); d.textContent = n + " (" + status[n].region + ")"; box.appendChild(d); });
+    bad.forEach(n => { const d = document.createElement("div"); d.textContent = n + " (" + status[n].region + ")" + (status[n].err ? " — " + status[n].err : ""); box.appendChild(d); });
   }
   const rsel = $("region"), rcur = rsel.value;
   rsel.innerHTML = '<option value="">all regions</option>';
   (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
   rsel.value = rcur;
-  fillSources(); updateCountries(); renderThreat(); renderChips(); render();
+  fillSources(); updateCountries(); renderThreat(); renderChips(); render(); loadLastCheck();
 }
 
 function renderChips() {
@@ -143,7 +147,7 @@ function renderChips() {
 const THEME_W = { "Security & conflict": 3, "Weapons & nuclear": 3, "Political": 2, "Maritime & chokepoints": 2,
   "Humanitarian & social": 2, "Cyber & information": 1.5, "Economic": 1.5, "Diplomatic & legal": 1.5,
   "Trade, energy & supply chain": 1, "Imagery & OSINT methods": 0.5 };
-const WINDOW_H = 72, HALF_LIFE_H = 24, K_COUNTRY = 60;   // K_COUNTRY: raise it if too many countries read 'Severe'
+const WINDOW_H = 72, HALF_LIFE_H = 24, K_COUNTRY = 60, HOME_DISCOUNT = 0.5, TREND_MIN = 5;   // K_COUNTRY: raise it if too many countries read 'Severe'
 
 function itemWeight(i, now) {
   const ws = (i.themes || []).map(t => THEME_W[t] || 1).sort((a, b) => b - a);
@@ -155,25 +159,37 @@ function itemWeight(i, now) {
   return w * Math.pow(0.5, age / HALF_LIFE_H);
 }
 
-function computeThreat(items, now) {
-  now = now || Date.now();
+function computeThreat(items, now, home) {
+  now = now || Date.now(); home = home || {};
   const by = {};
   items.forEach(i => {
     const w = itemWeight(i, now); if (!w) return;
     (i.countries || []).forEach(c => {
-      const o = by[c] || (by[c] = { raw: 0, n: 0, hi: 0, src: new Set() });
-      o.raw += w; o.n++; if (i.high) o.hi++; o.src.add(i.source);
+      const o = by[c] || (by[c] = { raw: 0, n: 0, hi: 0, foreign: new Set(), local: new Set() });
+      const local = home[i.source] === c;          // outlet reporting on its own country
+      o.raw += local ? w * HOME_DISCOUNT : w;
+      o.n++; if (i.high) o.hi++;
+      (local ? o.local : o.foreign).add(i.source);
     });
   });
   Object.values(by).forEach(o => {
-    o.raw *= 1 + 0.15 * Math.min(o.src.size - 1, 5);
+    o.raw *= 1 + 0.15 * Math.min(Math.max(o.foreign.size - 1, 0), 5);   // only outside outlets confirm
     o.score = Math.round(100 * (1 - Math.exp(-o.raw / K_COUNTRY)));
   });
   const top = Object.values(by).map(o => o.score).sort((a, b) => b - a).slice(0, 10);
   return { by, global: Math.round(top.reduce((a, b) => a + b, 0) / 10) };
 }
 
+// the same scores as they stood 24 hours ago, for the trend arrows
+function computeThreatPrev(items, now, home) {
+  const then = (now || Date.now()) - 864e5;
+  return computeThreat(items.filter(i => new Date(i.ts || i.fetched_at) <= then), then, home);
+}
+
 function threatLevel(s) { return s < 20 ? "Low" : s < 40 ? "Guarded" : s < 60 ? "Elevated" : s < 80 ? "High" : "Severe"; }
+function levelColor(s) {
+  return s < 20 ? "var(--lvl-low)" : s < 40 ? "var(--lvl-guarded)" : s < 60 ? "var(--lvl-elevated)" : s < 80 ? "var(--lvl-high)" : "var(--lvl-severe)";
+}
 // SCORE-END
 
 function updateCountries() {
@@ -187,23 +203,62 @@ function updateCountries() {
   sel.value = counts[cur] ? cur : "";
 }
 
+let showAllCountries = false;
 function renderThreat() {
-  const t = computeThreat(DATA.items);
+  const now = Date.now(), home = (DATA.meta || {}).source_home || {};
+  const t = computeThreat(DATA.items, now, home), p = computeThreatPrev(DATA.items, now, home);
+  const hasHist = Object.keys(p.by).length > 0;      // trends need about a day of stored stories
+  const gd = t.global - p.global;
   $("s-threat").textContent = t.global;
-  $("s-threat-l").textContent = "global threat · " + threatLevel(t.global);
-  const rows = Object.entries(t.by).sort((a, b) => b[1].score - a[1].score).slice(0, 10);
+  $("s-threat").style.color = levelColor(t.global);
+  $("s-threat-l").textContent = "global threat · " + threatLevel(t.global) + (hasHist && gd >= TREND_MIN ? " ▲" : hasHist && gd <= -TREND_MIN ? " ▼" : "");
+  const all = Object.entries(t.by).sort((a, b) => b[1].score - a[1].score).slice(0, 10);
+  const rows = showAllCountries ? all : all.slice(0, 5);
   const box = $("tlist"); box.innerHTML = "";
   if (!rows.length) { box.textContent = "no scored stories in the last 72 hours"; return; }
   rows.forEach(([name, o]) => {
+    const prev = p.by[name], d = o.score - (prev ? prev.score : 0);
     const row = document.createElement("div"); row.className = "trow";
     row.onclick = () => { $("country").value = name; shown = PAGE; render(); window.scrollTo({ top: $("count").offsetTop - 20, behavior: "smooth" }); };
     const n = document.createElement("span"); n.className = "tname"; n.textContent = name;
     const bar = document.createElement("span"); bar.className = "tbar";
-    const fill = document.createElement("i"); fill.style.width = o.score + "%"; bar.appendChild(fill);
+    const fill = document.createElement("i"); fill.style.width = o.score + "%"; fill.style.background = levelColor(o.score); bar.appendChild(fill);
     const v = document.createElement("span"); v.className = "tval";
-    v.textContent = o.score + " " + threatLevel(o.score) + " · " + o.n + " stories" + (o.hi ? ", " + o.hi + " HIGH" : "");
+    const lv = document.createElement("b"); lv.textContent = o.score + " " + threatLevel(o.score); lv.style.color = levelColor(o.score);
+    const rest = document.createTextNode(" · " + o.n + " stories" + (o.hi ? ", " + o.hi + " HIGH" : "") + " ");
+    const tr = document.createElement("span"); tr.className = "ttrend";
+    if (hasHist) {
+      if (!prev) { tr.textContent = "▲ new"; tr.style.color = "var(--lvl-high)"; }
+      else if (d >= TREND_MIN) { tr.textContent = "▲ +" + d; tr.style.color = "var(--lvl-high)"; }
+      else if (d <= -TREND_MIN) { tr.textContent = "▼ " + d; tr.style.color = "var(--lvl-low)"; }
+      else { tr.textContent = "► steady"; tr.style.color = "var(--muted)"; }
+    }
+    v.append(lv, rest, tr);
     row.append(n, bar, v); box.appendChild(row);
   });
+  if (all.length > 5) {
+    const b = document.createElement("button"); b.className = "linkbtn";
+    b.textContent = showAllCountries ? "show top 5 ▴" : "show top 10 ▾";
+    b.onclick = () => { showAllCountries = !showAllCountries; renderThreat(); };
+    box.appendChild(b);
+  }
+}
+
+// When did the scheduled job last finish successfully? (GitHub's public API; hidden if unavailable)
+async function loadLastCheck() {
+  const host = location.hostname.match(/^([^.]+)\.github\.io$/), repo = location.pathname.split("/")[1];
+  if (!host || !repo) return;
+  try {
+    const r = await fetch("https://api.github.com/repos/" + host[1] + "/" + repo + "/actions/workflows/update.yml/runs?per_page=1&status=success");
+    if (!r.ok) return;
+    const run = ((await r.json()).workflow_runs || [])[0];
+    if (!run) return;
+    const mins = Math.round((Date.now() - new Date(run.updated_at)) / 60000);
+    $("checked").textContent = new Date(run.updated_at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", hourCycle: "h23" })
+      + " (" + ago(run.updated_at) + ")" + (mins > 120 ? " · schedule running late" : "");
+    $("checked-row").style.color = mins > 120 ? "var(--lvl-elevated)" : "";
+    $("checked-row").hidden = false;
+  } catch (e) { /* offline or rate-limited: leave the line hidden */ }
 }
 
 function render() {
