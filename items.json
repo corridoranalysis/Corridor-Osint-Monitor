@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T09:23:05+00:00",
+  "updated": "2026-12-17T14:37:45+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -203,11 +203,13 @@
    },
    "Newsroom Panama": {
     "region": "Central America",
-    "ok": false
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Jamaica Gleaner": {
     "region": "Caribbean",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "Jamaica Observer": {
     "region": "Caribbean",
@@ -215,7 +217,8 @@
    },
    "Stabroek News": {
     "region": "Caribbean",
-    "ok": false
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -243,7 +246,7 @@
    },
    "Colombia Reports": {
     "region": "South America",
-    "ok": false
+    "ok": true
    },
    "InSight Crime": {
     "region": "Latin America",
@@ -251,7 +254,8 @@
    },
    "Americas Quarterly": {
     "region": "Latin America",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Latin America Reports": {
     "region": "Latin America",
@@ -279,7 +283,8 @@
    },
    "Brussels Times": {
     "region": "Europe",
-    "ok": false
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
    },
    "TheJournal.ie": {
     "region": "Europe",
@@ -299,11 +304,13 @@
    },
    "Guardian Nigeria": {
     "region": "Sub-Saharan Africa",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "TheCable": {
     "region": "Sub-Saharan Africa",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Capital FM Kenya": {
     "region": "Sub-Saharan Africa",
@@ -315,7 +322,8 @@
    },
    "Addis Standard": {
     "region": "Sub-Saharan Africa",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Nile Post": {
     "region": "Sub-Saharan Africa",
@@ -323,11 +331,13 @@
    },
    "Sudan Tribune": {
     "region": "Sub-Saharan Africa",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Mail & Guardian": {
     "region": "Southern Africa",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "Daily Maverick": {
     "region": "Southern Africa",
@@ -335,11 +345,13 @@
    },
    "News24": {
     "region": "Southern Africa",
-    "ok": false
+    "ok": false,
+    "err": "connection or DNS error"
    },
    "NewZimbabwe": {
     "region": "Southern Africa",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -359,7 +371,8 @@
    },
    "Times of Israel": {
     "region": "MENA",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Jerusalem Post": {
     "region": "MENA",
@@ -367,11 +380,12 @@
    },
    "Arab News": {
     "region": "MENA",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "The New Arab": {
     "region": "MENA",
-    "ok": false
+    "ok": true
    },
    "Al-Monitor": {
     "region": "MENA",
@@ -387,15 +401,18 @@
    },
    "Morocco World News": {
     "region": "MENA",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "The National (UAE)": {
     "region": "MENA",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "L'Orient Today": {
     "region": "MENA",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "Dawn": {
     "region": "South Asia",
@@ -415,7 +432,8 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -423,15 +441,16 @@
    },
    "Kathmandu Post": {
     "region": "South Asia",
-    "ok": false
+    "ok": true
    },
    "Pajhwok Afghan News": {
     "region": "South Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 410"
    },
    "Ariana News": {
     "region": "South Asia",
-    "ok": false
+    "ok": true
    },
    "TOLOnews": {
     "region": "South Asia",
@@ -439,11 +458,13 @@
    },
    "Kuensel (Bhutan)": {
     "region": "South Asia",
-    "ok": false
+    "ok": false,
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -475,11 +496,13 @@
    },
    "Mizzima": {
     "region": "Southeast Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Khmer Times": {
     "region": "Southeast Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 403"
    },
    "SCMP Asia": {
     "region": "East Asia",
@@ -495,7 +518,8 @@
    },
    "Korea Herald": {
     "region": "East Asia",
-    "ok": false
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Taipei Times": {
     "region": "East Asia",
@@ -503,7 +527,8 @@
    },
    "Focus Taiwan": {
     "region": "East Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "Hong Kong Free Press": {
     "region": "East Asia",
@@ -515,7 +540,8 @@
    },
    "NHK World": {
     "region": "East Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "The Diplomat": {
     "region": "Asia-Pacific",
@@ -523,7 +549,8 @@
    },
    "Eurasianet": {
     "region": "Central Asia",
-    "ok": false
+    "ok": false,
+    "err": "HTTP 404"
    },
    "The Astana Times": {
     "region": "Central Asia",
@@ -559,7 +586,8 @@
    },
    "Fiji Times": {
     "region": "Pacific",
-    "ok": false
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
    },
    "PNG Post-Courier": {
     "region": "Pacific",
@@ -585,9 +613,1195 @@
     "region": "Australia & NZ",
     "ok": true
    }
+  },
+  "source_home": {
+   "BBC World": "United Kingdom",
+   "Al Jazeera": "Qatar",
+   "The Guardian": "United Kingdom",
+   "DW": "Germany",
+   "France 24": "France",
+   "NPR World": "United States",
+   "CBC World": "Canada",
+   "PBS NewsHour": "United States",
+   "Mexico News Daily": "Mexico",
+   "Global News Canada": "Canada",
+   "Tico Times": "Costa Rica",
+   "Newsroom Panama": "Panama",
+   "Jamaica Gleaner": "Jamaica",
+   "Jamaica Observer": "Jamaica",
+   "Stabroek News": "Guyana",
+   "Haitian Times": "Haiti",
+   "Havana Times": "Cuba",
+   "MercoPress": "Uruguay",
+   "Rio Times": "Brazil",
+   "Buenos Aires Times": "Argentina",
+   "Colombia Reports": "Colombia",
+   "Kyiv Independent": "Ukraine",
+   "Notes from Poland": "Poland",
+   "Brussels Times": "Belgium",
+   "TheJournal.ie": "Ireland",
+   "Premium Times": "Nigeria",
+   "Guardian Nigeria": "Nigeria",
+   "TheCable": "Nigeria",
+   "Capital FM Kenya": "Kenya",
+   "MyJoyOnline": "Ghana",
+   "Addis Standard": "Ethiopia",
+   "Nile Post": "Uganda",
+   "Sudan Tribune": "Sudan",
+   "Mail & Guardian": "South Africa",
+   "Daily Maverick": "South Africa",
+   "News24": "South Africa",
+   "NewZimbabwe": "Zimbabwe",
+   "Club of Mozambique": "Mozambique",
+   "The Namibian": "Namibia",
+   "Lusaka Times": "Zambia",
+   "Times of Israel": "Israel",
+   "Jerusalem Post": "Israel",
+   "Arab News": "Saudi Arabia",
+   "Asharq Al-Awsat": "Saudi Arabia",
+   "Egypt Independent": "Egypt",
+   "Morocco World News": "Morocco",
+   "The National (UAE)": "United Arab Emirates",
+   "L'Orient Today": "Lebanon",
+   "Dawn": "Pakistan",
+   "Express Tribune": "Pakistan",
+   "The Hindu": "India",
+   "Hindustan Times": "India",
+   "Indian Express": "India",
+   "Daily Star Bangladesh": "Bangladesh",
+   "Kathmandu Post": "Nepal",
+   "Pajhwok Afghan News": "Afghanistan",
+   "Ariana News": "Afghanistan",
+   "TOLOnews": "Afghanistan",
+   "EconomyNext (Sri Lanka)": "Sri Lanka",
+   "Straits Times": "Singapore",
+   "CNA": "Singapore",
+   "Antara": "Indonesia",
+   "Bangkok Post": "Thailand",
+   "Rappler": "Philippines",
+   "VnExpress International": "Vietnam",
+   "The Irrawaddy": "Myanmar",
+   "Mizzima": "Myanmar",
+   "Khmer Times": "Cambodia",
+   "SCMP Asia": "Hong Kong",
+   "Japan Times": "Japan",
+   "Yonhap": "South Korea",
+   "Korea Herald": "South Korea",
+   "Taipei Times": "Taiwan",
+   "Focus Taiwan": "Taiwan",
+   "Hong Kong Free Press": "Hong Kong",
+   "Nikkei Asia": "Japan",
+   "NHK World": "Japan",
+   "The Astana Times": "Kazakhstan",
+   "The Moscow Times": "Russia",
+   "Meduza": "Russia",
+   "Civil.ge": "Georgia",
+   "Hurriyet Daily News": "Turkey",
+   "PNG Post-Courier": "Papua New Guinea",
+   "ABC News Australia": "Australia",
+   "SBS News": "Australia",
+   "Guardian Australia": "Australia",
+   "RNZ National": "New Zealand"
   }
  },
  "items": [
+  {
+   "id": "a01938a02484e72d",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "Sara Duterte out of 2028 race: Takeaways from Philippines impeachment trial",
+   "link": "https://kathmandupost.com/world/2026/12/17/sara-duterte-out-of-2028-race-takeaways-from-philippines-impeachment-trial",
+   "published": "",
+   "ts": "2026-12-17T14:37:45+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "d3208c4ad15e213c",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "New ordinance offers no route to reopening Chitwan’s former jungle hotels",
+   "link": "https://kathmandupost.com/money/2026/12/16/new-ordinance-offers-no-route-to-reopening-chitwan-s-former-jungle-hotels",
+   "published": "",
+   "ts": "2026-12-17T14:37:45+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "0f0eb1532d2c25e5",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "EU formalises 22nd sanctions package against Russia as Zelenskyy visits Brussels – Europe live",
+   "link": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates",
+   "published": "Thu, 17 Dec 2026 14:32:56 GMT",
+   "ts": "2026-12-17T14:32:56+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "c95598ecb256b360",
+   "region": "Global",
+   "source": "DW",
+   "title": "India's energy security faces major test amid Middle East conflict",
+   "link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Thu, 17 Dec 2026 14:27:00 GMT",
+   "ts": "2026-12-17T14:27:00+00:00",
+   "matched": [
+    "energy security"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "India"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "84793f9a9e9794d1",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Houthi Escalation Deepens Yemen’s Economic Crisis",
+   "link": "https://english.aawsat.com/node/5353818",
+   "published": "Thu, 17 Dec 2026 14:16:50 +0000",
+   "ts": "2026-12-17T14:16:50+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "b0b968b710f3fed9",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
+   "published": "Thu, 17 Dec 2026 14:04:48 +0000",
+   "ts": "2026-12-17T14:04:48+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "8c92479d891d33de",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Centre sanctions ₹105.3 crore for Mysuru, Kodagu medical colleges",
+   "link": "https://www.thehindu.com/news/national/karnataka/centre-sanctions-1053-crore-for-mysuru-kodagu-medical-colleges/article71827090.ece",
+   "published": "Thu, 17 Dec 2026 19:31:17 +0530",
+   "ts": "2026-12-17T14:01:17+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "2a000b28fe2fb9fc",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Syrian seafarers are being killed in Black Sea drone attacks",
+   "link": "https://www.newarab.com/news/syrian-seafarers-are-being-killed-black-sea-drone-attacks",
+   "published": "Thu, 17 Dec 2026 13:53:47 +0000",
+   "ts": "2026-12-17T13:53:47+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "b01ad5ed7fb9f9e5",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Sara Duterte out of 2028 race: Takeaways from Philippines impeachment trial",
+   "link": "https://www.straitstimes.com/asia/sara-duterte-out-of-2028-race-takeaways-from-philippines-impeachment-trial",
+   "published": "Thu, 17 Dec 2026 21:42:16 +0800",
+   "ts": "2026-12-17T13:42:16+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "ef36735bc0665939",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Taiz Repels Houthi Attacks with Intensive Air Support",
+   "link": "https://english.aawsat.com/node/5353802",
+   "published": "Thu, 17 Dec 2026 13:37:19 +0000",
+   "ts": "2026-12-17T13:37:19+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "4704ae4bf8d5e015",
+   "region": "Eurasia",
+   "source": "OC Media",
+   "title": "EU removes Georgia’s Kulevi refinery from sanctions list, says operator stopped using Russian oil",
+   "link": "https://oc-media.org/eu-removes-georgias-kulevi-refinery-from-sanctions-list-says-operator-stopped-using-russian-oil/",
+   "published": "Thu, 17 Dec 2026 13:30:46 +0000",
+   "ts": "2026-12-17T13:30:46+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "880e697bc47acf52",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Netanyahu calls for end to anti-Arab violence while urging mass protests",
+   "link": "https://www.france24.com/en/middle-east/20261217-netanyahu-calls-for-end-to-anti-arab-violence-while-urging-mass-protests",
+   "published": "Thu, 17 Dec 2026 13:21:33 GMT",
+   "ts": "2026-12-17T13:21:33+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "95532f145e9e6825",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Journalists found Russian billionaire Roman Abramovich’s secret business jet. Its flights coincide with Ukraine peace talks and Iran negotiations.",
+   "link": "https://meduza.io/en/news/2026/12/17/journalists-found-russian-billionaire-roman-abramovich-s-secret-business-jet-its-flights-coincide-with-ukraine-peace-talks-and-iran-negotiations",
+   "published": "Thu, 17 Dec 2026 16:05:57 +0300",
+   "ts": "2026-12-17T13:05:57+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "d403839f0365c9aa",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Gaza death toll rises to 74,908 as Israel continues attacks despite ceasefire",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-74908-israel-continues-attacks-despite-ceasefire",
+   "published": "Thu, 17 Dec 2026 12:59:52 +0000",
+   "ts": "2026-12-17T12:59:52+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "c2d6f9778d09c1c7",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Germany moves toward record $5 billion Israeli arms deal for Elbit rockets",
+   "link": "https://www.jpost.com/international/article-918547",
+   "published": "Thu, 17 Dec 2026 12:44:28 GMT",
+   "ts": "2026-12-17T12:44:28+00:00",
+   "matched": [
+    "arms deal",
+    "missile defence"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Germany",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "c539918835cf5f1d",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "19 accused war criminals hold 'Hero of Russia' title, report finds",
+   "link": "https://kyivindependent.com/19-accused-war-criminals-hold-hero-of-russia-title-report-finds/",
+   "published": "Thu, 17 Dec 2026 12:42:17 GMT",
+   "ts": "2026-12-17T12:42:17+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "87de00c84ccb8ae8",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Catholic priests urge Pope Leo to demand arms embargo on Israel",
+   "link": "https://www.newarab.com/news/catholic-priests-urge-pope-leo-demand-arms-embargo-israel",
+   "published": "Thu, 17 Dec 2026 12:33:24 +0000",
+   "ts": "2026-12-17T12:33:24+00:00",
+   "matched": [
+    "trade embargo",
+    "arms embargo"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "0672136a82f754fe",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "PM orders coordinated action to remove obstacles facing value-added textile sector",
+   "link": "https://www.dawn.com/news/2051881/pm-orders-coordinated-action-to-remove-obstacles-facing-value-added-textile-sector",
+   "published": "Thu, 17 Dec 2026 17:32:54 +0500",
+   "ts": "2026-12-17T12:32:54+00:00",
+   "matched": [
+    "foreign exchange reserves"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "5c7fe12f5c179452",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+   "link": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 12:30:24 +0000",
+   "ts": "2026-12-17T12:30:24+00:00",
+   "matched": [
+    "economic sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "19a9ab07a619d40f",
+   "region": "Europe",
+   "source": "Balkan Insight",
+   "title": "Russian Despatch: Abrupt Change in Serbia Means Moscow Must Adapt",
+   "link": "https://balkaninsight.com/2026/12/17/russian-despatch-abrupt-change-in-serbia-means-moscow-must-adapt/bi/",
+   "published": "Thu, 17 Dec 2026 12:22:15 +0000",
+   "ts": "2026-12-17T12:22:15+00:00",
+   "matched": [
+    "regime change"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Serbia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "bc42d09441db7b45",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Poland's Orlen halts gas trading after cyberattack",
+   "link": "https://www.channelnewsasia.com/business/polands-orlen-halts-gas-trading-after-cyberattack-6723206",
+   "published": "Thu, 17 Dec 2026 20:21:06 +0800",
+   "ts": "2026-12-17T12:21:06+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Poland"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "d6f206289b34c42a",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "EU court rules first sanctions against Russian billionaires Fridman and Aven were lawful",
+   "link": "https://meduza.io/en/news/2026/12/17/eu-court-rules-first-sanctions-against-russian-billionaires-fridman-and-aven-were-lawful",
+   "published": "Thu, 17 Dec 2026 15:14:45 +0300",
+   "ts": "2026-12-17T12:14:45+00:00",
+   "matched": [
+    "economic sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "f6b15490630fc4ac",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion",
+   "link": "https://www.straitstimes.com/asia/eu-sanctions-kyrgyzstans-biggest-private-bank-over-russia-sanctions-evasion",
+   "published": "Thu, 17 Dec 2026 20:11:48 +0800",
+   "ts": "2026-12-17T12:11:48+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Kyrgyzstan",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "3148f719975e72e7",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "A write to live: Euronews reporter Apostolos Staikos pens book on effects of Greece's migrant crisis",
+   "link": "https://www.euronews.com/2026/12/17/a-write-to-live-euronews-reporter-apostolos-staikos-pens-book-on-effects-of-greeces-migran",
+   "published": "Thu, 17 Dec 2026 13:10:28 +0100",
+   "ts": "2026-12-17T12:10:28+00:00",
+   "matched": [
+    "refugee crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Greece"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "818a4a5b90cee9ac",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+   "link": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+   "published": "Thu, 17 Dec 2026 12:09:21 GMT",
+   "ts": "2026-12-17T12:09:21+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "17d0d420298afdf2",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Marcos to name new Philippine vice president after Sara Duterte impeachment verdict",
+   "link": "https://www.channelnewsasia.com/asia/marcos-name-new-philippine-vice-president-after-sara-duterte-impeachment-verdict-6723146",
+   "published": "Thu, 17 Dec 2026 20:06:00 +0800",
+   "ts": "2026-12-17T12:06:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "c5887ef8d799fdf6",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran says it downed US spy drone in Strait of Hormuz",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-it-downed-us-spy-drone-strait-hormuz",
+   "published": "Thu, 17 Dec 2026 12:02:00 +0000",
+   "ts": "2026-12-17T12:02:00+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "b74fff5844bd2b7b",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Kremlin Says Holiday Ceasefire Excludes Black Sea",
+   "link": "https://www.themoscowtimes.com/2026/12/17/kremlin-says-holiday-ceasefire-excludes-black-sea-a812550",
+   "published": "Thu, 17 Dec 2026 11:46:20 GMT",
+   "ts": "2026-12-17T11:46:20+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "3a28a2f2ba5ab064",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Bangladeshi separatists say hostages still inside country",
+   "link": "https://www.hindustantimes.com/world-news/us-news/bangladeshi-separatists-say-hostages-still-inside-country-101797507490217.html",
+   "published": "Thu, 17 Dec 2026 17:08:09 +0530",
+   "ts": "2026-12-17T11:38:09+00:00",
+   "matched": [
+    "hostage"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Bangladesh"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "ffa634c40ce0e144",
+   "region": "Central Asia",
+   "source": "Times of Central Asia",
+   "title": "Kazakhstan Marks 40 Years Since the Jeltoqsan Protests",
+   "link": "https://timesca.com/kazakhstan-jeltoqsan-protests-40th-anniversary/",
+   "published": "Thu, 17 Dec 2026 11:28:08 +0000",
+   "ts": "2026-12-17T11:28:08+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Kazakhstan"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "3cb0aab18b7e438a",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Black Sea excluded from proposed Christmas, New Year ceasefire, Kremlin claims",
+   "link": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/",
+   "published": "Thu, 17 Dec 2026 11:28:01 GMT",
+   "ts": "2026-12-17T11:28:01+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "0782d55ab410c78e",
+   "region": "Eurasia",
+   "source": "Civil.ge",
+   "title": "EU Lifts Sanctions on Kulevi Refinery, Citing Progress on Stopping ‘Circumventing Behaviour’",
+   "link": "https://civil.ge/archives/764534",
+   "published": "Thu, 17 Dec 2026 11:22:02 +0000",
+   "ts": "2026-12-17T11:22:02+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "ca9b84bf65210df0",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "TIMELINE: Sara Duterte’s impeachment trial",
+   "link": "https://www.rappler.com/philippines/timeline-sara-duterte-impeachment-trial/",
+   "published": "Thu, 17 Dec 2026 19:20:19 +0800",
+   "ts": "2026-12-17T11:20:19+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "f13ef5c49961f4bc",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Japan warned to ‘stop crossing the line’ after it signs Taiwan economic pact",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378506/japan-warned-stop-crossing-line-after-it-signs-taiwan-economic-pact",
+   "published": "Thu, 17 Dec 2026 11:10:44 +0000",
+   "ts": "2026-12-17T11:10:44+00:00",
+   "matched": [
+    "Taiwan Strait"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Taiwan",
+    "Japan"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "442d13ffba1d68ae",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
+   "link": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
+   "published": "Thu, 17 Dec 2026 11:08:53 GMT",
+   "ts": "2026-12-17T11:08:53+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "2e58d533fc6b9f67",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Exclusive: Israeli army using Xbox and Logitech gamepads to control killer drones and armoured bulldozers",
+   "link": "https://www.middleeasteye.net/big-story/israeli-army-using-xbox-logitech-gamepads-fly-drones-drive",
+   "published": "Thu, 17 Dec 2026 11:05:48 +0000",
+   "ts": "2026-12-17T11:05:48+00:00",
+   "matched": [
+    "drone strike",
+    "war crimes",
+    "trade embargo"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "95caad8e2b9f5e0e",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) Jo's impeachment not discussed in Constitutional Court's full-bench deliberations: official",
+   "link": "https://en.yna.co.kr/view/AEN20261217003151315",
+   "published": "Thu, 17 Dec 2026 20:04:13 +0900",
+   "ts": "2026-12-17T11:04:13+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "ade951d0273815ff",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Drone Attack Injures 5 in Ryazan as Russian Attacks Kill 8 in Ukraine",
+   "link": "https://www.themoscowtimes.com/2026/12/17/drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-in-ukraine-a812549",
+   "published": "Thu, 17 Dec 2026 11:01:16 GMT",
+   "ts": "2026-12-17T11:01:16+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "dd527de03d97b218",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Two oil tankers hit mines near Strait of Hormuz, Iran says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-hit-mines-near-strait-hormuz-iran-says",
+   "published": "Thu, 17 Dec 2026 10:47:38 +0000",
+   "ts": "2026-12-17T10:47:38+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "f1a035b5965aa8ef",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Gaza's ‘intolerable’ humanitarian crisis worsens as fresh rain floods camps",
+   "link": "https://www.middleeasteye.net/news/gazas-intolerable-humanitarian-crisis-worsens-fresh-rain-floods-camps",
+   "published": "Thu, 17 Dec 2026 10:44:34 +0000",
+   "ts": "2026-12-17T10:44:34+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "56d821d76970a597",
+   "region": "Southern Africa",
+   "source": "Club of Mozambique",
+   "title": "Mozambique: Six additional tankers mobilised to prevent fuel shortages over festive season",
+   "link": "https://clubofmozambique.com/news/mozambique-six-additional-tankers-mobilised-to-prevent-fuel-shortages-over-festive-season/",
+   "published": "Thu, 17 Dec 2026 10:32:37 +0000",
+   "ts": "2026-12-17T10:32:37+00:00",
+   "matched": [
+    "fuel shortage"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Mozambique"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "171fbc6bcebe0540",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 10:20:52 +0000",
+   "ts": "2026-12-17T10:20:52+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "00b2c547654ec9a2",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Yemeni forces, Houthis clash in Taiz; missiles downed over Saudi Arabia",
+   "link": "https://www.aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 10:20:38 +0000",
+   "ts": "2026-12-17T10:20:38+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "88dd64ae5eb0b433",
+   "region": "Africa",
+   "source": "The Africa Report",
+   "title": "From Bayelsa to Westminster: Why Nigeria’s political feuds keep ending in London",
+   "link": "https://www.theafricareport.com/439825/from-bayelsa-to-westminster-why-nigerias-political-feuds-keep-ending-in-london/",
+   "published": "Thu, 17 Dec 2026 10:18:26 +0000",
+   "ts": "2026-12-17T10:18:26+00:00",
+   "matched": [
+    "coup attempt"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Nigeria",
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "56052d7d9bc42b17",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Beijing Says It's Working on Extending Trade Truce with the US",
+   "link": "https://english.aawsat.com/node/5353742",
+   "published": "Thu, 17 Dec 2026 10:18:12 +0000",
+   "ts": "2026-12-17T10:18:12+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "a21a39d04f37ce3e",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+   "link": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 10:10:11 +0000",
+   "ts": "2026-12-17T10:10:11+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "49e86a36bdd2ffd7",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+   "link": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 10:07:29 +0000",
+   "ts": "2026-12-17T10:07:29+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "38d0b0e3b62296d8",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "Zelenskyy signs defense pact with EU",
+   "link": "https://www.politico.eu/article/ukraine-volodymyr-zelenskyy-signs-defense-pact-eu/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Thu, 17 Dec 2026 10:01:28 +0000",
+   "ts": "2026-12-17T10:01:28+00:00",
+   "matched": [
+    "defence pact"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "0e85bc2cc42ee1a3",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israel taps former minister who called Palestinian children ‘little snakes’ for senior defence post",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-taps-former-minister-who-called-palestinian-children-little",
+   "published": "Thu, 17 Dec 2026 09:56:23 +0000",
+   "ts": "2026-12-17T09:56:23+00:00",
+   "matched": [
+    "ethnic cleansing"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "f8a4339a7629b278",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Russia hits Zaporizhzhia and Kharkiv as Ukraine targets Ryazan in drone attacks",
+   "link": "https://www.euronews.com/2026/12/17/russia-hits-zaporizhzhia-and-kharkiv-as-ukraine-targets-ryazan-in-drone-attacks",
+   "published": "Thu, 17 Dec 2026 10:54:53 +0100",
+   "ts": "2026-12-17T09:54:53+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "424460059c4041f5",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Nepal demands investigation after Israeli attack kills four UN peacekeepers in Syria",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/nepal-demands-investigation-after-israeli-attack-kills-four-un",
+   "published": "Thu, 17 Dec 2026 09:33:53 +0000",
+   "ts": "2026-12-17T09:33:53+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "c1846ff992b2dcaa",
+   "region": "MENA",
+   "source": "Egypt Independent",
+   "title": "Philippine Vice President Sara Duterte convicted in impeachment trial",
+   "link": "https://www.egyptindependent.com/philippine-vice-president-sara-duterte-convicted-in-impeachment-trial/",
+   "published": "Thu, 17 Dec 2026 09:32:43 +0000",
+   "ts": "2026-12-17T09:32:43+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "92bea52651017642",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Palestinians fear Gaza plan ignores Israeli occupation, genocide",
+   "link": "https://www.newarab.com/news/palestinians-fear-gaza-plan-ignores-israeli-occupation-genocide",
+   "published": "Thu, 17 Dec 2026 09:27:39 +0000",
+   "ts": "2026-12-17T09:27:39+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "6f8f5ba325989e9c",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "China says it will work with US to extend trade truce before Jan 10 expiry",
+   "link": "https://www.straitstimes.com/asia/east-asia/china-and-us-will-work-to-extend-trade-truce-chinese-ministry-says",
+   "published": "Thu, 17 Dec 2026 17:27:24 +0800",
+   "ts": "2026-12-17T09:27:24+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
   {
    "id": "76acedd641c6b53c",
    "region": "MENA",
@@ -1341,6 +2555,27 @@
     "Syria"
    ],
    "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "e7570a568616f13b",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Deadly Israeli strike on UN peacekeepers in Syria prompts mounting calls for probe",
+   "link": "https://www.al-monitor.com/originals/2026/12/deadly-israeli-strike-un-peacekeepers-syria-prompts-mounting-calls-probe",
+   "published": "2026-12-16T23:46:29-0500",
+   "ts": "2026-12-17T04:46:29+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
   },
   {
    "id": "eb998c66caa5724b",
@@ -2822,6 +4057,27 @@
    "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
+   "id": "9f6e3e3bb43e237c",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Israeli shelling kills three UN peacekeepers in southern Syria",
+   "link": "https://www.newarab.com/news/israeli-shelling-kills-three-un-peacekeepers-southern-syria",
+   "published": "Wed, 16 Dec 2026 16:36:22 +0000",
+   "ts": "2026-12-16T16:36:22+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
    "id": "ed6f2b32baa820d2",
    "region": "Global",
    "source": "The Guardian",
@@ -3142,6 +4398,26 @@
    "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
+   "id": "5f0482e3a85d5889",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
+   "link": "https://www.ariananews.af/militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack/",
+   "published": "Wed, 16 Dec 2026 10:30:51 +0000",
+   "ts": "2026-12-16T10:30:51+00:00",
+   "matched": [
+    "militants"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
    "id": "b0df6a99c68e1979",
    "region": "South Asia",
    "source": "Dawn",
@@ -3303,6 +4579,26 @@
     "Kazakhstan"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "d12fd69a65673084",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "Trump says Putin wants Ukraine peace deal but questions Zelensky’s willingness",
+   "link": "https://www.ariananews.af/trump-says-putin-wants-ukraine-peace-deal-but-questions-zelenskys-willingness/",
+   "published": "Wed, 16 Dec 2026 07:45:39 +0000",
+   "ts": "2026-12-16T07:45:39+00:00",
+   "matched": [
+    "peace deal"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
   },
   {
    "id": "912a0daed4ad3a68",
@@ -3522,6 +4818,26 @@
     "Cuba"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "6f52aba03994b0ba",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "Zelenskiy says he would be willing to step down if Russia ends the war",
+   "link": "https://www.ariananews.af/zelenskiy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
+   "published": "Wed, 16 Dec 2026 04:24:45 +0000",
+   "ts": "2026-12-16T04:24:45+00:00",
+   "matched": [
+    "martial law"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T14:37:45+00:00"
   },
   {
    "id": "7cd9d66cdadf07ef",
