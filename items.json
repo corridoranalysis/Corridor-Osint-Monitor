@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T15:58:06+00:00",
+  "updated": "2026-12-17T20:28:12+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -351,7 +351,7 @@
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -464,7 +464,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -706,6 +706,595 @@
  },
  "items": [
   {
+   "id": "7e0257d230dfc62d",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Health facilities risk sanctions over illegal NHIS charges to subscribers – Health Minister",
+   "link": "https://www.myjoyonline.com/health-facilities-risk-sanctions-over-illegal-nhis-charges-to-subscribers-health-minister/",
+   "published": "Thu, 17 Dec 2026 20:14:54 +0000",
+   "ts": "2026-12-17T20:14:54+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "3efb2132dd8a214c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty",
+   "published": "Thu, 17 Dec 2026 20:12:02 +0000",
+   "ts": "2026-12-17T20:12:02+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "e4045c4f663db181",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "Mobile spyware used to target 2 POLITICO journalists",
+   "link": "https://www.politico.eu/article/mobile-spyware-used-to-target-2-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Thu, 17 Dec 2026 19:45:00 +0000",
+   "ts": "2026-12-17T19:45:00+00:00",
+   "matched": [
+    "spyware"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Belgium"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "a68faff0d1b13d7e",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
+   "link": "https://www.channelnewsasia.com/world/commerce-secretary-lutnick-facing-bipartisan-anger-deflects-blame-nvidia-scandal-6723936",
+   "published": "Fri, 18 Dec 2026 03:39:22 +0800",
+   "ts": "2026-12-17T19:39:22+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "c602e5a0d8ac4d5b",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
+   "link": "https://www.middleeasteye.net/news/china-sought-safe-transit-red-sea-oil-shipments-houthis-report",
+   "published": "Thu, 17 Dec 2026 19:37:03 +0000",
+   "ts": "2026-12-17T19:37:03+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "d145fa84755a4e9a",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Japan drops controversial plan to alter strict nuclear weapons ban",
+   "link": "https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178",
+   "published": "Thu, 17 Dec 2026 19:28:12 +0000",
+   "ts": "2026-12-17T19:28:12+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Japan"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "4deb7071c2453714",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+   "link": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+   "published": "Thu, 17 Dec 2026 19:21:42 GMT",
+   "ts": "2026-12-17T19:21:42+00:00",
+   "matched": [
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "0f07428ee6d8a70b",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(3rd LD) S. Korea, Peru agree to strengthen cooperation in shipbuilding, critical minerals",
+   "link": "https://en.yna.co.kr/view/AEN20261218000253315",
+   "published": "Fri, 18 Dec 2026 04:17:18 +0900",
+   "ts": "2026-12-17T19:17:18+00:00",
+   "matched": [
+    "critical minerals"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Peru"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "e9a7c906511fd973",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Russians who took part in the invasion of Ukraine can no longer get EU tourist visas under the bloc’s new sanctions package",
+   "link": "https://meduza.io/en/news/2026/12/17/russians-who-took-part-in-the-invasion-of-ukraine-can-no-longer-get-eu-tourist-visas-under-the-bloc-s-new-sanctions-package",
+   "published": "Thu, 17 Dec 2026 22:06:38 +0300",
+   "ts": "2026-12-17T19:06:38+00:00",
+   "matched": [
+    "invasion",
+    "economic sanctions"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "c35c14fbd4e829e9",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Panama Canal Pays US$3.7B, Some to Quake Aid",
+   "link": "https://www.riotimesonline.com/panama-canal-pays-us3-7-billion-quake-rebuilding-share/",
+   "published": "Thu, 17 Dec 2026 19:03:30 +0000",
+   "ts": "2026-12-17T19:03:30+00:00",
+   "matched": [
+    "Panama Canal"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Panama"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "39fbb9b37f2e0f0b",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "US unlawfully hid troops in Gulf hotels, offices during Iran war, Amnesty says",
+   "link": "https://www.middleeasteye.net/news/us-unlawfully-hid-troops-gulf-hotels-offices-during-iran-war-amnesty-report",
+   "published": "Thu, 17 Dec 2026 19:01:22 +0000",
+   "ts": "2026-12-17T19:01:22+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "bfa4986f76bdfcba",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(2nd LD) S. Korea, Peru agree to strengthen cooperation in shipbuilding, critical minerals",
+   "link": "https://en.yna.co.kr/view/AEN20261218000252315",
+   "published": "Fri, 18 Dec 2026 03:48:00 +0900",
+   "ts": "2026-12-17T18:48:00+00:00",
+   "matched": [
+    "critical minerals"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Peru"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "2c649970df9f675a",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Ukrainian strike disrupts Russian defense order for 250 Iskander missiles, all Yars missiles, General Staff says",
+   "link": "https://kyivindependent.com/ukrainian-strike-disrupts-russian-defense-order-for-250-iskander-missiles-all-yars-missiles-general-staff-says/",
+   "published": "Thu, 17 Dec 2026 18:21:42 GMT",
+   "ts": "2026-12-17T18:21:42+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "e685dbbd3fdb8ec9",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "AT&T pays $59 million to settle state lawsuits over data breaches",
+   "link": "https://www.channelnewsasia.com/business/att-pays-59-million-settle-state-lawsuits-over-data-breaches-6723881",
+   "published": "Fri, 18 Dec 2026 02:21:38 +0800",
+   "ts": "2026-12-17T18:21:38+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "ee9144cb7245b586",
+   "region": "Sub-Saharan Africa",
+   "source": "Premium Times",
+   "title": "SERAP, editors to challenge Cybercrimes Act as CPJ documents 18 journalists detained or charged",
+   "link": "https://www.premiumtimesng.com/news/headlines/933227-serap-editors-to-challenge-cybercrimes-act-as-cpj-documents-18-journalists-detained-or-charged.html",
+   "published": "Thu, 17 Dec 2026 18:09:46 +0000",
+   "ts": "2026-12-17T18:09:46+00:00",
+   "matched": [
+    "media censorship"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "2e465c1200058603",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Opposition to Taiz Siege Mounts within Houthi Ranks",
+   "link": "https://english.aawsat.com/node/5353927",
+   "published": "Thu, 17 Dec 2026 18:00:42 +0000",
+   "ts": "2026-12-17T18:00:42+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "ea44f9b74f91ad20",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "EU passes new Russia sanctions package, but the system is showing signs of fatigue",
+   "link": "https://kyivindependent.com/eu-passes-new-russia-sanctions-package-but-the-system-is-showing-signs-of-fatigue/",
+   "published": "Thu, 17 Dec 2026 17:47:55 GMT",
+   "ts": "2026-12-17T17:47:55+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "1ea3bebc5cea43e7",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "EU adopts new Russia sanctions package targeting athletes and crypto",
+   "link": "https://www.al-monitor.com/originals/2026/12/eu-adopts-new-russia-sanctions-package-targeting-athletes-and-crypto",
+   "published": "2026-12-17T12:46:32-0500",
+   "ts": "2026-12-17T17:46:32+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "4fbe727c30b20234",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "EU court backs sanctions against Russian oligarchs, overturning earlier ruling",
+   "link": "https://kyivindependent.com/eu-court-backs-sanctions-against-russian-oligarchs-overturning-earlier-ruling/",
+   "published": "Thu, 17 Dec 2026 17:41:13 GMT",
+   "ts": "2026-12-17T17:41:13+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "920b30e5bd82e8b8",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Commission under scrutiny over spyware in online ads that reached EU institutions",
+   "link": "https://www.euronews.com/2026/12/17/commission-under-scrutiny-over-spyware-in-online-ads-that-reached-eu-institutions",
+   "published": "Thu, 17 Dec 2026 18:35:53 +0100",
+   "ts": "2026-12-17T17:35:53+00:00",
+   "matched": [
+    "spyware"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "1710de767cfc57d1",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Saudi-led coalition says it intercepted two Houthi drones targeting Riyadh region",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-two-houthi-drones-targeting-0",
+   "published": "Thu, 17 Dec 2026 17:10:27 +0000",
+   "ts": "2026-12-17T17:10:27+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "59655c6b22ae4faf",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Mandela's warning and support from Keith Richards: UK files shed light on lead-up to Iraq war",
+   "link": "https://www.middleeasteye.net/news/mandela-keith-richards-uk-files-iraq-war",
+   "published": "Thu, 17 Dec 2026 17:02:23 +0000",
+   "ts": "2026-12-17T17:02:23+00:00",
+   "matched": [
+    "regime change",
+    "chemical weapons",
+    "UN Security Council resolution"
+   ],
+   "themes": [
+    "Political",
+    "Weapons & nuclear",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Iraq",
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "b149487e53b66c17",
+   "region": "Southern Africa",
+   "source": "The Namibian",
+   "title": "Venaani slams government over ‘failed’ genocide talks",
+   "link": "https://www.namibian.com.na/venaani-slams-government-over-failed-genocide-talks/",
+   "published": "Thu, 17 Dec 2026 17:00:00 +0000",
+   "ts": "2026-12-17T17:00:00+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "e91597a81b012293",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Poland’s largest energy company hit by major cyberattack ‘from the east,’ forcing closure of all its gas stations in Lithuania",
+   "link": "https://meduza.io/en/news/2026/12/17/poland-s-largest-energy-company-hit-by-major-cyberattack-from-the-east-forcing-closure-of-all-its-gas-stations-in-lithuania",
+   "published": "Thu, 17 Dec 2026 19:54:33 +0300",
+   "ts": "2026-12-17T16:54:33+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Lithuania",
+    "Poland"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "fb79c95c55aee7d0",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Sudan tops global humanitarian crisis risk list for fourth year",
+   "link": "https://www.newarab.com/news/sudan-tops-global-humanitarian-crisis-risk-list-fourth-year",
+   "published": "Thu, 17 Dec 2026 16:48:52 +0000",
+   "ts": "2026-12-17T16:48:52+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Sudan"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "4bef3dfaf20b1c9a",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "A Russian strike on a museum in Ukraine destroyed three unique 18th-century warships — among the country’s most valuable historical artifacts",
+   "link": "https://meduza.io/en/feature/2026/12/17/a-russian-strike-on-a-museum-in-ukraine-destroyed-three-unique-18th-century-warships-among-the-country-s-most-valuable-historical-artifacts",
+   "published": "Thu, 17 Dec 2026 19:37:18 +0300",
+   "ts": "2026-12-17T16:37:18+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "003f32be60ca7fe3",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "UN chief 'strongly condemns' killing of peacekeepers in Syria",
+   "link": "https://www.al-monitor.com/originals/2026/12/un-chief-strongly-condemns-killing-peacekeepers-syria",
+   "published": "2026-12-17T11:30:23-0500",
+   "ts": "2026-12-17T16:30:23+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "84a2c2882cc7d4eb",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Algeria president presses France on nuclear test compensation",
+   "link": "http://www.africanews.com/2026/12/17/algeria-president-presses-france-on-nuclear-test-compensation/",
+   "published": "Thu, 17 Dec 2026 16:26:22 +0000",
+   "ts": "2026-12-17T16:26:22+00:00",
+   "matched": [
+    "nuclear test"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Algeria",
+    "France"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "5fc7b2bb14a69b1c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Eisenkot's western and Arab cheerleaders want to save Israel's international image",
+   "link": "https://www.middleeasteye.net/opinion/eisenkot-israel-cheerleading-western-arab-governments-palestinians-genocide",
+   "published": "Thu, 17 Dec 2026 16:16:25 +0000",
+   "ts": "2026-12-17T16:16:25+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
    "id": "af7dc66e557fee25",
    "region": "Global",
    "source": "France 24",
@@ -724,6 +1313,26 @@
     "Uganda"
    ],
    "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "3bce2e6a314d271d",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Tragic killing of UN workers provides opportunity to rethink artillery shelling in Syria - analysis",
+   "link": "https://www.jpost.com/middle-east/article-918578",
+   "published": "Thu, 17 Dec 2026 15:49:13 GMT",
+   "ts": "2026-12-17T15:49:13+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
   },
   {
    "id": "8c38b87f3b809ac3",
@@ -786,6 +1395,27 @@
     "Syria"
    ],
    "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "4d16223a325d1a26",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Israel inks $5B missile deal with Germany in one of its biggest export agreements",
+   "link": "https://www.al-monitor.com/originals/2026/12/israel-inks-5b-missile-deal-germany-one-its-biggest-export-agreements",
+   "published": "2026-12-17T10:19:49-0500",
+   "ts": "2026-12-17T15:19:49+00:00",
+   "matched": [
+    "missile defence"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Germany",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
   },
   {
    "id": "0d65e7b95cfab686",
@@ -1545,6 +2175,26 @@
     "Iran"
    ],
    "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "d55e40db1f4287c4",
+   "region": "Global",
+   "source": "UN News",
+   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
+   "published": "Thu, 17 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-17T12:00:00+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
   },
   {
    "id": "b74fff5844bd2b7b",
@@ -2931,6 +3581,27 @@
     "Australia"
    ],
    "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "7a7b78bc84966a38",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Envoys call on Israel to withdraw from Syria, UN-maintained buffer zone after deadly strike",
+   "link": "https://www.straitstimes.com/asia/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
+   "published": "Thu, 17 Dec 2026 12:19:43 +0800",
+   "ts": "2026-12-17T04:19:43+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T20:28:12+00:00"
   },
   {
    "id": "fa2ef95f3de3541f",
