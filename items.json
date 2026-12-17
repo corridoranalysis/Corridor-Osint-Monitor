@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T03:17:28+00:00",
+  "updated": "2026-12-17T08:20:37+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -291,7 +291,7 @@
    },
    "The Africa Report": {
     "region": "Africa",
-    "ok": true
+    "ok": false
    },
    "Premium Times": {
     "region": "Sub-Saharan Africa",
@@ -379,7 +379,7 @@
    },
    "Asharq Al-Awsat": {
     "region": "MENA",
-    "ok": false
+    "ok": true
    },
    "Egypt Independent": {
     "region": "MENA",
@@ -415,7 +415,7 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": false
+    "ok": true
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -588,6 +588,717 @@
   }
  },
  "items": [
+  {
+   "id": "3b4a0646de5b5d61",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Robinsons’ loyalty programme service provider hit by data breach",
+   "link": "https://www.channelnewsasia.com/singapore/robinsons-data-breach-loyalty-programme-yotpo-6722576",
+   "published": "Thu, 17 Dec 2026 16:16:21 +0800",
+   "ts": "2026-12-17T08:16:21+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "6a5df5f3d58c7148",
+   "region": "Southern Africa",
+   "source": "Club of Mozambique",
+   "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "link": "https://clubofmozambique.com/news/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns/",
+   "published": "Thu, 17 Dec 2026 08:09:06 +0000",
+   "ts": "2026-12-17T08:09:06+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iraq"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "50e6f9d945758c2c",
+   "region": "Southern Africa",
+   "source": "Club of Mozambique",
+   "title": "Moody’s lifts Ethiopia’s ratings on completion of debt restructuring",
+   "link": "https://clubofmozambique.com/news/moodys-lifts-ethiopias-ratings-on-completion-of-debt-restructuring/",
+   "published": "Thu, 17 Dec 2026 08:04:37 +0000",
+   "ts": "2026-12-17T08:04:37+00:00",
+   "matched": [
+    "debt restructuring"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "c8b708d7992d1132",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "First vote goes against Sara Duterte as Philippine Senate decides impeachment fate",
+   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378457/first-vote-goes-against-sara-duterte-philippine-senate-decides-impeachment-fate",
+   "published": "Thu, 17 Dec 2026 07:49:32 +0000",
+   "ts": "2026-12-17T07:49:32+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "176209724dd0d30e",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Gaza live: Severe storms continue to batter Gaza amid Israeli blockade",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/17/gaza-live-severe-storms-continue-to-batter-gaza-amid-israeli-blockade?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 07:49:26 +0000",
+   "ts": "2026-12-17T07:49:26+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "a3ece1ad6f3a6178",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Beijing confirms further extension of US-China trade truce",
+   "link": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce",
+   "published": "Thu, 17 Dec 2026 07:28:44 +0000",
+   "ts": "2026-12-17T07:28:44+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "72ef2546b86b523c",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
+   "link": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
+   "published": "Thu, 17 Dec 2026 07:19:53 +0000",
+   "ts": "2026-12-17T07:19:53+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "d290cae52a2a3394",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "‘It felt like genuine customer service’: Ikea scam calls spark data leak fears",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378446/it-felt-genuine-customer-service-ikea-scam-calls-spark-data-leak-fears",
+   "published": "Thu, 17 Dec 2026 07:14:14 +0000",
+   "ts": "2026-12-17T07:14:14+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "5aa6437930db8780",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Europe Today: Zelenskyy seeks EU support as ceasefire talks intensify",
+   "link": "https://www.euronews.com/2026/12/17/europe-today-zelenskyy-seeks-eu-support-as-ceasefire-talks-intensify",
+   "published": "Thu, 17 Dec 2026 08:01:48 +0100",
+   "ts": "2026-12-17T07:01:48+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "21e58a632832abff",
+   "region": "Europe",
+   "source": "Balkan Insight",
+   "title": "Hague Verdicts Controversy Puts Kosovo’s Justice Commitments Under Spotlight",
+   "link": "https://balkaninsight.com/2026/12/17/hague-verdicts-controversy-puts-kosovos-justice-commitments-under-spotlight/bi/",
+   "published": "Thu, 17 Dec 2026 07:01:24 +0000",
+   "ts": "2026-12-17T07:01:24+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Kosovo"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "e9d9f2373ce4750a",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+   "link": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+   "published": "Thu, 17 Dec 2026 07:00:07 GMT",
+   "ts": "2026-12-17T07:00:07+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "3088893082a31094",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "UK man jailed for 20 years over terrorist attack plans, threat to ‘behead’ Royal family members",
+   "link": "https://www.hindustantimes.com/world-news/uk-man-ilyas-akhtar-jailed-for-20-years-over-terrorist-attack-plans-threat-to-behead-royal-family-members-king-charles-iii-prince-harry-101797484882461.html",
+   "published": "Thu, 17 Dec 2026 12:22:37 +0530",
+   "ts": "2026-12-17T06:52:37+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "f05d449f678fc83d",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "From Dolly Parton to Ali Khamenei, the notable deaths of 2026",
+   "link": "https://www.dawn.com/news/2051844/from-dolly-parton-to-ali-khamenei-the-notable-deaths-of-2026",
+   "published": "Thu, 17 Dec 2026 11:45:06 +0500",
+   "ts": "2026-12-17T06:45:06+00:00",
+   "matched": [
+    "mass protests",
+    "political assassination",
+    "war crimes"
+   ],
+   "themes": [
+    "Political",
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "481a8a417afdce6c",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "About 38,000 people potentially affected by Drinkies.sg data breach: Asia Pacific Breweries",
+   "link": "https://www.channelnewsasia.com/singapore/drinkies-sg-data-breach-asia-pacific-breweries-6722421",
+   "published": "Thu, 17 Dec 2026 14:44:00 +0800",
+   "ts": "2026-12-17T06:44:00+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Singapore"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "34d269a4d0f9214b",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Philippine Senate convenes for ruling in Sara Duterte impeachment trial",
+   "link": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/politics/philippine-senate-vp-duterte-impeachment/",
+   "published": "Thu, 17 Dec 2026 15:17:00 +0900",
+   "ts": "2026-12-17T06:17:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "f2245c78ba0868c6",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Yemen’s al-Alimi: Breaking Taiz Siege Is a National Priority that Cannot Wait",
+   "link": "https://english.aawsat.com/node/5353665",
+   "published": "Thu, 17 Dec 2026 06:01:42 +0000",
+   "ts": "2026-12-17T06:01:42+00:00",
+   "matched": [
+    "siege"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "07a5a14b51255751",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "What to look out for in 2027 — a hotter world and political turning points",
+   "link": "https://www.dawn.com/news/2051845/what-to-look-out-for-in-2027-a-hotter-world-and-political-turning-points",
+   "published": "Thu, 17 Dec 2026 11:00:57 +0500",
+   "ts": "2026-12-17T06:00:57+00:00",
+   "matched": [
+    "food price spike"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "58d40f3c8ab90f9a",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
+   "link": "https://www.dawn.com/news/2051847/nepal-calls-for-investigation-of-deadly-israeli-strike-on-un-peacekeepers-in-syria",
+   "published": "Thu, 17 Dec 2026 10:57:20 +0500",
+   "ts": "2026-12-17T05:57:20+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "1f2d571b526bf499",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Sara Duterte skips impeachment verdict",
+   "link": "https://www.rappler.com/philippines/sara-duterte-skips-impeachment-verdict-december-17-2026/",
+   "published": "Thu, 17 Dec 2026 13:45:05 +0800",
+   "ts": "2026-12-17T05:45:05+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "4bd11a2f433e4d15",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Why are the Houthis targeting Yemen’s coastguard?",
+   "link": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 05:40:54 +0000",
+   "ts": "2026-12-17T05:40:54+00:00",
+   "matched": [
+    "trade embargo",
+    "Houthi"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "7b1660d45e454cbc",
+   "region": "Australia & NZ",
+   "source": "RNZ National",
+   "title": "Privacy Commission faces massive increase in complaints as businesses battle cyber attacks",
+   "link": "https://www.rnz.co.nz/news/business/3251068/privacy-commission-faces-massive-increase-in-complaints-as-businesses-battle-cyber-attacks",
+   "published": "Thu, 17 Dec 2026 18:39:57 +1300",
+   "ts": "2026-12-17T05:39:57+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "3f600254aff87b63",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Houthi Projectile Strikes Power Plant in Saudi Arabia’s Jazan Region",
+   "link": "https://english.aawsat.com/node/5353660",
+   "published": "Thu, 17 Dec 2026 05:34:52 +0000",
+   "ts": "2026-12-17T05:34:52+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "5a518202a14f83d5",
+   "region": "South America",
+   "source": "MercoPress",
+   "title": "Argentina moves closer to sanctions on firms exploiting Falklands resources",
+   "link": "https://en.mercopress.com/2026/12/17/argentina-moves-closer-to-sanctions-on-firms-exploiting-falklands-resources?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "published": "Thu, 17 Dec 2026 05:34:00 GMT",
+   "ts": "2026-12-17T05:34:00+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Argentina"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "3f85a719e84b693b",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
+   "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+   "published": "Thu, 17 Dec 2026 05:32:49 GMT",
+   "ts": "2026-12-17T05:32:49+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "63cfa04e8668d9c8",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+   "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 17 Dec 2026 05:13:55 GMT",
+   "ts": "2026-12-17T05:13:55+00:00",
+   "matched": [
+    "peace deal"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "54dcab5ca3d7ce64",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Fires burn in Ryazan after Ukrainian forces launch drone strikes",
+   "link": "https://kyivindependent.com/fires-burn-in-ryazan-after-ukrainian-forces-launch-drone-strikes/",
+   "published": "Thu, 17 Dec 2026 05:10:55 GMT",
+   "ts": "2026-12-17T05:10:55+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "517cb2618b0b90c2",
+   "region": "Southeast Asia",
+   "source": "The Irrawaddy",
+   "title": "EU Parliament Calls for More Myanmar Sanctions After Genocide Verdict",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/eu-parliament-calls-for-more-myanmar-sanctions-after-genocide-verdict.html",
+   "published": "Thu, 17 Dec 2026 05:06:17 +0000",
+   "ts": "2026-12-17T05:06:17+00:00",
+   "matched": [
+    "sanctions",
+    "genocide"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "2e1f16a362a698d0",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Trump’s pick for US homeland defence chief unlikely to get Senate vote before January: Report",
+   "link": "https://www.hindustantimes.com/world-news/us-news/trumps-pick-for-us-homeland-defence-chief-unlikely-to-get-senate-vote-before-january-report-101797482257929.html",
+   "published": "Thu, 17 Dec 2026 10:33:04 +0530",
+   "ts": "2026-12-17T05:03:04+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "b44cf5f2c5b7f157",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
+   "link": "https://www.al-monitor.com/originals/2026/12/nepal-calls-investigation-deadly-israeli-strike-un-peacekeepers-syria",
+   "published": "2026-12-16T23:46:29-0500",
+   "ts": "2026-12-17T04:46:29+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "eb998c66caa5724b",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Between SBP and IMF",
+   "link": "https://www.dawn.com/news/2051765/between-sbp-and-imf",
+   "published": "Thu, 17 Dec 2026 09:29:52 +0500",
+   "ts": "2026-12-17T04:29:52+00:00",
+   "matched": [
+    "foreign exchange reserves"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "4c5e9cca601aae8a",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Yotpo data breach hits Australian major retailers. Here's what you should know",
+   "link": "https://www.abc.net.au/news/2026-12-17/yotpo-data-breach-hits-major-retailers-kathmandu-ripcurl/107511614",
+   "published": "Thu, 17 Dec 2026 04:25:54 +0000",
+   "ts": "2026-12-17T04:25:54+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "fa2ef95f3de3541f",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Water treaties under siege",
+   "link": "https://www.dawn.com/news/2051766/water-treaties-under-siege",
+   "published": "Thu, 17 Dec 2026 09:08:39 +0500",
+   "ts": "2026-12-17T04:08:39+00:00",
+   "matched": [
+    "siege",
+    "water-sharing dispute"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "c3b063d775b01072",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Takaichi says government aims to start commercial use of rare-earth mud in 2031",
+   "link": "https://www.japantimes.co.jp/news/2026/12/17/japan/takaichi-rare-earth-commercial-use/",
+   "published": "Thu, 17 Dec 2026 12:50:00 +0900",
+   "ts": "2026-12-17T03:50:00+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "0af1d2827f730826",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "US envoys in Belarus for Ukraine-Russia POW swap",
+   "link": "https://www.dawn.com/news/2051794/us-envoys-in-belarus-for-ukraine-russia-pow-swap",
+   "published": "Thu, 17 Dec 2026 08:34:12 +0500",
+   "ts": "2026-12-17T03:34:12+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Belarus",
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "17597bfc0064176f",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "G20 leaders chart own course, expose rifts with Trump",
+   "link": "https://www.dawn.com/news/2051779/g20-leaders-chart-own-course-expose-rifts-with-trump",
+   "published": "Thu, 17 Dec 2026 08:28:44 +0500",
+   "ts": "2026-12-17T03:28:44+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
   {
    "id": "0f4420cab6f8692d",
    "region": "Southeast Asia",
@@ -810,6 +1521,49 @@
     "Australia"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "2defff6b5314e8fa",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Climate change exposing Pakistan to serious water shortages, flood risks",
+   "link": "https://www.dawn.com/news/2051720/climate-change-exposing-pakistan-to-serious-water-shortages-flood-risks",
+   "published": "Thu, 17 Dec 2026 07:13:28 +0500",
+   "ts": "2026-12-17T02:13:28+00:00",
+   "matched": [
+    "water-sharing dispute"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
+   "id": "5fde004e7cadd47c",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Saudi-led coalition air defences destroy two Houthi ballistic missiles launched towards Eastern region",
+   "link": "https://tribune.com.pk/story/2646003/saudi-led-coalition-air-defences-destroy-two-houthi-ballistic-missiles-launched-towards-east",
+   "published": "Thu, 17 Dec 26 07:09:18 +0500",
+   "ts": "2026-12-17T02:09:18+00:00",
+   "matched": [
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
   },
   {
    "id": "6a1269f747990222",
@@ -1049,6 +1803,26 @@
     "Hong Kong"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "a2eb3bfc6bff32ac",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Iran demands compensation from 5 Arab countries over alleged role in attacks",
+   "link": "https://tribune.com.pk/story/2645997/iran-demands-compensation-from-5-arab-countries-over-alleged-role-in-attacks",
+   "published": "Thu, 17 Dec 26 05:11:22 +0500",
+   "ts": "2026-12-17T00:11:22+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
   },
   {
    "id": "273056dde9f61344",
@@ -2834,6 +3608,27 @@
    "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
+   "id": "a25934c2e1e99d37",
+   "region": "South Asia",
+   "source": "Indian Express",
+   "title": "US-Iran War Live Updates: Iran defies US naval blockade, says it continues to sell crude oil",
+   "link": "https://indianexpress.com/article/world/us-iran-israel-war-live-updates-trump-modi-trade-deal-tariffs-gulf-attack-strait-of-hormuz-shipping-oil-prices-today-11005832/",
+   "published": "Tue, 15 Dec 2026 01:03:42 +0000",
+   "ts": "2026-12-15T01:03:42+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
+  },
+  {
    "id": "ef6ce75f10b1147e",
    "region": "North America",
    "source": "PBS NewsHour",
@@ -2872,6 +3667,26 @@
     "Haiti"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "3f87980ebde479ad",
+   "region": "South Asia",
+   "source": "Indian Express",
+   "title": "2 Indian sailors missing, 3 injured after ship attacked in Hormuz",
+   "link": "https://indianexpress.com/article/world/indian-crew-missing-injured-uae-vessel-msv-emirates-attack-strait-of-hormuz-oman-mea-11005599/",
+   "published": "Mon, 14 Dec 2026 15:22:21 +0000",
+   "ts": "2026-12-14T15:22:21+00:00",
+   "matched": [
+    "shipping attack"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "India"
+   ],
+   "fetched_at": "2026-12-17T08:20:37+00:00"
   },
   {
    "id": "224b8adf97679b15",
