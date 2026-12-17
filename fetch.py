@@ -6,12 +6,14 @@ Standard library only.   Run locally:  python fetch.py
 import hashlib
 import html
 import json
+import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -381,7 +383,7 @@ EXCLUDE = [
     "transfer window", "ipl", "nfl", "nba",
 ]
 
-SCHEMA = 2          # bump when the item format changes; old data is then rebuilt
+SCHEMA = 3          # bump when the item format changes; old data is then rebuilt
 KEYWORD_COUNT = sum(len(v) for v in THEMES.values())
 
 
@@ -462,6 +464,214 @@ def parse_ts(s):
     return d.astimezone(timezone.utc).isoformat(timespec="seconds")
 
 
+# ---- Country detection (case-sensitive on purpose: "Chad" yes, "chad" no) ----
+# Format: Label|alias|alias...   The label itself is also an alias.
+COUNTRY_DATA = """
+Afghanistan|Afghan|Taliban|Kabul
+Albania|Albanian|Tirana
+Algeria|Algerian|Algiers
+Angola|Angolan|Luanda
+Argentina|Argentine|Argentinian|Buenos Aires
+Armenia|Armenian|Yerevan
+Australia|Australian|Canberra
+Austria|Austrian
+Azerbaijan|Azerbaijani|Baku
+Bahrain|Bahraini
+Bangladesh|Bangladeshi|Dhaka
+Belarus|Belarusian|Minsk
+Belgium|Belgian
+Bolivia|Bolivian
+Bosnia and Herzegovina|Bosnia|Bosnian
+Botswana
+Brazil|Brazilian|Brasilia
+Bulgaria|Bulgarian
+Burkina Faso
+Burundi
+Cambodia|Cambodian|Phnom Penh
+Cameroon|Cameroonian
+Canada|Canadian|Ottawa
+Central African Republic
+Chad|Chadian
+Chile|Chilean
+China|Chinese|Beijing|Xinjiang|Tibet
+Colombia|Colombian|Bogota
+Costa Rica|Costa Rican
+Croatia|Croatian
+Cuba|Cuban|Havana
+Cyprus|Cypriot
+Czech Republic|Czechia|Czech
+Denmark|Danish|Copenhagen
+Djibouti
+Dominican Republic|Dominican
+DR Congo|Democratic Republic of Congo|Democratic Republic of the Congo|DRC|Congolese|Kinshasa|Congo
+Ecuador|Ecuadorian|Quito
+Egypt|Egyptian|Cairo
+El Salvador|Salvadoran
+Equatorial Guinea
+Eritrea|Eritrean
+Estonia|Estonian
+Eswatini|Swaziland
+Ethiopia|Ethiopian|Addis Ababa|Tigray
+Finland|Finnish|Helsinki
+France|French|Paris
+Gabon
+Gambia
+Georgia|Tbilisi|Georgian Dream|Republic of Georgia
+Germany|German|Berlin
+Ghana|Ghanaian|Accra
+Greece|Greek|Athens
+Greenland
+Guatemala|Guatemalan
+Guinea|Guinean|Conakry
+Guinea-Bissau
+Guyana|Guyanese
+Haiti|Haitian|Port-au-Prince
+Honduras|Honduran
+Hong Kong
+Hungary|Hungarian|Budapest
+Iceland|Icelandic
+India|Indian|New Delhi
+Indonesia|Indonesian|Jakarta
+Iran|Iranian|Tehran
+Iraq|Iraqi|Baghdad
+Ireland|Irish|Dublin
+Israel|Israeli|Tel Aviv
+Italy|Italian|Rome
+Ivory Coast|Cote d'Ivoire|Côte d'Ivoire
+Jamaica|Jamaican
+Japan|Japanese|Tokyo
+Jordan|Jordanian|Amman
+Kazakhstan|Kazakh|Astana
+Kenya|Kenyan|Nairobi
+Kosovo|Kosovar|Pristina
+Kuwait|Kuwaiti
+Kyrgyzstan|Kyrgyz|Bishkek
+Laos|Laotian
+Latvia|Latvian|Riga
+Lebanon|Lebanese|Beirut|Hezbollah
+Liberia|Liberian
+Libya|Libyan|Tripoli
+Lithuania|Lithuanian|Vilnius
+Madagascar|Malagasy
+Malawi|Malawian
+Malaysia|Malaysian|Kuala Lumpur
+Maldives|Maldivian
+Mali|Malian|Bamako
+Malta|Maltese
+Mauritania|Mauritanian
+Mexico|Mexican
+Moldova|Moldovan|Chisinau|Transnistria
+Mongolia|Mongolian|Ulaanbaatar
+Montenegro|Montenegrin
+Morocco|Moroccan|Rabat
+Mozambique|Mozambican
+Myanmar|Burma|Burmese|Naypyidaw
+Namibia|Namibian
+Nepal|Nepali|Nepalese|Kathmandu
+Netherlands|Dutch
+New Zealand
+Nicaragua|Nicaraguan
+Niger|Nigerien|Niamey
+Nigeria|Nigerian|Abuja|Lagos|Boko Haram
+North Korea|North Korean|Pyongyang|DPRK
+North Macedonia|Macedonian|Skopje
+Norway|Norwegian|Oslo
+Oman|Omani|Muscat
+Pakistan|Pakistani|Islamabad
+Palestine|Palestinian|Gaza|West Bank|Hamas
+Panama|Panamanian
+Papua New Guinea|PNG|Port Moresby
+Paraguay|Paraguayan
+Peru|Peruvian|Lima
+Philippines|Philippine|Filipino|Manila
+Poland|Polish|Warsaw
+Portugal|Portuguese|Lisbon
+Qatar|Qatari|Doha
+Republic of the Congo|Congo-Brazzaville|Brazzaville
+Romania|Romanian|Bucharest
+Russia|Russian|Moscow|Kremlin
+Rwanda|Rwandan|Kigali
+Saudi Arabia|Saudi|Riyadh
+Senegal|Senegalese|Dakar
+Serbia|Serbian|Belgrade
+Sierra Leone
+Singapore|Singaporean
+Slovakia|Slovak|Bratislava
+Slovenia|Slovenian|Ljubljana
+Somalia|Somali|Mogadishu|al-Shabaab|Al-Shabaab
+Somaliland
+South Africa|South African|Pretoria|Johannesburg
+South Korea|South Korean|Seoul
+South Sudan|South Sudanese|Juba
+Spain|Spanish|Madrid
+Sri Lanka|Sri Lankan|Colombo
+Sudan|Sudanese|Khartoum
+Sweden|Swedish|Stockholm
+Switzerland|Swiss
+Syria|Syrian|Damascus
+Taiwan|Taiwanese|Taipei
+Tajikistan|Tajik|Dushanbe
+Tanzania|Tanzanian|Dodoma
+Thailand|Thai|Bangkok
+Timor-Leste|East Timor
+Togo|Togolese
+Trinidad and Tobago
+Tunisia|Tunisian|Tunis
+Turkey|Türkiye|Turkiye|Turkish|Ankara
+Turkmenistan|Turkmen
+Uganda|Ugandan|Kampala
+Ukraine|Ukrainian|Kyiv|Kiev|Crimea|Donbas
+United Arab Emirates|UAE|Emirati|Abu Dhabi|Dubai
+United Kingdom|UK|Britain|British|England|London
+United States|USA|America|American|Pentagon|White House
+Uruguay|Uruguayan
+Uzbekistan|Uzbek|Tashkent
+Venezuela|Venezuelan|Caracas
+Vietnam|Vietnamese|Hanoi
+Western Sahara
+Yemen|Yemeni|Houthi|Sanaa
+Zambia|Zambian|Lusaka
+Zimbabwe|Zimbabwean|Harare
+"""
+NO_BARE_NAME = {"Georgia"}   # also a US state, so only its other aliases count
+IGNORE_PHRASES = ["Indian Ocean", "Indian Premier League", "Guinea pig", "New Mexico", "New Guinea pig"]
+
+
+def _word(alias):
+    return re.compile(r"\b" + re.escape(alias) + r"(?:s)?\b")
+
+
+COUNTRY_PATS = [(99, re.compile(r"\bU\.S\.|\bUS\b"), "United States")]   # "US" only in capitals
+for _line in COUNTRY_DATA.strip().splitlines():
+    _parts = _line.split("|")
+    _label = _parts[0]
+    _aliases = ([] if _label in NO_BARE_NAME else [_label]) + _parts[1:]
+    for _a in _aliases:
+        COUNTRY_PATS.append((len(_a), _word(_a), _label))
+COUNTRY_PATS.sort(key=lambda x: -x[0])      # longest first: "South Sudan" before "Sudan"
+IGNORE_PATS = [_word(p) for p in IGNORE_PHRASES]
+
+
+def _scan(text):
+    found = []
+    for rx in IGNORE_PATS:
+        text = rx.sub(lambda m: " " * len(m.group()), text)
+    for _, rx, label in COUNTRY_PATS:
+        if rx.search(text):
+            if label not in found:
+                found.append(label)
+            text = rx.sub(lambda m: " " * len(m.group()), text)
+    return found
+
+
+def find_countries(title, summary=""):
+    """Countries named in the headline; if none, up to 2 from the start of the summary."""
+    found = _scan(title)
+    if not found and summary:
+        found = _scan(html.unescape(re.sub(r"<[^>]+>", " ", summary))[:300])[:2]
+    return found[:4]
+
+
 def is_excluded(title):
     t = norm(title)
     return any(p.search(t) for p in EXCL_PATS)
@@ -485,14 +695,65 @@ def matches(title, summary):
     return labels, themes, high
 
 
-def make_item(region, source, it, hits, now, themes=(), high=False):
+def make_item(region, source, it, hits, now, themes=(), high=False, countries=()):
     uid = hashlib.sha256(it["link"].encode()).hexdigest()[:16]
     return uid, {
         "id": uid, "region": region, "source": source, "title": it["title"],
         "link": it["link"], "published": it["published"],
         "ts": parse_ts(it["published"]) or now,
-        "matched": hits, "themes": list(themes), "high": high, "fetched_at": now,
+        "matched": hits, "themes": list(themes), "high": high, "countries": list(countries), "fetched_at": now,
     }
+
+
+# ---- Telegram alerts (optional) ----
+# Needs two GitHub secrets: TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID. Without them, alerts are skipped.
+ALERT_COUNTRIES = []     # e.g. ["Pakistan", "India"]; empty = alert on every HIGH story
+ALERT_MAX_AGE_H = 6      # ignore stories published longer ago than this
+ALERT_MAX_PER_RUN = 8    # avoid flooding your phone
+
+
+def send_telegram(text):
+    token = os.environ.get("TELEGRAM_BOT_TOKEN")
+    chat = os.environ.get("TELEGRAM_CHAT_ID")
+    if not token or not chat:
+        return False
+    data = urllib.parse.urlencode(
+        {"chat_id": chat, "text": text, "disable_web_page_preview": "true"}).encode()
+    try:
+        req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
+        urllib.request.urlopen(req, timeout=15).read()
+        return True
+    except Exception as e:
+        print(f"[!] Telegram send failed: {type(e).__name__}")   # never print the URL: it holds the token
+        return False
+
+
+def send_alerts(new_high):
+    if not new_high:
+        return
+    if not (os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
+        print(f"[i] {len(new_high)} new HIGH item(s); Telegram not configured, no alerts sent")
+        return
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=ALERT_MAX_AGE_H)
+    todo = []
+    for it in sorted(new_high, key=lambda i: i["ts"], reverse=True):
+        try:
+            fresh = datetime.fromisoformat(it["ts"]) >= cutoff
+        except ValueError:
+            fresh = False
+        if not fresh:
+            continue
+        if ALERT_COUNTRIES and not set(ALERT_COUNTRIES) & set(it.get("countries", [])):
+            continue
+        todo.append(it)
+    sent = 0
+    for it in todo[:ALERT_MAX_PER_RUN]:
+        where = ", ".join(it["countries"]) if it.get("countries") else it["region"]
+        msg = f"\U0001F534 HIGH | {where}\n{it['title']}\n[{it['source']}] {', '.join(it['matched'][:3])}\n{it['link']}"
+        sent += send_telegram(msg)
+    if len(todo) > ALERT_MAX_PER_RUN:
+        send_telegram(f"+{len(todo) - ALERT_MAX_PER_RUN} more HIGH stories this run. Open the dashboard for the full list.")
+    print(f"Alerts: {sent} sent, {len(todo)} eligible")
 
 
 def fetch_one(feed):
@@ -522,9 +783,14 @@ def load_existing():
 
 
 def main():
+    if "--test-alert" in sys.argv:
+        ok = send_telegram("\u2705 OSINT monitor: Telegram alerts are working.")
+        print("Telegram test:", "sent" if ok else "FAILED (check the two secrets)")
+        return
     existing, old_meta = load_existing()
+    first_run = not existing
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    new_count, fallback, status, failed = 0, [], {}, []
+    new_count, fallback, status, failed, new_high = 0, [], {}, [], []
 
     with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         results = list(pool.map(fetch_one, FEEDS))
@@ -545,10 +811,13 @@ def main():
                     spare += 1
                     fallback.append((region, source, it))
                 continue
-            uid, item = make_item(region, source, it, hits, now, themes, high)
+            uid, item = make_item(region, source, it, hits, now, themes, high,
+                                  find_countries(it["title"], it["summary"]))
             if uid not in existing:
                 existing[uid] = item
                 new_count += 1
+                if high:
+                    new_high.append(item)
 
     if len(failed) == len(FEEDS):
         print("[!] every feed failed, keeping old data")
@@ -562,6 +831,8 @@ def main():
             existing[uid] = item
             new_count += 1
 
+    if not first_run:        # the very first run would flood you with old stories
+        send_alerts(new_high)
     status_changed = status != old_meta.get("feed_status")
     if new_count or status_changed or not OUT.exists():
         items = sorted(existing.values(), key=lambda i: i.get("ts") or "", reverse=True)[:MAX_ITEMS]

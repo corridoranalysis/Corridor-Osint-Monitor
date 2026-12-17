@@ -12,7 +12,15 @@
   .cursor { display:inline-block; width:9px; height:1em; background:var(--accent); vertical-align:text-bottom; animation:blink 1s steps(1) infinite; }
   @keyframes blink { 50% { opacity:0; } }
   .updated { font-size:12px; color:var(--muted); }
-  .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:14px 0; }
+  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
+  @media (max-width:560px) { .stats { grid-template-columns:repeat(2,1fr); } }
+  .trow { display:grid; grid-template-columns:110px 1fr 230px; gap:8px; align-items:center; padding:3px 0; cursor:pointer; font-size:12px; }
+  .trow:hover .tname { color:var(--accent); }
+  .tbar { height:8px; background:var(--line); }
+  .tbar i { display:block; height:100%; background:var(--accent); }
+  @media (max-width:560px) { .trow { grid-template-columns:100px 1fr; } .tval { grid-column:1 / -1; } }
+  .ctag { background:transparent; border:1px solid var(--line); color:var(--text); cursor:pointer; }
+  .note { margin-top:8px; line-height:1.5; }
   .stat { background:var(--card); border:1px solid var(--line); padding:10px 12px; }
   .stat b { display:block; font-size:22px; color:var(--accent); }
   .stat span { font-size:12px; color:var(--muted); }
@@ -48,19 +56,25 @@
     <div class="stat"><b id="s-total">0</b><span>items tracked</span></div>
     <div class="stat"><b id="s-sources">0</b><span>sources reachable</span></div>
     <div class="stat"><b id="s-kw">0</b><span>phrases tracked</span></div>
+    <div class="stat"><b id="s-threat">0</b><span id="s-threat-l">global threat</span></div>
   </div>
   <details id="health" hidden><summary id="hsum"></summary><div id="hlist"></div></details>
+  <details id="threat" open><summary>country threat levels (last 72 hours, click a country to filter)</summary>
+    <div id="tlist"></div>
+    <div class="note">How the score works: each story from the last 72 hours counts by its theme (armed conflict and weapons count most), doubles if it is HIGH priority, and fades with a 24-hour half-life. A country scores higher when more independent sources report on it. The global figure is the average of the ten highest country scores. Scores run 0 to 100: Low, Guarded, Elevated, High, Severe. This measures recent news volume and severity from the monitored sources. It is not a prediction and not an assessment of real-world risk.</div>
+  </details>
 
   <div class="controls">
     <input id="q" placeholder="search headlines…" aria-label="Search headlines">
     <select id="region" aria-label="Filter by region"><option value="">all regions</option></select>
+    <select id="country" aria-label="Filter by country"><option value="">all countries</option></select>
     <select id="source" aria-label="Filter by source"><option value="">all sources</option></select>
   </div>
   <div id="chips"></div>
   <div id="count"></div>
   <div id="list"></div>
   <button id="more" hidden>show more</button>
-  <footer>headlines and links from public RSS feeds · content belongs to the original publishers · matched automatically by keyword, not verified</footer>
+  <footer>headlines and links from public RSS feeds · content belongs to the original publishers · matched automatically by keyword; threat scores reflect news volume, not verified facts</footer>
 </div>
 
 <script>
@@ -110,7 +124,7 @@ async function load() {
   rsel.innerHTML = '<option value="">all regions</option>';
   (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
   rsel.value = rcur;
-  fillSources(); renderChips(); render();
+  fillSources(); updateCountries(); renderThreat(); renderChips(); render();
 }
 
 function renderChips() {
@@ -125,10 +139,78 @@ function renderChips() {
   ((DATA.meta || {}).themes || []).forEach(t => add(t, t === activeTheme, () => { activeTheme = activeTheme === t ? null : t; }));
 }
 
+// SCORE-START
+const THEME_W = { "Security & conflict": 3, "Weapons & nuclear": 3, "Political": 2, "Maritime & chokepoints": 2,
+  "Humanitarian & social": 2, "Cyber & information": 1.5, "Economic": 1.5, "Diplomatic & legal": 1.5,
+  "Trade, energy & supply chain": 1, "Imagery & OSINT methods": 0.5 };
+const WINDOW_H = 72, HALF_LIFE_H = 24, K_COUNTRY = 60;   // K_COUNTRY: raise it if too many countries read 'Severe'
+
+function itemWeight(i, now) {
+  const ws = (i.themes || []).map(t => THEME_W[t] || 1).sort((a, b) => b - a);
+  if (!ws.length) return 0;
+  let w = ws[0] + 0.3 * ws.slice(1).reduce((a, b) => a + b, 0);
+  if (i.high) w *= 2;
+  const age = Math.max(0, (now - new Date(i.ts || i.fetched_at)) / 36e5);
+  if (isNaN(age) || age > WINDOW_H) return 0;
+  return w * Math.pow(0.5, age / HALF_LIFE_H);
+}
+
+function computeThreat(items, now) {
+  now = now || Date.now();
+  const by = {};
+  items.forEach(i => {
+    const w = itemWeight(i, now); if (!w) return;
+    (i.countries || []).forEach(c => {
+      const o = by[c] || (by[c] = { raw: 0, n: 0, hi: 0, src: new Set() });
+      o.raw += w; o.n++; if (i.high) o.hi++; o.src.add(i.source);
+    });
+  });
+  Object.values(by).forEach(o => {
+    o.raw *= 1 + 0.15 * Math.min(o.src.size - 1, 5);
+    o.score = Math.round(100 * (1 - Math.exp(-o.raw / K_COUNTRY)));
+  });
+  const top = Object.values(by).map(o => o.score).sort((a, b) => b - a).slice(0, 10);
+  return { by, global: Math.round(top.reduce((a, b) => a + b, 0) / 10) };
+}
+
+function threatLevel(s) { return s < 20 ? "Low" : s < 40 ? "Guarded" : s < 60 ? "Elevated" : s < 80 ? "High" : "Severe"; }
+// SCORE-END
+
+function updateCountries() {
+  const counts = {};
+  DATA.items.forEach(i => (i.countries || []).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
+  const sel = $("country"), cur = sel.value;
+  sel.innerHTML = '<option value="">all countries</option>';
+  Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).forEach(c => {
+    const o = document.createElement("option"); o.value = c; o.textContent = c + " (" + counts[c] + ")"; sel.appendChild(o);
+  });
+  sel.value = counts[cur] ? cur : "";
+}
+
+function renderThreat() {
+  const t = computeThreat(DATA.items);
+  $("s-threat").textContent = t.global;
+  $("s-threat-l").textContent = "global threat · " + threatLevel(t.global);
+  const rows = Object.entries(t.by).sort((a, b) => b[1].score - a[1].score).slice(0, 10);
+  const box = $("tlist"); box.innerHTML = "";
+  if (!rows.length) { box.textContent = "no scored stories in the last 72 hours"; return; }
+  rows.forEach(([name, o]) => {
+    const row = document.createElement("div"); row.className = "trow";
+    row.onclick = () => { $("country").value = name; shown = PAGE; render(); window.scrollTo({ top: $("count").offsetTop - 20, behavior: "smooth" }); };
+    const n = document.createElement("span"); n.className = "tname"; n.textContent = name;
+    const bar = document.createElement("span"); bar.className = "tbar";
+    const fill = document.createElement("i"); fill.style.width = o.score + "%"; bar.appendChild(fill);
+    const v = document.createElement("span"); v.className = "tval";
+    v.textContent = o.score + " " + threatLevel(o.score) + " · " + o.n + " stories" + (o.hi ? ", " + o.hi + " HIGH" : "");
+    row.append(n, bar, v); box.appendChild(row);
+  });
+}
+
 function render() {
   const q = $("q").value.toLowerCase(), src = $("source").value, reg = $("region").value;
   const rows = DATA.items.filter(i =>
     (!q || i.title.toLowerCase().includes(q)) &&
+    (!$("country").value || (i.countries || []).includes($("country").value)) &&
     (!reg || i.region === reg) &&
     (!src || i.source === src) &&
     (!activeTheme || (i.themes || []).includes(activeTheme)) &&
@@ -144,6 +226,8 @@ function render() {
     m.appendChild(s);
     if (i.high) { const h = document.createElement("span"); h.className = "tag hi"; h.textContent = "HIGH"; m.appendChild(h); }
     i.matched.slice(0, 3).forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
+    (i.countries || []).slice(0, 3).forEach(c => { const t = document.createElement("span"); t.className = "tag ctag"; t.textContent = c;
+      t.onclick = () => { $("country").value = c; shown = PAGE; render(); }; m.appendChild(t); });
     d.append(a, m); list.appendChild(d);
   });
   $("more").hidden = rows.length <= shown;
@@ -152,6 +236,7 @@ function render() {
 $("q").addEventListener("input", () => { shown = PAGE; render(); });
 $("region").addEventListener("change", () => { shown = PAGE; $("source").value = ""; fillSources(); render(); });
 $("source").addEventListener("change", () => { shown = PAGE; render(); });
+$("country").addEventListener("change", () => { shown = PAGE; render(); });
 $("more").addEventListener("click", () => { shown += PAGE; render(); });
 load();
 setInterval(load, 5 * 60 * 1000);
