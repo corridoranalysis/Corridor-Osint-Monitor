@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-17T02:09:23+00:00",
-  "schema": 2,
+  "updated": "2026-12-17T02:41:23+00:00",
+  "schema": 3,
   "themes": [
    "Political",
    "Security & conflict",
@@ -199,7 +199,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": true
+    "ok": false
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -243,7 +243,7 @@
    },
    "Colombia Reports": {
     "region": "South America",
-    "ok": false
+    "ok": true
    },
    "InSight Crime": {
     "region": "Latin America",
@@ -291,7 +291,7 @@
    },
    "The Africa Report": {
     "region": "Africa",
-    "ok": false
+    "ok": true
    },
    "Premium Times": {
     "region": "Sub-Saharan Africa",
@@ -379,7 +379,7 @@
    },
    "Asharq Al-Awsat": {
     "region": "MENA",
-    "ok": false
+    "ok": true
    },
    "Egypt Independent": {
     "region": "MENA",
@@ -415,7 +415,7 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": true
+    "ok": false
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -435,7 +435,7 @@
    },
    "TOLOnews": {
     "region": "South Asia",
-    "ok": false
+    "ok": true
    },
    "Kuensel (Bhutan)": {
     "region": "South Asia",
@@ -463,7 +463,7 @@
    },
    "Rappler": {
     "region": "Southeast Asia",
-    "ok": false
+    "ok": true
    },
    "VnExpress International": {
     "region": "Southeast Asia",
@@ -589,6 +589,128 @@
  },
  "items": [
   {
+   "id": "7c8611a645a7b5fd",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "IMF says no talks with govt on new provinces",
+   "link": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
+   "published": "Thu, 17 Dec 2026 07:39:35 +0500",
+   "ts": "2026-12-17T02:39:35+00:00",
+   "matched": [
+    "foreign exchange reserves",
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "9e57ac3fdfc4a1fb",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "LIVE UPDATES: Impeachment trial of Vice President Sara Duterte",
+   "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+   "published": "Thu, 17 Dec 2026 10:38:46 +0800",
+   "ts": "2026-12-17T02:38:46+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "f60684537abbcc68",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
+   "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+   "published": "Thu, 17 Dec 2026 02:32:47 GMT",
+   "ts": "2026-12-17T02:32:47+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "0493047640111440",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "R4+E4 moot to renew push for US-Iran peace process revival",
+   "link": "https://www.dawn.com/news/2051811/r4e4-moot-to-renew-push-for-us-iran-peace-process-revival",
+   "published": "Thu, 17 Dec 2026 07:31:12 +0500",
+   "ts": "2026-12-17T02:31:12+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "c939f682d4136eb5",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Pentagon funds mystery buyer of Brazil rare earth mine tied to Lutnick's ex-firm: Report",
+   "link": "https://www.hindustantimes.com/world-news/us-news/pentagon-funds-mystery-buyer-of-brazil-rare-earth-mine-tied-to-lutnicks-ex-firm-report-101797473048786.html",
+   "published": "Thu, 17 Dec 2026 07:50:01 +0530",
+   "ts": "2026-12-17T02:20:01+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Brazil"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "af7ce87a9a896634",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Australia’s opposition plans to summon Woolworths executives over cyberattack",
+   "link": "https://www.straitstimes.com/asia/australianz/australias-opposition-plans-to-summon-woolworths-executives-over-cyberattack",
+   "published": "Thu, 17 Dec 2026 10:19:00 +0800",
+   "ts": "2026-12-17T02:19:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
    "id": "6a1269f747990222",
    "region": "East Asia",
    "source": "SCMP Asia",
@@ -603,7 +725,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "3d20779e4a3868c6",
@@ -620,13 +745,14 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "4ff6fd9eef1ec51e",
    "region": "Australia & NZ",
    "source": "ABC News Australia",
-   "title": "Breaking: Former fighter pilot on way to US as part of extradition",
+   "title": "Former fighter pilot on way to US as part of extradition",
    "link": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556",
    "published": "Thu, 17 Dec 2026 01:46:33 +0000",
    "ts": "2026-12-17T01:46:33+00:00",
@@ -637,7 +763,10 @@
     "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "0472707eb3afeff5",
@@ -654,7 +783,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e5f786e9b3797dbf",
@@ -671,24 +803,28 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
-   "id": "f60684537abbcc68",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Australia cyber-attack live updates: Woolworths sheds $7bn in share market value; ANZ boss urges customers to bank as normal",
-   "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-   "published": "Thu, 17 Dec 2026 01:39:48 GMT",
-   "ts": "2026-12-17T01:39:48+00:00",
+   "id": "9cf0ca706c280500",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
+   "link": "https://www.rappler.com/philippines/rodrigo-duterte-trial-international-criminal-court-hague-updates-videos/",
+   "published": "Thu, 17 Dec 2026 09:40:00 +0800",
+   "ts": "2026-12-17T01:40:00+00:00",
    "matched": [
-    "cyberattack"
+    "ICC arrest warrant"
    ],
    "themes": [
-    "Cyber & information"
+    "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "c3d15d027f36401c",
@@ -705,7 +841,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7f780a67ce132549",
@@ -722,7 +861,11 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "Sudan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "6d41dc156fca3ef7",
@@ -740,7 +883,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "10e4d74eb5b93f82",
@@ -757,7 +903,10 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "47019b0f8526bb53",
@@ -774,7 +923,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "273056dde9f61344",
@@ -791,7 +943,10 @@
     "Humanitarian & social"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7815d3d24942d34b",
@@ -808,7 +963,12 @@
     "Maritime & chokepoints"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Yemen",
+    "Saudi Arabia",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e9c0bd453b012734",
@@ -825,7 +985,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "4e7e31801d650750",
@@ -842,7 +1005,11 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "China",
+    "Mali"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "b5792d8d28c51a9f",
@@ -860,7 +1027,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "452c6c0972cb9df5",
@@ -879,7 +1049,11 @@
     "Humanitarian & social"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "d4aecd9e7e233768",
@@ -896,7 +1070,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "1842638eb9b966d4",
@@ -913,7 +1090,8 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "88a2b3380a63bec8",
@@ -930,7 +1108,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "0a0f945e01a87926",
@@ -947,7 +1128,28 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "North Korea"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "c03c7fd59e00c80c",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Judgment day: Impeachment court decides on political fate of Sara Duterte",
+   "link": "https://www.rappler.com/philippines/senate-court-decides-fate-sara-duterte-impeachment-trial-december-17-2026/",
+   "published": "Thu, 17 Dec 2026 07:00:00 +0800",
+   "ts": "2026-12-16T23:00:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "b4e29a8483693065",
@@ -964,7 +1166,10 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "c4835aa641638ee1",
@@ -981,7 +1186,10 @@
     "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "b3b62c33a921bc79",
@@ -998,7 +1206,11 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "1f21b1503fdf162f",
@@ -1015,7 +1227,11 @@
     "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "567d2553f12ebb98",
@@ -1032,7 +1248,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "381ed0648b8c16fc",
@@ -1049,7 +1268,12 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia",
+    "Ukraine",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e22d904cbd0cf4ad",
@@ -1066,7 +1290,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "dc245fbda11507be",
@@ -1083,7 +1310,10 @@
     "Trade, energy & supply chain"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "8fc6a7200da10f83",
@@ -1100,7 +1330,12 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Nepal",
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "87191a315696f389",
@@ -1117,7 +1352,11 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e399a2dfc0c15b05",
@@ -1134,24 +1373,12 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "bd898594949495c2",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-   "link": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-   "published": "Wed, 16 Dec 2026 18:30:20 +0000",
-   "ts": "2026-12-16T18:30:20+00:00",
-   "matched": [
-    "troop buildup"
+   "countries": [
+    "Nepal",
+    "Israel",
+    "Syria"
    ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "375e468d34363b7c",
@@ -1168,7 +1395,8 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "1639ed0f74a30c08",
@@ -1185,7 +1413,13 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel",
+    "India",
+    "Nepal",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "486b8d9a3ab62375",
@@ -1202,7 +1436,32 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Cuba"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "03d3f4977f548c46",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Fierce Battles to Break Houthi Siege of Mountain Villages in Taiz",
+   "link": "https://english.aawsat.com/node/5353526",
+   "published": "Wed, 16 Dec 2026 17:29:50 +0000",
+   "ts": "2026-12-16T17:29:50+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "24938299c09fbcd9",
@@ -1219,7 +1478,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ea6fcc1976a79597",
@@ -1236,7 +1499,11 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "Sudan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "763f6272ad6f4af1",
@@ -1253,7 +1520,11 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "84656f7f541380ab",
@@ -1270,7 +1541,10 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "55796a971e6946cb",
@@ -1287,7 +1561,12 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Nepal",
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7c6378c8f1b4e65a",
@@ -1304,7 +1583,12 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Nepal",
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "11fddc666dd201ae",
@@ -1321,7 +1605,11 @@
     "Weapons & nuclear"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine",
+    "France"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ed6f2b32baa820d2",
@@ -1341,7 +1629,12 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Sudan",
+    "United Arab Emirates",
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7be6cb3f44220dd2",
@@ -1358,7 +1651,10 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "3c6de7851db2cb53",
@@ -1375,7 +1671,87 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "f294af858094c633",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Macron Vows Interceptors for Ukraine, Jabs at Trump Over Peace Talks",
+   "link": "https://english.aawsat.com/node/5353443",
+   "published": "Wed, 16 Dec 2026 14:54:49 +0000",
+   "ts": "2026-12-16T14:54:49+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "97509e774ab451b0",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Saudi Arabia Strongly Condemns Terrorist Attack in Pakistan",
+   "link": "https://english.aawsat.com/node/5353438",
+   "published": "Wed, 16 Dec 2026 14:45:36 +0000",
+   "ts": "2026-12-16T14:45:36+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "f82368c40ad26bbe",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "FACT CHECK: Supreme Court did not dismiss Sara Duterte’s impeachment trial",
+   "link": "https://www.rappler.com/newsbreak/fact-check/supreme-court-not-dismiss-sara-duterte-impeachment-trial/",
+   "published": "Wed, 16 Dec 2026 22:39:40 +0800",
+   "ts": "2026-12-16T14:39:40+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "ab8aad79adaab9e4",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Prosecution: Sara Duterte’s explanations in impeachment trial ‘ampaw’ | The wRap",
+   "link": "https://www.rappler.com/video/daily-wrap/december-16-2026/",
+   "published": "Wed, 16 Dec 2026 22:00:00 +0800",
+   "ts": "2026-12-16T14:00:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "8fbc68df48a0dcc7",
@@ -1392,7 +1768,8 @@
     "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ac970caaeb05605d",
@@ -1409,7 +1786,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "07af931f0d706cfc",
@@ -1426,7 +1806,8 @@
     "Economic"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7593e1d43e3ea2a4",
@@ -1443,7 +1824,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "98e7fdfbecf24908",
@@ -1460,7 +1844,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ae1268df3df55594",
@@ -1477,7 +1864,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "5b585b7e2d66579f",
@@ -1495,7 +1885,10 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "France"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "87128b74b579d261",
@@ -1512,7 +1905,10 @@
     "Economic"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "f3c076b8aaf25d24",
@@ -1529,7 +1925,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "b0df6a99c68e1979",
@@ -1546,7 +1946,8 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7154f00452472845",
@@ -1563,24 +1964,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "2be256e5456f9d5a",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "(LEAD) N. Korea fires close-range ballistic missiles toward Yellow Sea: JCS",
-   "link": "https://en.yna.co.kr/view/AEN20261209009151315",
-   "published": "Wed, 16 Dec 2026 18:35:58 +0900",
-   "ts": "2026-12-16T09:35:58+00:00",
-   "matched": [
-    "ballistic missile"
+   "countries": [
+    "Poland"
    ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "6383226c96527c66",
@@ -1597,7 +1984,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "North Korea",
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "221a8f9304ff2515",
@@ -1614,24 +2005,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "942301907e22ffbf",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "(URGENT) N. Korea fires multiple close-range ballistic missiles from North Phyongan area: JCS",
-   "link": "https://en.yna.co.kr/view/AEN20261216010600315",
-   "published": "Wed, 16 Dec 2026 17:50:35 +0900",
-   "ts": "2026-12-16T08:50:35+00:00",
-   "matched": [
-    "ballistic missile"
+   "countries": [
+    "North Korea",
+    "South Korea"
    ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "6e41793839a6391a",
@@ -1648,7 +2026,31 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "55900b2a04562eaf",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition: Houthi Cruise Missile Fired at Riyadh Region Intercepted and Destroyed",
+   "link": "https://english.aawsat.com/node/5353277",
+   "published": "Wed, 16 Dec 2026 08:40:50 +0000",
+   "ts": "2026-12-16T08:40:50+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "90325cd67bb4c905",
@@ -1665,7 +2067,12 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "China",
+    "Japan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "8ce1d55d5bb00bf4",
@@ -1682,7 +2089,10 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Kazakhstan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "912a0daed4ad3a68",
@@ -1699,7 +2109,10 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Rwanda"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "49707e631cdb483a",
@@ -1716,7 +2129,8 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "0951af497ab84a0b",
@@ -1733,7 +2147,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Myanmar"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "b6debad17379927e",
@@ -1750,7 +2167,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7d0814a0316ca442",
@@ -1767,7 +2188,8 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "9b6a9128ae19e62d",
@@ -1784,7 +2206,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "a55ec8daf22dfd3f",
@@ -1801,7 +2227,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Brazil"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "61581659e6a99a89",
@@ -1818,7 +2247,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "622586b5856352b8",
@@ -1835,7 +2267,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e5f2d4dfdf1855c6",
@@ -1852,24 +2287,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "ac5a1a4253fa3598",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "A week on, mystery shrouds Bank of Khyber cyberattack",
-   "link": "https://www.dawn.com/news/2051486/a-week-on-mystery-shrouds-bank-of-khyber-cyberattack",
-   "published": "Wed, 16 Dec 2026 10:13:43 +0500",
-   "ts": "2026-12-16T05:13:43+00:00",
-   "matched": [
-    "cyberattack"
+   "countries": [
+    "Russia"
    ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "8491a77ac5de42fa",
@@ -1886,7 +2307,11 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7cd9d66cdadf07ef",
@@ -1903,7 +2328,11 @@
     "Weapons & nuclear"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Australia",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "1b8b5752478dc230",
@@ -1920,24 +2349,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "5e994e0bf3a94cb3",
-   "region": "Southeast Asia",
-   "source": "Straits Times",
-   "title": "Australia probes criminal links to cyberattacks, Albanese urges AI safeguards",
-   "link": "https://www.straitstimes.com/asia/australianz/australia-probes-criminal-links-to-cyberattacks-albanese-urges-ai-safeguards",
-   "published": "Wed, 16 Dec 2026 08:14:48 +0800",
-   "ts": "2026-12-16T00:14:48+00:00",
-   "matched": [
-    "cyberattack"
+   "countries": [
+    "New Zealand"
    ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "5f57ea17f2f282d3",
@@ -1954,7 +2369,11 @@
     "Maritime & chokepoints"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7f0bfacea5a85355",
@@ -1971,7 +2390,11 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "cc3fb478b5fdc124",
@@ -1988,24 +2411,12 @@
     "Maritime & chokepoints"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "6a50af7926cb0df1",
-   "region": "Southeast Asia",
-   "source": "Straits Times",
-   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
-   "link": "https://www.straitstimes.com/asia/south-asia/separatist-militants-kill-10-civilians-soldier-in-pakistan-days-after-barrick-mine-attack-army-says",
-   "published": "Wed, 16 Dec 2026 04:14:09 +0800",
-   "ts": "2026-12-15T20:14:09+00:00",
-   "matched": [
-    "militants"
+   "countries": [
+    "United States",
+    "Ghana",
+    "Iran"
    ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "995f657139263363",
@@ -2022,7 +2433,10 @@
     "Political"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Haiti"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "0552dd5addb9ece4",
@@ -2039,7 +2453,12 @@
     "Maritime & chokepoints"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "Pakistan",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "9cf9f1939965766c",
@@ -2056,7 +2475,10 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "bdd6edbc43d6a0ce",
@@ -2073,7 +2495,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "488fd7c8aef47dc2",
@@ -2090,7 +2515,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Venezuela"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "23a32592a022a1c8",
@@ -2107,7 +2535,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Venezuela"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "311cf8851769bbec",
@@ -2124,7 +2555,8 @@
     "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e2dbff23f646606d",
@@ -2141,7 +2573,8 @@
     "Political"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "d34cf1f5eab8afae",
@@ -2158,7 +2591,8 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "5ef553c25ec2a548",
@@ -2175,7 +2609,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "45df3661d0cdbadd",
@@ -2192,7 +2629,8 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "cd13ad577d5bccec",
@@ -2209,7 +2647,31 @@
     "Trade, energy & supply chain"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "7c895c2622c8313b",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "Afghanistan-Pakistan Clashes: Over 1,200 Civilian Casualties - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xQldZZWtsSkpBLXc1WVB0NmFya3JyYjdNZWVoRFl5UFAwN1pZS1lsel91SE4weW5ya1NNZ19jc01QMGJqV2ZmcTFjYm0?oc=5",
+   "published": "Tue, 15 Dec 2026 06:05:31 GMT",
+   "ts": "2026-12-15T06:05:31+00:00",
+   "matched": [
+    "civilian casualties"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "b190ac9dbb60c149",
@@ -2226,7 +2688,10 @@
     "Diplomatic & legal"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Myanmar"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "6a89fae42405299f",
@@ -2243,24 +2708,8 @@
     "Political"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "a25934c2e1e99d37",
-   "region": "South Asia",
-   "source": "Indian Express",
-   "title": "US-Iran War Live Updates: Iran defies US naval blockade, says it continues to sell crude oil",
-   "link": "https://indianexpress.com/article/world/us-iran-israel-war-live-updates-trump-modi-trade-deal-tariffs-gulf-attack-strait-of-hormuz-shipping-oil-prices-today-11005832/",
-   "published": "Tue, 15 Dec 2026 01:03:42 +0000",
-   "ts": "2026-12-15T01:03:42+00:00",
-   "matched": [
-    "naval blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ef6ce75f10b1147e",
@@ -2277,7 +2726,10 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ad7d61ed04765ddf",
@@ -2294,24 +2746,10 @@
     "Economic"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "3f87980ebde479ad",
-   "region": "South Asia",
-   "source": "Indian Express",
-   "title": "2 Indian sailors missing, 3 injured after ship attacked in Hormuz",
-   "link": "https://indianexpress.com/article/world/indian-crew-missing-injured-uae-vessel-msv-emirates-attack-strait-of-hormuz-oman-mea-11005599/",
-   "published": "Mon, 14 Dec 2026 15:22:21 +0000",
-   "ts": "2026-12-14T15:22:21+00:00",
-   "matched": [
-    "shipping attack"
+   "countries": [
+    "Haiti"
    ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "224b8adf97679b15",
@@ -2328,7 +2766,10 @@
     "Political"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "5026ee41e5d9a971",
@@ -2345,7 +2786,11 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "3e87d7f85f288871",
@@ -2362,7 +2807,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Kenya"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "fc7dd13c2561795d",
@@ -2379,7 +2827,10 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "05d20490505b3db2",
@@ -2396,7 +2847,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Somalia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "9b53cb8cca3fa385",
@@ -2413,7 +2867,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "7100a87ceb2e6819",
@@ -2430,7 +2887,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "ef82d881fdb8f2f4",
@@ -2447,7 +2907,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Thailand"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "9fd61a344ce3175c",
@@ -2464,7 +2927,10 @@
     "Diplomatic & legal"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Myanmar"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "2aa3cdbc2d848bed",
@@ -2481,26 +2947,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
-  },
-  {
-   "id": "f86d72808ab8a0b8",
-   "region": "South Asia",
-   "source": "Indian Express",
-   "title": "US-Iran War: At least 55 killed in Saudi airstrikes on Houthi-run detention facility in Yemen, says report",
-   "link": "https://indianexpress.com/article/world/us-iran-israel-war-live-updates-trump-bessent-tehran-khamenei-indian-sailors-hormuz-attack-oil-prices-today-11003332/",
-   "published": "Sat, 12 Dec 2026 23:57:38 +0000",
-   "ts": "2026-12-12T23:57:38+00:00",
-   "matched": [
-    "airstrike",
-    "Houthi"
+   "countries": [
+    "Germany"
    ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "c586f9478c967ae5",
@@ -2517,7 +2967,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "e0e913fe7d23eb3a",
@@ -2535,7 +2988,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "1cb9051f19a5941f",
@@ -2552,7 +3008,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "a509ac2fed14869b",
@@ -2569,7 +3028,10 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "80f04d467d096c86",
@@ -2586,7 +3048,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "4ac1640c2c9229fe",
@@ -2603,7 +3068,50 @@
     "Cyber & information"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "2f85855b06bea6dc",
+   "region": "South America",
+   "source": "Colombia Reports",
+   "title": "“Friends” of Colombia’s former president and opposition leader “want to kill me”: De la Espriella",
+   "link": "https://colombiareports.com/friends-of-colombias-former-president-and-opposition-leader-want-to-kill-me-de-la-espriella/",
+   "published": "Thu, 10 Dec 2026 14:47:46 +0000",
+   "ts": "2026-12-10T14:47:46+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Colombia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "116420241b39eba2",
+   "region": "South America",
+   "source": "Colombia Reports",
+   "title": "Drone attack in northeast Colombia: 2 dead, 15 injured",
+   "link": "https://colombiareports.com/drone-attack-in-northeast-colombia-2-dead-15-injured/",
+   "published": "Thu, 10 Dec 2026 12:26:00 +0000",
+   "ts": "2026-12-10T12:26:00+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Colombia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "952e877bf52689ea",
@@ -2620,7 +3128,10 @@
     "Security & conflict"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Switzerland"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "750ad40b5f85b6ce",
@@ -2637,7 +3148,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Albania"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "6a0ab8b86cae9276",
@@ -2654,7 +3168,10 @@
     "Political"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Venezuela"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "6dd874653d31cb45",
@@ -2671,7 +3188,10 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "db8f6855e1ae98a8",
@@ -2688,7 +3208,11 @@
     "Diplomatic & legal"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Costa Rica",
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "a8a70b7d510aa473",
@@ -2705,7 +3229,10 @@
     "Security & conflict"
    ],
    "high": true,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
    "id": "3fda85a40dc154ad",
@@ -2726,7 +3253,11 @@
     "Maritime & chokepoints"
    ],
    "high": false,
-   "fetched_at": "2026-12-17T02:09:23+00:00"
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T02:41:23+00:00"
   }
  ]
 }
