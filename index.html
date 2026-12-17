@@ -28,6 +28,7 @@
   .item a:hover { color:var(--accent); }
   .meta { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px; font-size:12px; color:var(--muted); }
   .tag { padding:1px 8px; background:var(--tag); color:var(--tag-text); }
+  .tag.hi { background:var(--accent); color:var(--accent-text); font-weight:700; }
   .msg { text-align:center; color:var(--muted); padding:30px 0; }
   #more { display:block; margin:14px auto; }
   #err { padding:8px 12px; border:1px solid #7f1d1d; color:#fca5a5; font-size:13px; margin:12px 0; }
@@ -46,7 +47,7 @@
   <div class="stats">
     <div class="stat"><b id="s-total">0</b><span>items tracked</span></div>
     <div class="stat"><b id="s-sources">0</b><span>sources reachable</span></div>
-    <div class="stat"><b id="s-kw">0</b><span>keywords</span></div>
+    <div class="stat"><b id="s-kw">0</b><span>phrases tracked</span></div>
   </div>
   <details id="health" hidden><summary id="hsum"></summary><div id="hlist"></div></details>
 
@@ -65,7 +66,7 @@
 <script>
 const $ = id => document.getElementById(id);
 const PAGE = 100;
-let DATA = { items: [], meta: {} }, activeKw = null, shown = PAGE;
+let DATA = { items: [], meta: {} }, activeTheme = null, highOnly = false, shown = PAGE;
 
 function ago(iso) {
   const m = Math.round((Date.now() - new Date(iso)) / 60000);
@@ -98,7 +99,7 @@ async function load() {
   const names = Object.keys(status), bad = names.filter(n => !status[n].ok);
   $("s-total").textContent = DATA.items.length;
   $("s-sources").textContent = names.length ? (names.length - bad.length) + "/" + names.length : (m.sources || []).length;
-  $("s-kw").textContent = (m.keywords || []).length;
+  $("s-kw").textContent = m.keyword_count || (m.keywords || []).length;
   $("health").hidden = !bad.length;
   if (bad.length) {
     $("hsum").textContent = bad.length + " source(s) unreachable in the last run";
@@ -114,13 +115,14 @@ async function load() {
 
 function renderChips() {
   const box = $("chips"); box.innerHTML = "";
-  ((DATA.meta || {}).keywords || []).forEach(k => {
+  const add = (label, on, fn) => {
     const c = document.createElement("span");
-    c.className = "chip" + (k === activeKw ? " on" : "");
-    c.textContent = k;
-    c.onclick = () => { activeKw = activeKw === k ? null : k; shown = PAGE; renderChips(); render(); };
+    c.className = "chip" + (on ? " on" : "");
+    c.textContent = label; c.onclick = () => { fn(); shown = PAGE; renderChips(); render(); };
     box.appendChild(c);
-  });
+  };
+  add("! high priority", highOnly, () => { highOnly = !highOnly; });
+  ((DATA.meta || {}).themes || []).forEach(t => add(t, t === activeTheme, () => { activeTheme = activeTheme === t ? null : t; }));
 }
 
 function render() {
@@ -129,7 +131,8 @@ function render() {
     (!q || i.title.toLowerCase().includes(q)) &&
     (!reg || i.region === reg) &&
     (!src || i.source === src) &&
-    (!activeKw || i.matched.includes(activeKw)));
+    (!activeTheme || (i.themes || []).includes(activeTheme)) &&
+    (!highOnly || i.high));
   $("count").textContent = rows.length + " result" + (rows.length === 1 ? "" : "s");
   const list = $("list"); list.innerHTML = "";
   if (!rows.length) { const e = document.createElement("div"); e.className = "msg"; e.textContent = "no matching items"; list.appendChild(e); $("more").hidden = true; return; }
@@ -139,7 +142,8 @@ function render() {
     const m = document.createElement("div"); m.className = "meta";
     const s = document.createElement("span"); s.textContent = "[" + i.source + "] " + (i.region || "") + " · " + ago(i.ts || i.fetched_at);
     m.appendChild(s);
-    i.matched.forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
+    if (i.high) { const h = document.createElement("span"); h.className = "tag hi"; h.textContent = "HIGH"; m.appendChild(h); }
+    i.matched.slice(0, 3).forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
     d.append(a, m); list.appendChild(d);
   });
   $("more").hidden = rows.length <= shown;
