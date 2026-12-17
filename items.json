@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T02:41:23+00:00",
+  "updated": "2026-12-17T03:17:28+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -171,7 +171,7 @@
    },
    "UN News": {
     "region": "Global",
-    "ok": false
+    "ok": true
    },
    "NPR World": {
     "region": "Global",
@@ -199,7 +199,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -379,7 +379,7 @@
    },
    "Asharq Al-Awsat": {
     "region": "MENA",
-    "ok": true
+    "ok": false
    },
    "Egypt Independent": {
     "region": "MENA",
@@ -589,6 +589,89 @@
  },
  "items": [
   {
+   "id": "0f4420cab6f8692d",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+   "link": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026",
+   "published": "Thu, 17 Dec 2026 11:08:09 +0800",
+   "ts": "2026-12-17T03:08:09+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
+  },
+  {
+   "id": "2f033babbe8da0e0",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Cyberattacks surge across Asia as AI supercharges hacks",
+   "link": "https://www.scmp.com/week-asia/politics/article/3378395/cyberattacks-surge-across-asia-ai-supercharges-hacks",
+   "published": "Thu, 17 Dec 2026 03:00:11 +0000",
+   "ts": "2026-12-17T03:00:11+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
+  },
+  {
+   "id": "b6f87dca5150e96e",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "EU parliament seeks further Myanmar sanctions after genocide verdict",
+   "link": "https://www.japantimes.co.jp/news/2026/12/17/asia-pacific/crime-legal/eu-myanmar-sanctions-genocide/",
+   "published": "Thu, 17 Dec 2026 11:53:00 +0900",
+   "ts": "2026-12-17T02:53:00+00:00",
+   "matched": [
+    "sanctions",
+    "genocide",
+    "International Court of Justice"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
+  },
+  {
+   "id": "caa7db15a8d00b81",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Ukraine, Russia exchange hundreds of POWs as US envoys watch",
+   "link": "https://www.channelnewsasia.com/world/ukraine-russia-exchange-hundreds-pows-us-envoys-watch-6721971",
+   "published": "Thu, 17 Dec 2026 10:44:49 +0800",
+   "ts": "2026-12-17T02:44:49+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
+  },
+  {
    "id": "7c8611a645a7b5fd",
    "region": "South Asia",
    "source": "Dawn",
@@ -626,6 +709,24 @@
    "high": false,
    "countries": [],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "e240d183978698ab",
+   "region": "Pacific",
+   "source": "RNZ Pacific",
+   "title": "Tonga's drought state of emergency extended until January",
+   "link": "https://www.rnz.co.nz/news/pacific/3250307/tonga-s-drought-state-of-emergency-extended-until-january",
+   "published": "Thu, 17 Dec 2026 15:37:55 +1300",
+   "ts": "2026-12-17T02:37:55+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
   },
   {
    "id": "f60684537abbcc68",
@@ -767,6 +868,27 @@
     "United States"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "9b72bd494f0f8c75",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Saudi Arabia says Houthi attack on Jazan power plant caused no casualties",
+   "link": "https://www.jpost.com/middle-east/article-918474",
+   "published": "Thu, 17 Dec 2026 01:44:01 GMT",
+   "ts": "2026-12-17T01:44:01+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
   },
   {
    "id": "0472707eb3afeff5",
@@ -2813,6 +2935,46 @@
    "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
+   "id": "8f21469eee8a250e",
+   "region": "Global",
+   "source": "UN News",
+   "title": "Syria finds two more suspected chemical bombs, watchdog tells Security Council",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169002",
+   "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-14T12:00:00+00:00",
+   "matched": [
+    "chemical weapons"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
+  },
+  {
+   "id": "833b62c7f2354e71",
+   "region": "Global",
+   "source": "UN News",
+   "title": "Security Council LIVE: Ukraine under fire",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168998",
+   "published": "Mon, 14 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-14T12:00:00+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
+  },
+  {
    "id": "fc7dd13c2561795d",
    "region": "North Asia",
    "source": "The Moscow Times",
@@ -2992,6 +3154,26 @@
     "Ukraine"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "b3cfed40c2152945",
+   "region": "Global",
+   "source": "UN News",
+   "title": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+   "published": "Fri, 11 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-11T12:00:00+00:00",
+   "matched": [
+    "mass casualty"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-17T03:17:28+00:00"
   },
   {
    "id": "1cb9051f19a5941f",
