@@ -7,7 +7,7 @@
 <style>
   :root { color-scheme: dark; --bg:#050a06; --card:#0b140d; --text:#c8f7d0; --muted:#6fa87a; --line:#16301b; --accent:#22c55e; --accent-text:#04120a; --tag:#0f2a15; --tag-text:#4ade80; }
   body { margin:0; background:var(--bg); color:var(--text); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; line-height:1.45; }
-  .wrap { max-width:820px; margin:0 auto; padding:20px 16px 40px; }
+  .wrap { max-width:860px; margin:0 auto; padding:20px 16px 40px; }
   h1 { font-size:18px; margin:0 0 4px; color:var(--accent); }
   .cursor { display:inline-block; width:9px; height:1em; background:var(--accent); vertical-align:text-bottom; animation:blink 1s steps(1) infinite; }
   @keyframes blink { 50% { opacity:0; } }
@@ -17,7 +17,8 @@
   .stat b { display:block; font-size:22px; color:var(--accent); }
   .stat span { font-size:12px; color:var(--muted); }
   .controls { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
-  input, select { padding:9px 11px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:14px; }
+  input, select, button { padding:9px 11px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:14px; }
+  button { cursor:pointer; }
   #q { flex:1; min-width:160px; }
   .chip { display:inline-block; padding:3px 10px; margin:0 6px 6px 0; background:var(--card); border:1px solid var(--line); font-size:13px; cursor:pointer; user-select:none; }
   .chip.on { background:var(--accent); border-color:var(--accent); color:var(--accent-text); }
@@ -28,42 +29,61 @@
   .meta { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px; font-size:12px; color:var(--muted); }
   .tag { padding:1px 8px; background:var(--tag); color:var(--tag-text); }
   .msg { text-align:center; color:var(--muted); padding:30px 0; }
+  #more { display:block; margin:14px auto; }
   #err { padding:8px 12px; border:1px solid #7f1d1d; color:#fca5a5; font-size:13px; margin:12px 0; }
+  details { margin:8px 0; font-size:12px; color:var(--muted); }
+  summary { cursor:pointer; }
+  #hlist div { padding:2px 0; }
   footer { margin-top:24px; font-size:12px; color:var(--muted); text-align:center; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>&gt; osint-monitor --watch <span class="cursor"></span></h1>
-  <div class="updated">last new items: <span id="updated">…</span></div>
+  <div class="updated">last update: <span id="updated">…</span></div>
   <div id="err" hidden>Could not load items.json. It may not exist yet. Run the workflow once from the Actions tab.</div>
 
   <div class="stats">
     <div class="stat"><b id="s-total">0</b><span>items tracked</span></div>
-    <div class="stat"><b id="s-sources">0</b><span>sources</span></div>
+    <div class="stat"><b id="s-sources">0</b><span>sources reachable</span></div>
     <div class="stat"><b id="s-kw">0</b><span>keywords</span></div>
   </div>
+  <details id="health" hidden><summary id="hsum"></summary><div id="hlist"></div></details>
 
   <div class="controls">
     <input id="q" placeholder="search headlines…" aria-label="Search headlines">
+    <select id="region" aria-label="Filter by region"><option value="">all regions</option></select>
     <select id="source" aria-label="Filter by source"><option value="">all sources</option></select>
   </div>
   <div id="chips"></div>
   <div id="count"></div>
   <div id="list"></div>
-  <footer>public RSS feeds · checked automatically every few minutes</footer>
+  <button id="more" hidden>show more</button>
+  <footer>headlines and links from public RSS feeds · content belongs to the original publishers · matched automatically by keyword, not verified</footer>
 </div>
 
 <script>
 const $ = id => document.getElementById(id);
-let DATA = { items: [], meta: {} }, activeKw = null;
+const PAGE = 100;
+let DATA = { items: [], meta: {} }, activeKw = null, shown = PAGE;
 
 function ago(iso) {
   const m = Math.round((Date.now() - new Date(iso)) / 60000);
-  if (isNaN(m)) return "";
+  if (isNaN(m) || m < 0) return "";
   if (m < 60) return Math.max(m, 1) + "m ago";
   if (m < 1440) return Math.round(m / 60) + "h ago";
   return Math.round(m / 1440) + "d ago";
+}
+
+function fillSources() {
+  const status = (DATA.meta || {}).feed_status || {}, reg = $("region").value;
+  const sel = $("source"), cur = sel.value;
+  sel.innerHTML = '<option value="">all sources</option>';
+  ((DATA.meta || {}).sources || []).forEach(s => {
+    if (reg && (status[s] || {}).region !== reg) return;
+    const o = document.createElement("option"); o.value = o.textContent = s; sel.appendChild(o);
+  });
+  sel.value = [...sel.options].some(o => o.value === cur) ? cur : "";
 }
 
 async function load() {
@@ -73,16 +93,23 @@ async function load() {
     DATA = await r.json();
     $("err").hidden = true;
   } catch (e) { $("err").hidden = false; return; }
-  const m = DATA.meta || {};
-  $("updated").textContent = m.updated ? new Date(m.updated).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "unknown";
+  const m = DATA.meta || {}, status = m.feed_status || {};
+  $("updated").textContent = m.updated ? new Date(m.updated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", hourCycle: "h23" }) : "unknown";
+  const names = Object.keys(status), bad = names.filter(n => !status[n].ok);
   $("s-total").textContent = DATA.items.length;
-  $("s-sources").textContent = (m.sources || []).length;
+  $("s-sources").textContent = names.length ? (names.length - bad.length) + "/" + names.length : (m.sources || []).length;
   $("s-kw").textContent = (m.keywords || []).length;
-  const sel = $("source"), cur = sel.value;
-  sel.innerHTML = '<option value="">all sources</option>';
-  (m.sources || []).forEach(s => { const o = document.createElement("option"); o.value = o.textContent = s; sel.appendChild(o); });
-  sel.value = cur;
-  renderChips(); render();
+  $("health").hidden = !bad.length;
+  if (bad.length) {
+    $("hsum").textContent = bad.length + " source(s) unreachable in the last run";
+    const box = $("hlist"); box.innerHTML = "";
+    bad.forEach(n => { const d = document.createElement("div"); d.textContent = n + " (" + status[n].region + ")"; box.appendChild(d); });
+  }
+  const rsel = $("region"), rcur = rsel.value;
+  rsel.innerHTML = '<option value="">all regions</option>';
+  (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
+  rsel.value = rcur;
+  fillSources(); renderChips(); render();
 }
 
 function renderChips() {
@@ -91,33 +118,37 @@ function renderChips() {
     const c = document.createElement("span");
     c.className = "chip" + (k === activeKw ? " on" : "");
     c.textContent = k;
-    c.onclick = () => { activeKw = activeKw === k ? null : k; renderChips(); render(); };
+    c.onclick = () => { activeKw = activeKw === k ? null : k; shown = PAGE; renderChips(); render(); };
     box.appendChild(c);
   });
 }
 
 function render() {
-  const q = $("q").value.toLowerCase(), src = $("source").value;
+  const q = $("q").value.toLowerCase(), src = $("source").value, reg = $("region").value;
   const rows = DATA.items.filter(i =>
     (!q || i.title.toLowerCase().includes(q)) &&
+    (!reg || i.region === reg) &&
     (!src || i.source === src) &&
     (!activeKw || i.matched.includes(activeKw)));
   $("count").textContent = rows.length + " result" + (rows.length === 1 ? "" : "s");
   const list = $("list"); list.innerHTML = "";
-  if (!rows.length) { const e = document.createElement("div"); e.className = "msg"; e.textContent = "no matching items"; list.appendChild(e); return; }
-  rows.forEach(i => {
+  if (!rows.length) { const e = document.createElement("div"); e.className = "msg"; e.textContent = "no matching items"; list.appendChild(e); $("more").hidden = true; return; }
+  rows.slice(0, shown).forEach(i => {
     const d = document.createElement("div"); d.className = "item";
     const a = document.createElement("a"); a.href = i.link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = i.title;
     const m = document.createElement("div"); m.className = "meta";
-    const s = document.createElement("span"); s.textContent = "[" + i.source + "] " + ago(i.fetched_at);
+    const s = document.createElement("span"); s.textContent = "[" + i.source + "] " + (i.region || "") + " · " + ago(i.ts || i.fetched_at);
     m.appendChild(s);
     i.matched.forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
     d.append(a, m); list.appendChild(d);
   });
+  $("more").hidden = rows.length <= shown;
 }
 
-$("q").addEventListener("input", render);
-$("source").addEventListener("change", render);
+$("q").addEventListener("input", () => { shown = PAGE; render(); });
+$("region").addEventListener("change", () => { shown = PAGE; $("source").value = ""; fillSources(); render(); });
+$("source").addEventListener("change", () => { shown = PAGE; render(); });
+$("more").addEventListener("click", () => { shown += PAGE; render(); });
 load();
 setInterval(load, 5 * 60 * 1000);
 </script>
