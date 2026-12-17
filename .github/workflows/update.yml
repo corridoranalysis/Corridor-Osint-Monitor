@@ -3,7 +3,12 @@ name: Update feed
 on:
   schedule:
     - cron: "*/30 * * * *"   # about every 30 minutes (GitHub may delay runs)
-  workflow_dispatch:          # lets you run it manually from the Actions tab
+  workflow_dispatch:          # run manually from the Actions tab
+    inputs:
+      test_alert:
+        description: "Also send a Telegram test message"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -11,11 +16,17 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Telegram test message
+        if: ${{ github.event.inputs.test_alert == 'true' }}
+        run: python fetch.py --test-alert
       - name: Fetch feeds
         run: python fetch.py
       - name: Commit changes
