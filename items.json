@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T20:28:12+00:00",
+  "updated": "2026-12-17T23:48:48+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -351,7 +351,7 @@
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -464,7 +464,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -706,6 +706,248 @@
  },
  "items": [
   {
+   "id": "1948868cf74f5787",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+   "link": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 23:28:08 +0000",
+   "ts": "2026-12-17T23:28:08+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "eb80b186f91c0c62",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Yemeni government forces attack Houthis west of Taiz",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-attack-houthis-west-taiz",
+   "published": "Thu, 17 Dec 2026 23:19:30 +0000",
+   "ts": "2026-12-17T23:19:30+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "7865e0ddb306c9e2",
+   "region": "Southeast Asia",
+   "source": "Bangkok Post",
+   "title": "Govt eyes peace in deep South",
+   "link": "https://www.bangkokpost.com/thailand/general/3374315/govt-eyes-peace-in-deep-south",
+   "published": "Fri, 18 Dec 2026 06:01:00 +0700",
+   "ts": "2026-12-17T23:01:00+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Malaysia"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "0bd4c5270ef488dd",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/china-sought-safe-transit-houthis-red-sea-oil-shipments-report",
+   "published": "Thu, 17 Dec 2026 22:38:23 +0000",
+   "ts": "2026-12-17T22:38:23+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "6022803ac3bc4c7f",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Lutnick grilled in US Senate over Nvidia scandal",
+   "link": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal",
+   "published": "Thu, 17 Dec 2026 22:15:35 GMT",
+   "ts": "2026-12-17T22:15:35+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "d3a6fae6d29e0496",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "AI startup Mercor confirms second cyberattack this year after Anthropic pause",
+   "link": "https://www.channelnewsasia.com/business/ai-startup-mercor-confirms-second-cyberattack-year-after-anthropic-pause-6724221",
+   "published": "Fri, 18 Dec 2026 06:05:16 +0800",
+   "ts": "2026-12-17T22:05:16+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "95db06fc524c9c97",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "U.S. should rule out sanctions exemptions for N.K. economic zones amid forced labor practices: report",
+   "link": "https://en.yna.co.kr/view/AEN20261218001200315",
+   "published": "Fri, 18 Dec 2026 06:59:20 +0900",
+   "ts": "2026-12-17T21:59:20+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "bb3f9cd6c76e6912",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Iran secured billions in gold through export deals to counter pressures of US sanctions: Report",
+   "link": "https://www.hindustantimes.com/world-news/iran-secured-billions-in-gold-through-export-deals-to-counter-pressures-of-us-sanctions-report-101797530657512.html",
+   "published": "Fri, 18 Dec 2026 03:03:29 +0530",
+   "ts": "2026-12-17T21:33:29+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "e620f19f30261d31",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "'Russia wants to keep the war going' — Peace talks should not be put off until April, Zelensky says",
+   "link": "https://kyivindependent.com/russia-wants-to-keep-the-war-going-peace-talks-should-not-be-put-off-until-april-zelensky-says/",
+   "published": "Thu, 17 Dec 2026 21:29:28 GMT",
+   "ts": "2026-12-17T21:29:28+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "5c03a8a9609165b7",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
+   "published": "Thu, 17 Dec 2026 21:25:12 +0000",
+   "ts": "2026-12-17T21:25:12+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "f6d050f650a7f7b6",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Iran says no serious negotiation process with US underway",
+   "link": "https://www.al-monitor.com/originals/2026/12/iran-says-no-serious-negotiation-process-us-underway",
+   "published": "2026-12-17T15:46:30-0500",
+   "ts": "2026-12-17T20:46:30+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
+   "id": "3ccffd3bbf89cb1d",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran says there is no serious negotiation process with US underway",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-there-no-serious-negotiation-process-us-underway",
+   "published": "Thu, 17 Dec 2026 20:46:18 +0000",
+   "ts": "2026-12-17T20:46:18+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
+  },
+  {
    "id": "7e0257d230dfc62d",
    "region": "Sub-Saharan Africa",
    "source": "MyJoyOnline",
@@ -743,6 +985,26 @@
     "Iran"
    ],
    "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "0d0d49a4cf60136e",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
+   "link": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/",
+   "published": "Thu, 17 Dec 2026 20:00:34 +0000",
+   "ts": "2026-12-17T20:00:34+00:00",
+   "matched": [
+    "gunmen"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
   },
   {
    "id": "e4045c4f663db181",
@@ -864,6 +1126,27 @@
     "Peru"
    ],
    "fetched_at": "2026-12-17T20:28:12+00:00"
+  },
+  {
+   "id": "bd1f0fbe04b6cfe0",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "IDF accuses UN of ignoring years of Israeli restraint in Lebanon war crimes report",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918597",
+   "published": "Thu, 17 Dec 2026 19:14:00 GMT",
+   "ts": "2026-12-17T19:14:00+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
   },
   {
    "id": "e9a7c906511fd973",
@@ -1313,6 +1596,26 @@
     "Uganda"
    ],
    "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "447abfa1f3871d64",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
+   "published": "Thu, 17 Dec 2026 15:53:02 +0000",
+   "ts": "2026-12-17T15:53:02+00:00",
+   "matched": [
+    "constitutional crisis"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-17T23:48:48+00:00"
   },
   {
    "id": "3bce2e6a314d271d",
