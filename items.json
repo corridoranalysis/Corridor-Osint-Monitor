@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T08:20:37+00:00",
+  "updated": "2026-12-17T09:23:05+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -243,7 +243,7 @@
    },
    "Colombia Reports": {
     "region": "South America",
-    "ok": true
+    "ok": false
    },
    "InSight Crime": {
     "region": "Latin America",
@@ -291,7 +291,7 @@
    },
    "The Africa Report": {
     "region": "Africa",
-    "ok": false
+    "ok": true
    },
    "Premium Times": {
     "region": "Sub-Saharan Africa",
@@ -355,7 +355,7 @@
    },
    "Middle East Eye": {
     "region": "MENA",
-    "ok": false
+    "ok": true
    },
    "Times of Israel": {
     "region": "MENA",
@@ -415,7 +415,7 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": true
+    "ok": false
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -588,6 +588,171 @@
   }
  },
  "items": [
+  {
+   "id": "76acedd641c6b53c",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "'I couldn't bear this civil war': Ex-hostage Rom Braslavski announces he's leaving Israel",
+   "link": "https://www.jpost.com/omg/article-918499",
+   "published": "Thu, 17 Dec 2026 09:05:38 GMT",
+   "ts": "2026-12-17T09:05:38+00:00",
+   "matched": [
+    "hostage",
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "d629157ccf300a63",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "One killed as BSF foils infiltration bid along India-Pakistan border in Ferozepur",
+   "link": "https://www.thehindu.com/news/national/india-pakistan-border-ferozepur-infiltration-bid-border-security-force/article71826394.ece",
+   "published": "Thu, 17 Dec 2026 14:34:48 +0530",
+   "ts": "2026-12-17T09:04:48+00:00",
+   "matched": [
+    "militant infiltration"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan",
+    "India"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "b78e981ac3d33eb2",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "RCMP quietly ends structural war crime investigations of Israel-Hamas, Ukraine, Yazidi conflicts",
+   "link": "https://www.cbc.ca/news/politics/rcmp-war-crimes-structural-investigations-9.7464671?cmp=rss",
+   "published": "Thu, 17 Dec 2026 04:00:00 EST",
+   "ts": "2026-12-17T09:00:00+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "a8cb7dfe1b1ffdc4",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Philippine V-P Duterte ousted in impeachment trial, upending 2028 presidential race",
+   "link": "https://www.straitstimes.com/asia/philippine-v-p-duterte-ousted-in-impeachment-trial-upending-2028-presidential-race",
+   "published": "Thu, 17 Dec 2026 16:58:31 +0800",
+   "ts": "2026-12-17T08:58:31+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "ebce678ee36f20cb",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Sara Duterte ousted, 15 senator-judges vote guilty in impeachment trial",
+   "link": "https://www.rappler.com/philippines/vice-president-sara-duterte-convicted-impeachment-trial/",
+   "published": "Thu, 17 Dec 2026 16:58:22 +0800",
+   "ts": "2026-12-17T08:58:22+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "d026b9c22580d872",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Nepal demands probe into Israeli strike that killed 4 of its UN peacekeepers in Syria",
+   "link": "https://www.dawn.com/news/2051847/nepal-demands-probe-into-israeli-strike-that-killed-4-of-its-un-peacekeepers-in-syria",
+   "published": "Thu, 17 Dec 2026 13:51:40 +0500",
+   "ts": "2026-12-17T08:51:40+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "55c8339eccb88c01",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Russia reports more than 400 Ukrainian drones overnight. In the Ryazan region, several apartments were damaged.",
+   "link": "https://meduza.io/en/news/2026/12/17/russia-reports-more-than-400-ukrainian-drones-overnight-in-the-ryazan-region-several-apartments-were-damaged",
+   "published": "Thu, 17 Dec 2026 11:37:29 +0300",
+   "ts": "2026-12-17T08:37:29+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "a0f8876581ab1798",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "How the Milwaukee mosque attacker was made in Britain",
+   "link": "https://www.middleeasteye.net/opinion/how-anti-muslim-terrorism-increasingly-being-made-britain",
+   "published": "Thu, 17 Dec 2026 08:27:53 +0000",
+   "ts": "2026-12-17T08:27:53+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
   {
    "id": "3b4a0646de5b5d61",
    "region": "Southeast Asia",
@@ -2048,6 +2213,27 @@
    "fetched_at": "2026-12-17T02:41:23+00:00"
   },
   {
+   "id": "63634f33d6ab7d91",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "US embassy in Riyadh urges ‘heightened vigilance’ for Americans in Middle East",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-embassy-riyadh-urges-heightened-vigilance-americans-middle-east",
+   "published": "Wed, 16 Dec 2026 22:48:06 +0000",
+   "ts": "2026-12-16T22:48:06+00:00",
+   "matched": [
+    "civilian casualties"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
    "id": "b4e29a8483693065",
    "region": "Global",
    "source": "Al Jazeera",
@@ -2066,6 +2252,93 @@
     "Lebanon"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "ebba252ca6071334",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "One person killed in Houthi shelling of Taiz as 80 percent suffer from food insecurity",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/one-person-killed-houthi-shelling-taiz-80-percent-suffer-food-insecurity",
+   "published": "Wed, 16 Dec 2026 22:11:24 +0000",
+   "ts": "2026-12-16T22:11:24+00:00",
+   "matched": [
+    "shelling",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "30940882d8335fc2",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "China not buying oil from Iran, US Treasury secretary says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/china-not-buying-oil-iran-us-treasury-secretary-says",
+   "published": "Wed, 16 Dec 2026 21:33:50 +0000",
+   "ts": "2026-12-16T21:33:50+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "China",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "ebf16719ffd9f037",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Massad Boulos floats selling $6bn in military transport plans to Libya's divided governments: Report",
+   "link": "https://www.middleeasteye.net/news/massad-boulos-floats-selling-6bn-military-transport-plans-libyas-divided-governments-report",
+   "published": "Wed, 16 Dec 2026 20:24:40 +0000",
+   "ts": "2026-12-16T20:24:40+00:00",
+   "matched": [
+    "civil war",
+    "trade embargo",
+    "arms embargo"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Libya"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
+  },
+  {
+   "id": "e74194ab4e6752e2",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran announces winter power cuts to address energy crisis",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-announces-winter-power-cuts-address-energy-crisis",
+   "published": "Wed, 16 Dec 2026 20:22:20 +0000",
+   "ts": "2026-12-16T20:22:20+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
   },
   {
    "id": "c4835aa641638ee1",
@@ -2128,6 +2401,27 @@
     "Syria"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "6744af68da14046c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis strike Jazan power plant, Saudi-led coalition says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-strike-jazan-power-plant-saudi-led-coalition-says",
+   "published": "Wed, 16 Dec 2026 20:03:19 +0000",
+   "ts": "2026-12-16T20:03:19+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
   },
   {
    "id": "567d2553f12ebb98",
@@ -2253,6 +2547,26 @@
     "Russia"
    ],
    "fetched_at": "2026-12-17T02:41:23+00:00"
+  },
+  {
+   "id": "6e3517884b6f236e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Multiple deaths after tanker attacked off Djibouti coast: UKMTO",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/multiple-deaths-after-tanker-attacked-djibouti-coast-ukmto",
+   "published": "Wed, 16 Dec 2026 18:52:25 +0000",
+   "ts": "2026-12-16T18:52:25+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Djibouti"
+   ],
+   "fetched_at": "2026-12-17T09:23:05+00:00"
   },
   {
    "id": "e399a2dfc0c15b05",
