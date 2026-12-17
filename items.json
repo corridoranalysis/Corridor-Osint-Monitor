@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T15:07:51+00:00",
+  "updated": "2026-12-17T15:58:06+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -706,6 +706,109 @@
  },
  "items": [
   {
+   "id": "af7dc66e557fee25",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Uganda arrests ex-army chief and opposition leader Muntu, army says",
+   "link": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+   "published": "Thu, 17 Dec 2026 15:53:31 GMT",
+   "ts": "2026-12-17T15:53:31+00:00",
+   "matched": [
+    "opposition crackdown"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Uganda"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "8c38b87f3b809ac3",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "What could Iran’s ‘new phase’ for the Strait of Hormuz look like?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/17/what-could-irans-new-phase-for-the-strait-of-hormuz-look-like?traffic_source=rss",
+   "published": "Thu, 17 Dec 2026 15:43:36 +0000",
+   "ts": "2026-12-17T15:43:36+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "2f2499f8decfc3e9",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Salam: Lifting Siege on Tehran Cannot Come at the Cost of Besieging Beirut with Garbage",
+   "link": "https://english.aawsat.com/node/5353854",
+   "published": "Thu, 17 Dec 2026 15:35:22 +0000",
+   "ts": "2026-12-17T15:35:22+00:00",
+   "matched": [
+    "siege"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Iran",
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "ee847d086de1c17c",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Arab League Condemns Israeli Occupation Forces' Shelling of UN Site in Southern Syria",
+   "link": "https://english.aawsat.com/node/5353845",
+   "published": "Thu, 17 Dec 2026 15:22:08 +0000",
+   "ts": "2026-12-17T15:22:08+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
+   "id": "0d65e7b95cfab686",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing",
+   "link": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+   "published": "Thu, 17 Dec 2026 15:16:12 +0000",
+   "ts": "2026-12-17T15:16:12+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
+  },
+  {
    "id": "d65b506a61cc9577",
    "region": "South Asia",
    "source": "The Hindu",
@@ -723,6 +826,26 @@
    "high": false,
    "countries": [],
    "fetched_at": "2026-12-17T15:07:51+00:00"
+  },
+  {
+   "id": "d32d89de6eb58257",
+   "region": "Southern Africa",
+   "source": "The Namibian",
+   "title": "Expert warns Namibian organisations of undetected cyberattacks",
+   "link": "https://www.namibian.com.na/expert-warns-namibian-organisations-of-undetected-cyberattacks/",
+   "published": "Thu, 17 Dec 2026 15:00:00 +0000",
+   "ts": "2026-12-17T15:00:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Namibia"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
   },
   {
    "id": "ddc9bd185d7dfe27",
@@ -1442,6 +1565,26 @@
     "Russia"
    ],
    "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "f024b6daa71037f7",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
+   "link": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+   "published": "Thu, 17 Dec 2026 11:46:20 GMT",
+   "ts": "2026-12-17T11:46:20+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-17T15:58:06+00:00"
   },
   {
    "id": "3a28a2f2ba5ab064",
