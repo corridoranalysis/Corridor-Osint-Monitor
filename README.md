@@ -45,3 +45,6 @@ saves matches to `items.json`, and GitHub Pages serves `index.html`.
 - Bars are coloured by level (green Low, yellow Guarded, orange Elevated, red High, pink-red Severe). Arrows compare with 24 hours ago.
 - A country's own media count half and do not count as independent confirmation (`SOURCE_HOME` in `fetch.py`).
 - Sources that failed in the last run are listed on the site with the reason (HTTP 403, timeout, not a valid feed...).
+
+## Your own analyst notes
+Edit `notes.md` in the repo (pencil icon on GitHub). Each note has a title, a few fields (date, countries, your level, confidence, links) and your text. Notes appear on the site within a couple of minutes, filter by country, and show your own level next to the automated score. See the instructions at the top of `notes.md`.

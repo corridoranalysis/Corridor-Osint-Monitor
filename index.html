@@ -15,7 +15,7 @@
   .updated { font-size:12px; color:var(--muted); }
   .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
   @media (max-width:560px) { .stats { grid-template-columns:repeat(2,1fr); } }
-  .trow { display:grid; grid-template-columns:110px 1fr 280px; gap:8px; align-items:center; padding:3px 0; cursor:pointer; font-size:12px; }
+  .trow { display:grid; grid-template-columns:110px 1fr 340px; gap:8px; align-items:center; padding:3px 0; cursor:pointer; font-size:12px; }
   .trow:hover .tname { color:var(--accent); }
   .tbar { height:8px; background:var(--line); }
   .tbar i { display:block; height:100%; }
@@ -24,6 +24,14 @@
   .note { margin-top:8px; line-height:1.5; }
   .linkbtn { background:none; border:none; color:var(--accent); padding:6px 0; cursor:pointer; font:inherit; font-size:12px; }
   .ttrend { white-space:nowrap; }
+  .ncard { border:1px solid var(--line); background:var(--card); padding:10px 12px; margin:8px 0; }
+  .ntitle { color:var(--text); }
+  .nmeta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:4px 0; font-size:12px; color:var(--muted); }
+  .nlevel { border:1px solid; padding:0 6px; font-weight:700; }
+  .nbody { margin:6px 0; line-height:1.5; color:var(--text); font-size:13px; }
+  .nmore summary { cursor:pointer; color:var(--accent); font-size:12px; }
+  .nlinks { font-size:12px; color:var(--muted); }
+  .nlinks a { color:var(--accent); }
   .stat { background:var(--card); border:1px solid var(--line); padding:10px 12px; }
   .stat b { display:block; font-size:22px; color:var(--accent); }
   .stat span { font-size:12px; color:var(--muted); }
@@ -67,6 +75,8 @@
     <div id="tlist"></div>
     <div class="note">How the score works: each story from the last 72 hours counts by its theme (armed conflict and weapons count most), doubles if it is HIGH priority, and fades with a 24-hour half-life. Stories an outlet publishes about its own country count half, and only outside outlets count as independent confirmation. The global figure is the average of the ten highest country scores. Arrows compare with 24 hours ago (they appear once a day of history is stored). Scores run 0 to 100: Low, Guarded, Elevated, High, Severe. This measures recent news volume and severity from the monitored sources. It is not a prediction and not an assessment of real-world risk.</div>
   </details>
+
+  <details id="notes" open hidden><summary id="nsum"></summary><div id="nlist"></div></details>
 
   <div class="controls">
     <input id="q" placeholder="search headlines…" aria-label="Search headlines">
@@ -128,7 +138,7 @@ async function load() {
   rsel.innerHTML = '<option value="">all regions</option>';
   (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
   rsel.value = rcur;
-  fillSources(); updateCountries(); renderThreat(); renderChips(); render(); loadLastCheck();
+  await loadNotes(); fillSources(); updateCountries(); renderThreat(); renderChips(); renderNotes(); render(); loadLastCheck();
 }
 
 function renderChips() {
@@ -233,7 +243,9 @@ function renderThreat() {
       else if (d <= -TREND_MIN) { tr.textContent = "▼ " + d; tr.style.color = "var(--lvl-low)"; }
       else { tr.textContent = "► steady"; tr.style.color = "var(--muted)"; }
     }
-    v.append(lv, rest, tr);
+    const an = analystLevel(name);
+    if (an) { const a = document.createElement("span"); a.className = "ttrend"; a.textContent = " · analyst: " + an.level; a.style.color = levelColorByName(an.level); v.append(lv, rest, tr, a); }
+    else v.append(lv, rest, tr);
     row.append(n, bar, v); box.appendChild(row);
   });
   if (all.length > 5) {
@@ -261,7 +273,128 @@ async function loadLastCheck() {
   } catch (e) { /* offline or rate-limited: leave the line hidden */ }
 }
 
+// NOTES-START
+const NOTE_LEVELS = ["Low", "Guarded", "Elevated", "High", "Severe"];
+const COUNTRY_ALIASES = { us: "United States", usa: "United States", america: "United States", uk: "United Kingdom",
+  britain: "United Kingdom", uae: "United Arab Emirates", drc: "DR Congo", burma: "Myanmar", turkiye: "Turkey", "türkiye": "Turkey" };
+const yes = v => /^(yes|true|1)$/i.test((v || "").trim());
+
+// Split notes.md into raw notes: "## Title", then "key: value" lines, a blank line, then the body.
+function parseNotes(txt) {
+  const notes = []; let cur = null;
+  txt.replace(/\r/g, "").split("\n").forEach(line => {
+    const h = line.match(/^##\s+(.+)$/);
+    if (h) { cur = { title: h[1].trim(), meta: {}, body: [], inMeta: true }; notes.push(cur); return; }
+    if (!cur) return;
+    if (cur.inMeta) {
+      const m = line.match(/^([A-Za-z_]+):\s*(.*)$/);
+      if (m) { cur.meta[m[1].toLowerCase()] = m[2].trim(); return; }
+      if (line.trim() === "") { if (Object.keys(cur.meta).length) cur.inMeta = false; return; }
+      cur.inMeta = false;
+    }
+    cur.body.push(line);
+  });
+  return notes;
+}
+
+// Validate and tidy. Drops drafts and expired notes. 'known' = country labels the site already uses.
+function cleanNotes(raw, known, now) {
+  const lc = {}; known.forEach(k => { lc[k.toLowerCase()] = k; });
+  const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
+  const out = [];
+  raw.forEach(n => {
+    const m = n.meta;
+    if (yes(m.draft)) return;
+    const ex = isDate(m.expires) ? new Date(m.expires + "T23:59:59Z") : null;
+    if (ex && ex < now) return;
+    const countries = (m.countries || "").split(",").map(s => s.trim()).filter(Boolean)
+      .map(s => COUNTRY_ALIASES[s.toLowerCase()] || lc[s.toLowerCase()] || s);
+    out.push({
+      title: n.title,
+      date: isDate(m.date) ? new Date(m.date + "T00:00:00Z") : null,
+      countries,
+      level: NOTE_LEVELS.find(l => l.toLowerCase() === (m.level || "").toLowerCase()) || "",
+      conf: ["Low", "Medium", "High"].find(c => c.toLowerCase() === (m.confidence || "").toLowerCase()) || "",
+      links: (m.links || "").split(/[\s,]+/).filter(u => /^https?:\/\/\S+$/i.test(u)),
+      paras: n.body.join("\n").split(/\n\s*\n/).map(p => p.replace(/\n/g, " ").trim()).filter(Boolean),
+      pinned: yes(m.pinned),
+    });
+  });
+  out.sort((a, b) => (b.pinned - a.pinned) || ((b.date || 0) - (a.date || 0)));
+  return out;
+}
+
+// Your latest level for a country, ignored once it is more than 30 days old.
+function latestLevelFor(notes, country, now) {
+  const fresh = notes.filter(n => n.level && n.countries.includes(country) && (!n.date || now - n.date < 30 * 864e5));
+  fresh.sort((a, b) => (b.date || 0) - (a.date || 0));
+  return fresh.length ? { level: fresh[0].level, date: fresh[0].date } : null;
+}
+// NOTES-END
+
+let NOTES = [], notesCountry = null, showAllNotes = false;
+
+async function loadNotes() {
+  try {
+    const r = await fetch("notes.md?t=" + Date.now(), { cache: "no-store" });
+    if (!r.ok) { NOTES = []; return; }
+    const known = new Set();
+    DATA.items.forEach(i => (i.countries || []).forEach(c => known.add(c)));
+    Object.values((DATA.meta || {}).source_home || {}).forEach(c => known.add(c));
+    NOTES = cleanNotes(parseNotes(await r.text()), known, Date.now());
+  } catch (e) { NOTES = []; }
+}
+
+function analystLevel(country) { return latestLevelFor(NOTES, country, Date.now()); }
+function levelColorByName(l) { return levelColor({ Low: 10, Guarded: 30, Elevated: 50, High: 70, Severe: 90 }[l] || 0); }
+function mk(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+
+function renderNotes() {
+  const cty = $("country").value; notesCountry = cty;
+  const list = cty ? NOTES.filter(n => n.countries.includes(cty)) : NOTES;
+  const box = $("nlist"); box.innerHTML = "";
+  $("notes").hidden = !NOTES.length;
+  $("nsum").textContent = "analyst notes" + (cty ? " for " + cty : "") + " (" + list.length + ")";
+  if (!list.length) { box.textContent = cty ? "no analyst notes for " + cty : ""; return; }
+  (showAllNotes ? list : list.slice(0, 3)).forEach(n => {
+    const card = mk("div", "ncard");
+    card.appendChild(mk("b", "ntitle", (n.pinned ? "★ " : "") + n.title));
+    const meta = mk("div", "nmeta");
+    if (n.date) meta.appendChild(mk("span", "", n.date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })));
+    n.countries.forEach(c => {
+      const t = mk("span", "tag ctag", c);
+      t.onclick = () => { if ([...$("country").options].some(o => o.value === c)) { $("country").value = c; shown = PAGE; render(); } };
+      meta.appendChild(t);
+    });
+    if (n.level) { const b = mk("span", "nlevel", "analyst: " + n.level); b.style.color = levelColorByName(n.level); b.style.borderColor = levelColorByName(n.level); meta.appendChild(b); }
+    if (n.conf) meta.appendChild(mk("span", "", "confidence: " + n.conf));
+    card.appendChild(meta);
+    if (n.paras[0]) card.appendChild(mk("p", "nbody", n.paras[0]));
+    if (n.paras.length > 1) {
+      const d = mk("details", "nmore"); d.appendChild(mk("summary", "", "read more"));
+      n.paras.slice(1).forEach(p => d.appendChild(mk("p", "nbody", p)));
+      card.appendChild(d);
+    }
+    if (n.links.length) {
+      const l = mk("div", "nlinks", "sources: ");
+      n.links.forEach(u => {
+        const a = mk("a", "", ""); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer";
+        try { a.textContent = new URL(u).hostname.replace(/^www\./, ""); } catch (e) { a.textContent = u; }
+        l.appendChild(a); l.appendChild(document.createTextNode(" "));
+      });
+      card.appendChild(l);
+    }
+    box.appendChild(card);
+  });
+  if (list.length > 3) {
+    const b = mk("button", "linkbtn", showAllNotes ? "show fewer ▴" : "show all " + list.length + " ▾");
+    b.onclick = () => { showAllNotes = !showAllNotes; renderNotes(); };
+    box.appendChild(b);
+  }
+}
+
 function render() {
+  if (notesCountry !== $("country").value) renderNotes();
   const q = $("q").value.toLowerCase(), src = $("source").value, reg = $("region").value;
   const rows = DATA.items.filter(i =>
     (!q || i.title.toLowerCase().includes(q)) &&
