@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T04:27:54+00:00",
+  "updated": "2026-12-18T10:18:33+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -300,7 +300,8 @@
    },
    "Premium Times": {
     "region": "Sub-Saharan Africa",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 429"
    },
    "Guardian Nigeria": {
     "region": "Sub-Saharan Africa",
@@ -346,12 +347,12 @@
    "News24": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "connection or DNS error"
+    "err": "HTTP 403"
    },
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -359,7 +360,8 @@
    },
    "The Namibian": {
     "region": "Southern Africa",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Lusaka Times": {
     "region": "Southern Africa",
@@ -432,8 +434,7 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -464,7 +465,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -706,6 +707,591 @@
  },
  "items": [
   {
+   "id": "31841333cf492fa2",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Judges at 2 Seoul courts voice regret over chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261218011800315",
+   "published": "Fri, 18 Dec 2026 19:10:48 +0900",
+   "ts": "2026-12-18T10:10:48+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "3f1a479c36e5c0ed",
+   "region": "Central Asia",
+   "source": "Times of Central Asia",
+   "title": "EU Sanctions on Russia Reach Financial Firms in Four Central Asian Countries",
+   "link": "https://timesca.com/eu-sanctions-on-russia-reach-financial-firms-in-four-central-asian-countries/",
+   "published": "Fri, 18 Dec 2026 10:07:16 +0000",
+   "ts": "2026-12-18T10:07:16+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "abb5fa9bd93f199b",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "WHO chief arrives in Congo to push for truce among rebels disrupting Ebola response",
+   "link": "https://www.thehindu.com/news/international/who-chief-arrives-in-congo-to-push-for-truce-among-rebels-disrupting-ebola-response/article71830497.ece",
+   "published": "Fri, 18 Dec 2026 15:36:27 +0530",
+   "ts": "2026-12-18T10:06:27+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "bb6b40e54cf56669",
+   "region": "Europe",
+   "source": "Notes from Poland",
+   "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+   "link": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+   "published": "Fri, 18 Dec 2026 09:41:29 +0000",
+   "ts": "2026-12-18T09:41:29+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Poland"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "96cd0405772c4b24",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "At least six tankers hit near Hormuz as IRGC announces 'new phase' of control",
+   "link": "https://www.euronews.com/2026/12/18/at-least-six-tankers-hit-near-hormuz-as-irgc-announces-new-phase-of-control",
+   "published": "Fri, 18 Dec 2026 10:36:24 +0100",
+   "ts": "2026-12-18T09:36:24+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "306ce09e5bef192b",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Sudanese Groups Agree in Kigali on Immediate Humanitarian Truce",
+   "link": "https://english.aawsat.com/node/5354083",
+   "published": "Fri, 18 Dec 2026 09:18:37 +0000",
+   "ts": "2026-12-18T09:18:37+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Sudan",
+    "Rwanda"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "4d34cb14c96a034e",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Singapore-flagged oil tanker targeted in Strait of Hormuz; all 15 Indian seafarers safe",
+   "link": "https://www.thehindu.com/news/national/singapore-flagged-oil-tanker-targeted-in-strait-of-hormuz-all-15-indian-seafarers-safe/article71830483.ece",
+   "published": "Fri, 18 Dec 2026 14:34:11 +0530",
+   "ts": "2026-12-18T09:04:11+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Singapore",
+    "India"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "bd312516cd13dd29",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 08:59:27 +0000",
+   "ts": "2026-12-18T08:59:27+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "42e5cedd8c45be62",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Some cyberattacks on Malaysia launched from Ukraine, says Malaysia’s PM Anwar",
+   "link": "https://www.straitstimes.com/asia/se-asia/some-cyberattacks-on-malaysia-launched-from-ukraine-says-malaysias-pm-anwar",
+   "published": "Fri, 18 Dec 2026 16:45:00 +0800",
+   "ts": "2026-12-18T08:45:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Malaysia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "9f6a7b5bf0839ab9",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Russian hacker sentenced to more than eight years in U.S. prison for cyberattacks targeting oil and gas infrastructure",
+   "link": "https://meduza.io/en/news/2026/12/18/russian-hacker-sentenced-to-more-than-eight-years-in-u-s-prison-for-cyberattacks-targeting-oil-and-gas-infrastructure",
+   "published": "Fri, 18 Dec 2026 11:25:43 +0300",
+   "ts": "2026-12-18T08:25:43+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "fe11bd47df5c7eb0",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+   "link": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+   "published": "Fri, 18 Dec 2026 08:22:11 GMT",
+   "ts": "2026-12-18T08:22:11+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "61c3da5d2b93db4f",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
+   "link": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+   "published": "Fri, 18 Dec 2026 07:58:55 +0000",
+   "ts": "2026-12-18T07:58:55+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "7f6793a3f6966f6b",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Notice of judgment served to Sara Duterte – impeachment court",
+   "link": "https://www.rappler.com/philippines/impeachment-court-notice-judgement-served-sara-duterte/",
+   "published": "Fri, 18 Dec 2026 15:57:10 +0800",
+   "ts": "2026-12-18T07:57:10+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "50ff5cd81d5c32a1",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "8 oil tankers hit in Hormuz, fighting centres on Yemen's Taiz",
+   "link": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+   "published": "Fri, 18 Dec 2026 07:32:10 +0000",
+   "ts": "2026-12-18T07:32:10+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "2ef05cb031a478c2",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Govt announces new financial assistance policy for victims of terrorism",
+   "link": "https://www.dawn.com/news/2052104/govt-announces-new-financial-assistance-policy-for-victims-of-terrorism",
+   "published": "Fri, 18 Dec 2026 12:25:58 +0500",
+   "ts": "2026-12-18T07:25:58+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "1f360bd360483c64",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Cyberattack on Polish oil giant Orlen disrupts operations in three European countries",
+   "link": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries",
+   "published": "Fri, 18 Dec 2026 08:20:14 +0100",
+   "ts": "2026-12-18T07:20:14+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Poland"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "549eac7e14195c4d",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
+   "link": "https://www.channelnewsasia.com/east-asia/huawei-targets-ai-chips-2027-memory-shortage-6725011",
+   "published": "Fri, 18 Dec 2026 15:12:40 +0800",
+   "ts": "2026-12-18T07:12:40+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "be2f3f05fa62be8a",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
+   "link": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
+   "published": "Fri, 18 Dec 2026 07:07:05 +0000",
+   "ts": "2026-12-18T07:07:05+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "1fb1d262f3e6bdaa",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan, Turkiye, Egypt and Saudi Arabia to meet European partners today on US-Iran impasse",
+   "link": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-to-meet-european-partners-today-on-us-iran-impasse",
+   "published": "Fri, 18 Dec 2026 12:06:35 +0500",
+   "ts": "2026-12-18T07:06:35+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Saudi Arabia",
+    "Pakistan",
+    "Turkey"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "db7a1bea5aabaea7",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Iran's economy is under siege, but resisting collapse for now - analysis",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-918630",
+   "published": "Fri, 18 Dec 2026 07:05:39 GMT",
+   "ts": "2026-12-18T07:05:39+00:00",
+   "matched": [
+    "siege"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "fc55831806b10546",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+   "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 18 Dec 2026 07:05:36 GMT",
+   "ts": "2026-12-18T07:05:36+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "048efbc70b6f4b67",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Six key findings from the antisemitism royal commission’s final report",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/18/six-key-findings-from-the-antisemitism-royal-commissions-final-report-ntwnfb",
+   "published": "Fri, 18 Dec 2026 07:03:27 GMT",
+   "ts": "2026-12-18T07:03:27+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "7d1a80ecac0595cc",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Analysis-Iran's economy is under siege, but resisting collapse",
+   "link": "https://www.al-monitor.com/originals/2026/12/analysis-irans-economy-under-siege-resisting-collapse",
+   "published": "2026-12-18T01:46:30-0500",
+   "ts": "2026-12-18T06:46:30+00:00",
+   "matched": [
+    "siege",
+    "naval blockade"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "7cf3ac08f5d086b6",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "The twin trials dragging down a Filipino political dynasty",
+   "link": "https://www.channelnewsasia.com/asia/philippines-rodrigo-sara-duterte-impeachment-icc-trial-6725086",
+   "published": "Fri, 18 Dec 2026 14:30:00 +0800",
+   "ts": "2026-12-18T06:30:00+00:00",
+   "matched": [
+    "South China Sea"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "aec3382bb349a47f",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Boy sentenced for raping woman during home invasion",
+   "link": "https://www.abc.net.au/news/2026-12-18/teenage-boy-sentenced-cairns-rape-home-invasion/107501654",
+   "published": "Fri, 18 Dec 2026 06:13:02 +0000",
+   "ts": "2026-12-18T06:13:02+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "a0e330c22038deb1",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
+   "link": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
+   "published": "Fri, 18 Dec 2026 05:50:04 +0000",
+   "ts": "2026-12-18T05:50:04+00:00",
+   "matched": [
+    "deepfake propaganda"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "efb70499bb368a10",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "NDC threatens sanctions over vote trading ahead of national executive elections",
+   "link": "https://www.myjoyonline.com/ndc-threatens-sanctions-over-vote-trading-ahead-of-national-executive-elections/",
+   "published": "Fri, 18 Dec 2026 05:50:00 +0000",
+   "ts": "2026-12-18T05:50:00+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "32d799b77d8aca31",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "UNICEF warns of worsening humanitarian crisis in Afghanistan, seeks $723.9 million for 2027",
+   "link": "https://www.ariananews.af/unicef-warns-of-worsening-humanitarian-crisis-in-afghanistan-seeks-723-9-million-for-2027/",
+   "published": "Fri, 18 Dec 2026 05:10:14 +0000",
+   "ts": "2026-12-18T05:10:14+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Afghanistan"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "aa9f7d2db6587aa2",
+   "region": "Central Asia",
+   "source": "The Astana Times",
+   "title": "Nuclear Legacy, Global Responsibility: What Did Landmark Treaty Review Deliver",
+   "link": "https://astanatimes.com/2026/12/nuclear-legacy-global-responsibility-what-did-landmark-treaty-review-deliver/",
+   "published": "Fri, 18 Dec 2026 04:52:15 +0000",
+   "ts": "2026-12-18T04:52:15+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Kazakhstan"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
    "id": "874702515d750ebc",
    "region": "Southeast Asia",
    "source": "Straits Times",
@@ -843,6 +1429,26 @@
    "high": false,
    "countries": [],
    "fetched_at": "2026-12-18T04:27:54+00:00"
+  },
+  {
+   "id": "bb4c2ae7e2d000b0",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Heavy rains trigger landslide in Peru's Andes, killing at least 19",
+   "link": "https://tribune.com.pk/story/2646191/heavy-rains-trigger-landslide-in-perus-andes-killing-at-least-19",
+   "published": "Fri, 18 Dec 26 08:07:56 +0500",
+   "ts": "2026-12-18T03:07:56+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Peru"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
   },
   {
    "id": "96316d26c7ef943e",
@@ -1066,6 +1672,24 @@
    "fetched_at": "2026-12-18T03:21:30+00:00"
   },
   {
+   "id": "e53cf84bf1adf7cd",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 18 Dec 2026 00:32:48 GMT",
+   "ts": "2026-12-18T00:32:48+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
    "id": "18d35fc570f55bbe",
    "region": "East Asia",
    "source": "SCMP Asia",
@@ -1105,6 +1729,27 @@
     "India"
    ],
    "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "31fce2f6e33ceeff",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Yemen’s Houthis report Saudi strike on power station in Al Hudaydah province",
+   "link": "https://tribune.com.pk/story/2646169/yemens-houthis-report-saudi-strike-on-power-station-in-al-hudaydah-province",
+   "published": "Fri, 18 Dec 26 04:50:33 +0500",
+   "ts": "2026-12-17T23:50:33+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-18T10:18:33+00:00"
   },
   {
    "id": "1948868cf74f5787",
