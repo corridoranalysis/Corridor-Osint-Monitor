@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T10:18:33+00:00",
+  "updated": "2026-12-18T16:01:13+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -199,7 +199,8 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -300,8 +301,7 @@
    },
    "Premium Times": {
     "region": "Sub-Saharan Africa",
-    "ok": false,
-    "err": "HTTP 429"
+    "ok": true
    },
    "Guardian Nigeria": {
     "region": "Sub-Saharan Africa",
@@ -347,12 +347,12 @@
    "News24": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "connection or DNS error"
    },
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -360,8 +360,7 @@
    },
    "The Namibian": {
     "region": "Southern Africa",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "Lusaka Times": {
     "region": "Southern Africa",
@@ -378,7 +377,8 @@
    },
    "Jerusalem Post": {
     "region": "MENA",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 502"
    },
    "Arab News": {
     "region": "MENA",
@@ -434,7 +434,8 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -465,7 +466,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 429"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -706,6 +707,801 @@
   }
  },
  "items": [
+  {
+   "id": "7ebde10edf8b2cc3",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Tamil Nadu Government sanctions ₹80 crore to revive Coimbatore’s Vellalore Integrated Bus Terminal",
+   "link": "https://www.thehindu.com/news/cities/Coimbatore/tamil-nadu-government-sanctions-80-crore-to-revive-coimbatores-vellalore-integrated-bus-terminal/article71832189.ece",
+   "published": "Fri, 18 Dec 2026 21:14:26 +0530",
+   "ts": "2026-12-18T15:44:26+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "bea0ac54786d8599",
+   "region": "Global",
+   "source": "France 24",
+   "title": "G7 urges 'de-escalation' after reported troop build-up on Ethiopia-Sudan border",
+   "link": "https://www.france24.com/en/video/20261218-g7-urges-de-escalation-after-reported-troop-build-up-on-ethiopia-sudan-border",
+   "published": "Fri, 18 Dec 2026 15:42:44 GMT",
+   "ts": "2026-12-18T15:42:44+00:00",
+   "matched": [
+    "troop buildup"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "602afb658f48f5be",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan, Turkiye, Egypt and Saudi Arabia underscore importance of dialogue, coordination to promote regional stability",
+   "link": "https://www.dawn.com/news/2052106/pakistan-turkiye-egypt-and-saudi-arabia-underscore-importance-of-dialogue-coordination-to-promote-regional-stability",
+   "published": "Fri, 18 Dec 2026 20:39:22 +0500",
+   "ts": "2026-12-18T15:39:22+00:00",
+   "matched": [
+    "Bab el-Mandeb"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Pakistan",
+    "Turkey",
+    "Egypt"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "cd1ae18ef2cbc361",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Reform UK MP backs Lana Nusseibeh and condemns British opposition to her UN candidacy",
+   "link": "https://www.middleeasteye.net/news/reform-uk-mp-backs-lana-nusseibeh-and-condemns-britains-opposition-her-candidacy",
+   "published": "Fri, 18 Dec 2026 15:34:22 +0000",
+   "ts": "2026-12-18T15:34:22+00:00",
+   "matched": [
+    "terror attack",
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "dbf496c59821fab5",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
+   "link": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+   "published": "Fri, 18 Dec 2026 18:33:35 +0300",
+   "ts": "2026-12-18T15:33:35+00:00",
+   "matched": [
+    "ceasefire",
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "14db2fb9d4579e73",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
+   "link": "https://www.middleeasteye.net/opinion/eisenkot-israels-quick-rebrand-avoid-deeper-reckoning",
+   "published": "Fri, 18 Dec 2026 15:14:22 +0000",
+   "ts": "2026-12-18T15:14:22+00:00",
+   "matched": [
+    "civil war",
+    "ethnic cleansing"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "7349ca94ea2301e6",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis claim string of strikes on Saudi Arabia and Yemen",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-string-strikes-saudi-arabia-and-yemen",
+   "published": "Fri, 18 Dec 2026 15:14:02 +0000",
+   "ts": "2026-12-18T15:14:02+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "d151d46863e2b4db",
+   "region": "Eurasia",
+   "source": "OC Media",
+   "title": "Five Heroes of Russia from the North Caucasus face Ukrainian criminal charges, including war crimes",
+   "link": "https://oc-media.org/five-heroes-of-russia-from-the-north-caucasus-face-ukrainian-criminal-charges-including-war-crimes/",
+   "published": "Fri, 18 Dec 2026 15:08:47 +0000",
+   "ts": "2026-12-18T15:08:47+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "0d0fdbb3ccca05aa",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Ukraine proposes extending holiday ceasefires with Russia to prevent war from resuming",
+   "link": "https://kyivindependent.com/ukraine-proposes-extending-holiday-ceasefires-with-russia-to-prevent-war-from-resuming-zelensky-says/",
+   "published": "Fri, 18 Dec 2026 15:08:35 GMT",
+   "ts": "2026-12-18T15:08:35+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "1e930362c704bed0",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "UAE appoints envoy to Somaliland as Israel includes it on tourist visa list",
+   "link": "https://www.middleeasteye.net/news/uae-appoints-envoy-somaliland-israel-includes-it-tourist-visa-list",
+   "published": "Fri, 18 Dec 2026 15:07:55 +0000",
+   "ts": "2026-12-18T15:07:55+00:00",
+   "matched": [
+    "Bab el-Mandeb"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Somaliland",
+    "Israel",
+    "United Arab Emirates"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "bb47c371d49369f4",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Palestinian killed in Israeli attack on Gaza City",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-killed-israeli-attack-gaza-city",
+   "published": "Fri, 18 Dec 2026 15:04:37 +0000",
+   "ts": "2026-12-18T15:04:37+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "47f0a0f8e4e32eb3",
+   "region": "Global",
+   "source": "DW",
+   "title": "Berlin Christmas market terror attack ten years on: Lessons learned",
+   "link": "https://www.dw.com/en/berlin-christmas-market-terror-attack-ten-years-on-lessons-learned/a-80261988?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Fri, 18 Dec 2026 14:59:00 GMT",
+   "ts": "2026-12-18T14:59:00+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Germany"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "368dc372544a3637",
+   "region": "Global",
+   "source": "France 24",
+   "title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
+   "link": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
+   "published": "Fri, 18 Dec 2026 14:54:18 GMT",
+   "ts": "2026-12-18T14:54:18+00:00",
+   "matched": [
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "544406274e307faf",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Beirut clears streets as Hezbollah continues landfill blockade",
+   "link": "https://www.newarab.com/news/beirut-clears-streets-hezbollah-continues-landfill-blockade",
+   "published": "Fri, 18 Dec 2026 14:41:28 +0000",
+   "ts": "2026-12-18T14:41:28+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "a26d08696371b817",
+   "region": "Sub-Saharan Africa",
+   "source": "Capital FM Kenya",
+   "title": "‘Leave IEBC alone’: Ruto, Kindiki warn politicians against election interference",
+   "link": "https://capitalfm.africa/leave-iebc-alone-ruto-kindiki-warn-politicians-against-election-interference/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "published": "Fri, 18 Dec 2026 14:15:00 +0000",
+   "ts": "2026-12-18T14:15:00+00:00",
+   "matched": [
+    "election interference"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "f810f0891d54a4eb",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "The UAE's long track record of trying to interfere in British politics",
+   "link": "https://www.middleeasteye.net/news/uae-long-track-record-trying-interfere-british-politics",
+   "published": "Fri, 18 Dec 2026 14:03:55 +0000",
+   "ts": "2026-12-18T14:03:55+00:00",
+   "matched": [
+    "arms deal"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom",
+    "United Arab Emirates"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "c12fad854b6b1ba3",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Could One Nation help the Coalition return to power? – podcast",
+   "link": "https://www.theguardian.com/australia-news/audio/2026/dec/19/could-one-nation-help-the-coalition-return-to-power-back-to-back-barries-podcast",
+   "published": "Fri, 18 Dec 2026 14:00:10 GMT",
+   "ts": "2026-12-18T14:00:10+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "8862b3e3df0c6ae7",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Antisemitism is abhorrent and unacceptable in any society. But safety can only be built by all of us | Lydia Khalil",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/19/antisemitism-is-abhorrent-and-unacceptable-in-any-society-but-safety-can-only-be-built-by-all-of-us-ntwnfb",
+   "published": "Fri, 18 Dec 2026 14:00:10 GMT",
+   "ts": "2026-12-18T14:00:10+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "ef4ff400e35fc87d",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Work begins on mother ship for underwater ‘space station’ in South China Sea",
+   "link": "https://www.scmp.com/news/china/science/article/3378650/work-begins-mother-ship-underwater-space-station-south-china-sea",
+   "published": "Fri, 18 Dec 2026 14:00:08 +0000",
+   "ts": "2026-12-18T14:00:08+00:00",
+   "matched": [
+    "South China Sea"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "eaaaa39744039d21",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Amazon and Adani added to influential BDS list over Israeli military ties",
+   "link": "https://www.middleeasteye.net/news/amazon-and-adani-added-influential-bds-list-over-israeli-military-ties",
+   "published": "Fri, 18 Dec 2026 13:48:57 +0000",
+   "ts": "2026-12-18T13:48:57+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "9690fe5b3b656140",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+   "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 13:38:16 +0000",
+   "ts": "2026-12-18T13:38:16+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "68f4b8e158a0f51b",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Spain hit by series of cyberattacks",
+   "link": "https://www.channelnewsasia.com/world/spain-cyberattacks-security-redsys-6725656",
+   "published": "Fri, 18 Dec 2026 20:42:00 +0800",
+   "ts": "2026-12-18T12:42:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Spain"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "8eed2aad8934bbe2",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Houthi rebels tighten siege of key Yemeni city, Taiz",
+   "link": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz",
+   "published": "Fri, 18 Dec 2026 12:30:26 GMT",
+   "ts": "2026-12-18T12:30:26+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "d42de967d96c7435",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Month-old baby girl dies from cold in Gaza amid Israel’s ongoing blockade",
+   "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 12:17:57 +0000",
+   "ts": "2026-12-18T12:17:57+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "3ef2e092deecff34",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
+   "link": "https://www.rappler.com/newsbreak/fact-check/conviction-votes-sara-duterte-impeachment-legal/",
+   "published": "Fri, 18 Dec 2026 20:16:32 +0800",
+   "ts": "2026-12-18T12:16:32+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "eba00c564957fae3",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Freed captive leaves Israel, citing ‘civil war’ and ‘hatred’",
+   "link": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 12:06:21 +0000",
+   "ts": "2026-12-18T12:06:21+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "86609750ae8b4a11",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Wary China warns Japan on nuclear weapons after Tokyo revises defence policy",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378651/wary-china-warns-japan-nuclear-weapons-after-tokyo-revises-defence-policy",
+   "published": "Fri, 18 Dec 2026 11:56:00 +0000",
+   "ts": "2026-12-18T11:56:00+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "China",
+    "Japan"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "710cfe4a5797db82",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
+   "link": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
+   "published": "Fri, 18 Dec 2026 11:53:07 GMT",
+   "ts": "2026-12-18T11:53:07+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "4c5371cfec79f3cc",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
+   "link": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126",
+   "published": "Fri, 18 Dec 2026 11:46:47 +0000",
+   "ts": "2026-12-18T11:46:47+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "0228139f7a5a55ad",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "In Lebanon, Hezbollah unrest casts shadow over festive season",
+   "link": "https://www.al-monitor.com/originals/2026/12/lebanon-hezbollah-unrest-casts-shadow-over-festive-season",
+   "published": "2026-12-18T06:46:30-0500",
+   "ts": "2026-12-18T11:46:30+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "f12c3c6ee13abe40",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Over 105,000 displaced students strain Yemen's Marib schools",
+   "link": "https://www.newarab.com/news/over-105000-displaced-students-strain-yemens-marib-schools",
+   "published": "Fri, 18 Dec 2026 11:45:58 +0000",
+   "ts": "2026-12-18T11:45:58+00:00",
+   "matched": [
+    "mass displacement"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "ff1fd8f1f951551f",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Trump’s ‘angry bird’ nickname triggers diplomatic row as UK launches probe into memo leak",
+   "link": "https://www.hindustantimes.com/world-news/us-news/trumps-angry-bird-nickname-triggers-diplomatic-row-as-uk-launches-probe-into-memo-leak-101797591729894.html",
+   "published": "Fri, 18 Dec 2026 16:59:14 +0530",
+   "ts": "2026-12-18T11:29:14+00:00",
+   "matched": [
+    "diplomatic row"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "f1d3bc6a741e342b",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Satellite images of Crimean Bridge emerge after latest Ukrainian strike",
+   "link": "https://meduza.io/en/news/2026/12/18/satellite-images-of-crimean-bridge-emerge-after-latest-ukrainian-strike",
+   "published": "Fri, 18 Dec 2026 14:20:47 +0300",
+   "ts": "2026-12-18T11:20:47+00:00",
+   "matched": [
+    "satellite imagery",
+    "open source intelligence"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "a80960ea2bc739d5",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Chad army accused of torture and abduction in gold-rich area linked to UAE and Sudan",
+   "link": "https://www.middleeasteye.net/news/chad-army-accused-torture-and-abduction-gold-rich-area-linked-uae-and-sudan",
+   "published": "Fri, 18 Dec 2026 11:15:50 +0000",
+   "ts": "2026-12-18T11:15:50+00:00",
+   "matched": [
+    "civil war",
+    "peace deal"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Sudan",
+    "Chad",
+    "United Arab Emirates"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "ea3bb3282da9663d",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+   "link": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect",
+   "published": "Fri, 18 Dec 2026 13:53:13 +0300",
+   "ts": "2026-12-18T10:53:13+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Germany"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "1d52e8513b024b70",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) Korea University students adopt resolution condemning chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261218003552315",
+   "published": "Fri, 18 Dec 2026 19:45:36 +0900",
+   "ts": "2026-12-18T10:45:36+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "86f9b18dd1014911",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
+   "link": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 10:35:35 +0000",
+   "ts": "2026-12-18T10:35:35+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "a5e866f5bec7e8ee",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Israel vows to protect media after attacks in right-wing protests",
+   "link": "https://www.al-monitor.com/originals/2026/12/israel-vows-protect-media-after-attacks-right-wing-protests",
+   "published": "2026-12-18T05:30:24-0500",
+   "ts": "2026-12-18T10:30:24+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "3e563204aeebaaa6",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+   "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+   "published": "Fri, 18 Dec 2026 10:14:12 GMT",
+   "ts": "2026-12-18T10:14:12+00:00",
+   "matched": [
+    "Taiwan Strait"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Japan"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
   {
    "id": "31841333cf492fa2",
    "region": "East Asia",
@@ -952,6 +1748,26 @@
    "fetched_at": "2026-12-18T10:18:33+00:00"
   },
   {
+   "id": "3edb288f3ac43fb1",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Iran's economy is under siege, but resisting collapse",
+   "link": "https://tribune.com.pk/story/2646225/irans-economy-is-under-siege-but-resisting-collapse",
+   "published": "Fri, 18 Dec 26 12:58:46 +0500",
+   "ts": "2026-12-18T07:58:46+00:00",
+   "matched": [
+    "siege"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
    "id": "7f6793a3f6966f6b",
    "region": "Southeast Asia",
    "source": "Rappler",
@@ -968,6 +1784,27 @@
    "high": false,
    "countries": [],
    "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "4066f6967b926964",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Saudi economy reckons with impact of war as Houthis attack landmark towers",
+   "link": "https://tribune.com.pk/story/2646224/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers",
+   "published": "Fri, 18 Dec 26 12:41:58 +0500",
+   "ts": "2026-12-18T07:41:58+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
   },
   {
    "id": "50ff5cd81d5c32a1",
@@ -988,6 +1825,28 @@
     "Yemen"
    ],
    "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "451c285d4f4a0e43",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Eight tankers hit in Hormuz; Houthis target Saudi energy sites",
+   "link": "https://www.newarab.com/news/eight-tankers-hit-hormuz-houthis-target-saudi-energy-sites",
+   "published": "Fri, 18 Dec 2026 07:32:10 +0000",
+   "ts": "2026-12-18T07:32:10+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
   },
   {
    "id": "2ef05cb031a478c2",
@@ -1270,6 +2129,28 @@
     "Afghanistan"
    ],
    "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "19c3fa7169585f2d",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Photos taken by Israeli soldiers during Gaza genocide, shared on dating apps go on display at London exhibition",
+   "link": "https://tribune.com.pk/story/2646208/photos-taken-by-israeli-soldiers-during-genocide-shared-on-dating-apps-go-on-display-at-exhibition",
+   "published": "Fri, 18 Dec 26 10:00:36 +0500",
+   "ts": "2026-12-18T05:00:36+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "United Kingdom",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
   },
   {
    "id": "aa9f7d2db6587aa2",
@@ -1650,6 +2531,26 @@
     "Iran"
    ],
    "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "e0b24b5e2551278b",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Eight nations discuss shipping security in Berlin",
+   "link": "https://www.al-monitor.com/originals/2026/12/eight-nations-discuss-shipping-security-berlin",
+   "published": "2026-12-17T19:46:27-0500",
+   "ts": "2026-12-18T00:46:27+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Germany"
+   ],
+   "fetched_at": "2026-12-18T16:01:13+00:00"
   },
   {
    "id": "c83834a4f2e321aa",
