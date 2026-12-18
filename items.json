@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T16:28:28+00:00",
+  "updated": "2026-12-18T20:45:59+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -454,8 +454,7 @@
    },
    "TOLOnews": {
     "region": "South Asia",
-    "ok": false,
-    "err": "HTTP 503"
+    "ok": true
    },
    "Kuensel (Bhutan)": {
     "region": "South Asia",
@@ -706,6 +705,604 @@
   }
  },
  "items": [
+  {
+   "id": "42eb53d0965966f1",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Disinformation in Haiti spirals in wake of Salvadoran deployment",
+   "link": "https://www.hindustantimes.com/world-news/us-news/disinformation-in-haiti-spirals-in-wake-of-salvadoran-deployment-101797625571459.html",
+   "published": "Sat, 19 Dec 2026 01:56:10 +0530",
+   "ts": "2026-12-18T20:26:10+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "El Salvador",
+    "Haiti"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "36f29cbc19053213",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "We have never seen this many cyber-attacks. This is why they’re happening",
+   "link": "https://www.myjoyonline.com/we-have-never-seen-this-many-cyber-attacks-this-is-why-theyre-happening/",
+   "published": "Fri, 18 Dec 2026 20:11:10 +0000",
+   "ts": "2026-12-18T20:11:10+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "93fd516086fd8a7f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "EU bans exports to Russia of key explosives component after Kyiv Independent investigation",
+   "link": "https://kyivindependent.com/eu-bans-exports-to-russia-of-key-explosives-component-after-kyiv-independent-investigation/",
+   "published": "Fri, 18 Dec 2026 19:56:34 GMT",
+   "ts": "2026-12-18T19:56:34+00:00",
+   "matched": [
+    "export ban"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "16720ad4fd38e1e2",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis targeted electrical station in Jazan, coalition says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-targeted-electrical-station-jazan-coalition-says",
+   "published": "Fri, 18 Dec 2026 19:15:54 +0000",
+   "ts": "2026-12-18T19:15:54+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "644219bfaa4fa18c",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Amid Nvidia scandal, Trump administration blacklists Megaspeed unit",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+   "published": "Fri, 18 Dec 2026 18:52:37 +0000",
+   "ts": "2026-12-18T18:52:37+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Singapore"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "b9496a798ab2ab8d",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
+   "link": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
+   "published": "Fri, 18 Dec 2026 18:39:01 +0000",
+   "ts": "2026-12-18T18:39:01+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Kenya"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "fba7272e8ae4603f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Suspect arrested for Odesa car bomb attack that injured 1, with 'easy money' the motive",
+   "link": "https://kyivindependent.com/suspect-arrested-for-odesa-car-bomb-attack-that-injured-1-with-easy-money-the-motive/",
+   "published": "Fri, 18 Dec 2026 18:38:15 GMT",
+   "ts": "2026-12-18T18:38:15+00:00",
+   "matched": [
+    "terror attack",
+    "car bomb"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "5df62915993829f7",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-issues-new-iran-related-sanctions-targeting-petroleum-and",
+   "published": "Fri, 18 Dec 2026 18:36:59 +0000",
+   "ts": "2026-12-18T18:36:59+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "c2b0abcc48c6ec17",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Gaza Mediators Step Up Efforts to Revive Stalled Peace Deal",
+   "link": "https://english.aawsat.com/node/5354292",
+   "published": "Fri, 18 Dec 2026 18:32:16 +0000",
+   "ts": "2026-12-18T18:32:16+00:00",
+   "matched": [
+    "peace deal"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "b3b291546d05706f",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its",
+   "published": "Fri, 18 Dec 2026 18:26:50 +0000",
+   "ts": "2026-12-18T18:26:50+00:00",
+   "matched": [
+    "missile defence",
+    "genocide"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Germany",
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "9e753204e03de02f",
+   "region": "Asia-Pacific",
+   "source": "The Diplomat",
+   "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
+   "link": "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/",
+   "published": "Sat, 19 Dec 2026 03:19:00 +0900",
+   "ts": "2026-12-18T18:19:00+00:00",
+   "matched": [
+    "missile defence"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "8d016c55c2fdbc62",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "link": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+   "published": "Fri, 18 Dec 2026 21:05:43 +0300",
+   "ts": "2026-12-18T18:05:43+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "2d984f6022bfc2f7",
+   "region": "Australia & NZ",
+   "source": "RNZ National",
+   "title": "Tertiary education provider Ara Institute hit in latest cyber attack",
+   "link": "https://www.rnz.co.nz/news/crime-and-justice/3269627/tertiary-education-provider-ara-institute-hit-in-latest-cyber-attack",
+   "published": "Sat, 19 Dec 2026 07:04:45 +1300",
+   "ts": "2026-12-18T18:04:45+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "8ed01cb1dbd8d3f8",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Eisenkot says India to remain top priority for Israel",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-india-remain-top-priority-israel",
+   "published": "Fri, 18 Dec 2026 18:00:08 +0000",
+   "ts": "2026-12-18T18:00:08+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "India"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "08a667c8601006e3",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Survivors, families hope royal commission findings steer Australia forward",
+   "link": "https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030",
+   "published": "Fri, 18 Dec 2026 18:00:00 +0000",
+   "ts": "2026-12-18T18:00:00+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "bd6dab78adb9062f",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "MS Readathon says donors' personal information and card details were accessed in data breach",
+   "link": "https://www.thejournal.ie/ms-readathon-says-donors-personal-information-and-card-details-were-accessed-in-data-breach-7264059-Dec2026/",
+   "published": "Fri, 18 Dec 2026 17:54:45 +0000",
+   "ts": "2026-12-18T17:54:45+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "2fce0c126d1e09e1",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "R4 bloc, European powers call for end to attacks on commercial shipping in Berlin talks",
+   "link": "https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks",
+   "published": "Fri, 18 Dec 2026 22:54:39 +0500",
+   "ts": "2026-12-18T17:54:39+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "Black Sea shipping",
+    "Bab el-Mandeb",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Germany"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "6946a6c8156b7701",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand",
+   "link": "https://www.middleeasteye.net/news/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand",
+   "published": "Fri, 18 Dec 2026 17:46:44 +0000",
+   "ts": "2026-12-18T17:46:44+00:00",
+   "matched": [
+    "ethnic cleansing"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "United States"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "0ad8144c9c69bf08",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Turkey wants to dispose of Russian S-400s, defence minister says",
+   "link": "https://www.al-monitor.com/originals/2026/12/turkey-wants-dispose-russian-s-400s-defence-minister-says",
+   "published": "2026-12-18T12:46:30-0500",
+   "ts": "2026-12-18T17:46:30+00:00",
+   "matched": [
+    "missile defence"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Turkey"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "a8ea0e79867b3217",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "UN backs UNIFIL Lebanon withdrawal; Iran steps up tanker attacks",
+   "link": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+   "published": "Fri, 18 Dec 2026 17:45:41 +0000",
+   "ts": "2026-12-18T17:45:41+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "2c8708163ed89a7a",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+   "link": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Fri, 18 Dec 2026 17:39:54 +0000",
+   "ts": "2026-12-18T17:39:54+00:00",
+   "matched": [
+    "spyware"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "221f21343061edce",
+   "region": "Global",
+   "source": "DW",
+   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+   "link": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Fri, 18 Dec 2026 17:33:00 GMT",
+   "ts": "2026-12-18T17:33:00+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "Bab el-Mandeb",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Germany",
+    "Ukraine",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "f0a9a92fdda7e808",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-security-council-adopts-resolution-gradual-withdrawal-peacekeepers",
+   "published": "Fri, 18 Dec 2026 17:32:56 +0000",
+   "ts": "2026-12-18T17:32:56+00:00",
+   "matched": [
+    "ceasefire violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "4aaea66d0d8f3da2",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "EU forces board Russian shadow fleet tanker in Gulf of Aden",
+   "link": "https://kyivindependent.com/eu-forces-board-russian-shadow-fleet-tanker-in-gulf-of-aden/",
+   "published": "Fri, 18 Dec 2026 17:32:38 GMT",
+   "ts": "2026-12-18T17:32:38+00:00",
+   "matched": [
+    "dark fleet"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "cd45add1c4861ebf",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire",
+   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire",
+   "published": "Fri, 18 Dec 2026 17:24:50 +0000",
+   "ts": "2026-12-18T17:24:50+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "9633952606403b6c",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Gaza hospital generator shuts down amid Israeli blockade",
+   "link": "https://www.newarab.com/news/gaza-hospital-generator-shuts-down-amid-israeli-blockade",
+   "published": "Fri, 18 Dec 2026 17:24:13 +0000",
+   "ts": "2026-12-18T17:24:13+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "c0c75ce481783ce1",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Miliband warns US against renewing hostilities against Iran",
+   "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+   "published": "Fri, 18 Dec 2026 17:17:44 GMT",
+   "ts": "2026-12-18T17:17:44+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "0da433588fc01a3c",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+   "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+   "published": "Fri, 18 Dec 2026 17:00:44 GMT",
+   "ts": "2026-12-18T17:00:44+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "a81ea6beeec285ef",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli drone strike kills two children in Gaza as infant dies from cold",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-two-children-gaza-infant-dies-cold",
+   "published": "Fri, 18 Dec 2026 16:40:44 +0000",
+   "ts": "2026-12-18T16:40:44+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
   {
    "id": "a910bfb2323d4863",
    "region": "MENA",
@@ -1749,6 +2346,28 @@
     "Philippines"
    ],
    "fetched_at": "2026-12-18T10:18:33+00:00"
+  },
+  {
+   "id": "a9f04ca49fc6a98a",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "R4, E4 blocs stress need to safeguard freedom of navigation to protect supply chains, energy security in Berlin meeting",
+   "link": "https://tribune.com.pk/story/2646229/r4-foreign-ministers-call-for-regional-dialogue-amid-middle-east-tensions",
+   "published": "Fri, 18 Dec 26 13:51:30 +0500",
+   "ts": "2026-12-18T08:51:30+00:00",
+   "matched": [
+    "energy security",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Germany"
+   ],
+   "fetched_at": "2026-12-18T20:45:59+00:00"
   },
   {
    "id": "42e5cedd8c45be62",
