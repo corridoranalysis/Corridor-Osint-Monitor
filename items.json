@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T16:01:13+00:00",
+  "updated": "2026-12-18T16:28:28+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -199,8 +199,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -219,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -377,8 +376,7 @@
    },
    "Jerusalem Post": {
     "region": "MENA",
-    "ok": false,
-    "err": "HTTP 502"
+    "ok": true
    },
    "Arab News": {
     "region": "MENA",
@@ -456,12 +454,13 @@
    },
    "TOLOnews": {
     "region": "South Asia",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 503"
    },
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -707,6 +706,72 @@
   }
  },
  "items": [
+  {
+   "id": "a910bfb2323d4863",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Germany awards Israel’s Elbit $5bn in contracts despite protests over its role in Gaza genocide",
+   "link": "https://www.middleeasteye.net/news/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its-role-gaza-genocide",
+   "published": "Fri, 18 Dec 2026 16:25:52 +0000",
+   "ts": "2026-12-18T16:25:52+00:00",
+   "matched": [
+    "war crimes",
+    "arms deal",
+    "missile defence",
+    "genocide",
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Germany",
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-18T16:28:28+00:00"
+  },
+  {
+   "id": "97173a5992a7ecfa",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "FO calls on world to move from concern to 'concrete action' against Afghan terror threat",
+   "link": "https://www.dawn.com/news/2052167/fo-calls-on-world-to-move-from-concern-to-concrete-action-against-afghan-terror-threat",
+   "published": "Fri, 18 Dec 2026 21:22:49 +0500",
+   "ts": "2026-12-18T16:22:49+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan"
+   ],
+   "fetched_at": "2026-12-18T16:28:28+00:00"
+  },
+  {
+   "id": "0f4f3f1380c7c5b6",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "Michel Chebat warns another state of emergency could be declared if major crime escalates",
+   "link": "https://www.breakingbelizenews.com/2026/12/18/michel-chebat-warns-another-state-of-emergency-could-be-declared-if-major-crime-escalates/",
+   "published": "Fri, 18 Dec 2026 16:00:01 +0000",
+   "ts": "2026-12-18T16:00:01+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-18T16:28:28+00:00"
+  },
   {
    "id": "7ebde10edf8b2cc3",
    "region": "South Asia",
@@ -1274,6 +1339,26 @@
     "Russia"
    ],
    "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "40e8ffc5671a317b",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Ben-Gvir accuses Golan of giving police 'clearly illegal orders' to respond violently to protesters",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918645",
+   "published": "Fri, 18 Dec 2026 11:49:16 GMT",
+   "ts": "2026-12-18T11:49:16+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T16:28:28+00:00"
   },
   {
    "id": "4c5371cfec79f3cc",
