@@ -2,11 +2,11 @@ name: Update feed
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # about every 30 minutes (GitHub may delay runs)
+    - cron: "7,37 * * * *"   # twice an hour, off the busy :00/:30 marks (GitHub may still delay runs)
   workflow_dispatch:          # run manually from the Actions tab
     inputs:
       test_alert:
-        description: "Also send a Telegram test message"
+        description: "Also send a test alert (email / Telegram)"
         type: boolean
         default: false
 
@@ -17,6 +17,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     env:
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
     steps:
@@ -24,8 +29,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Telegram test message
+      - name: Test alert
         if: ${{ github.event.inputs.test_alert == 'true' }}
+        continue-on-error: true
         run: python fetch.py --test-alert
       - name: Fetch feeds
         run: python fetch.py
