@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T03:21:30+00:00",
+  "updated": "2026-12-18T03:26:39+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -459,7 +459,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
