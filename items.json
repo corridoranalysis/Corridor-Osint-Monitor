@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T03:26:39+00:00",
+  "updated": "2026-12-18T04:27:54+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -706,6 +706,107 @@
  },
  "items": [
   {
+   "id": "874702515d750ebc",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "South Korea plans to double hacking prison terms as data breaches surge",
+   "link": "https://www.straitstimes.com/asia/east-asia/south-korea-plans-to-double-hacking-prison-terms-as-data-breaches-surge",
+   "published": "Fri, 18 Dec 2026 11:56:37 +0800",
+   "ts": "2026-12-18T03:56:37+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T04:27:54+00:00"
+  },
+  {
+   "id": "ace30cae40137ca2",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Israelis block roads in violent anti-government protests",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 03:53:14 +0000",
+   "ts": "2026-12-18T03:53:14+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-18T04:27:54+00:00"
+  },
+  {
+   "id": "d7d61491bedbc0ae",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+   "link": "https://www.myjoyonline.com/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/",
+   "published": "Fri, 18 Dec 2026 03:40:00 +0000",
+   "ts": "2026-12-18T03:40:00+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T04:27:54+00:00"
+  },
+  {
+   "id": "60fd9f78143312a8",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "US banks face AI-aided cyberattacks from China, other state actors: Report",
+   "link": "https://www.hindustantimes.com/world-news/us-news/us-banks-face-ai-aided-cyberattacks-from-china-other-state-actors-report-101797561403710.html",
+   "published": "Fri, 18 Dec 2026 09:02:45 +0530",
+   "ts": "2026-12-18T03:32:45+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "fetched_at": "2026-12-18T04:27:54+00:00"
+  },
+  {
+   "id": "2287c6bb37cce7bd",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+   "link": "https://www.hindustantimes.com/world-news/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-101797564613223.html",
+   "published": "Fri, 18 Dec 2026 09:00:29 +0530",
+   "ts": "2026-12-18T03:30:29+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "fetched_at": "2026-12-18T04:27:54+00:00"
+  },
+  {
    "id": "a316059e8e1aee28",
    "region": "South Asia",
    "source": "Kathmandu Post",
@@ -724,6 +825,24 @@
     "Nepal"
    ],
    "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "6d32f6262f8a1502",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Cyberattacks Affect Nearly 40 State Unemployment Offices",
+   "link": "https://www.hindustantimes.com/world-news/cyberattacks-affect-nearly-40-state-unemployment-offices-101797563731471.html",
+   "published": "Fri, 18 Dec 2026 08:46:23 +0530",
+   "ts": "2026-12-18T03:16:23+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-18T04:27:54+00:00"
   },
   {
    "id": "96316d26c7ef943e",
