@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-17T23:48:48+00:00",
+  "updated": "2026-12-18T03:21:30+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -459,7 +459,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -705,6 +705,288 @@
   }
  },
  "items": [
+  {
+   "id": "a316059e8e1aee28",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "Cyberattacks expose vulnerabilities across aviation, banking and food supply chains globally",
+   "link": "https://kathmandupost.com/science-technology/2026/12/18/cyberattacks-expose-vulnerabilities-across-aviation-banking-and-food-supply-chains-globally",
+   "published": "",
+   "ts": "2026-12-18T03:21:30+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Nepal"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "96316d26c7ef943e",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+   "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+   "published": "Fri, 18 Dec 2026 03:04:53 GMT",
+   "ts": "2026-12-18T03:04:53+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "2da1f4c9cce7464e",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "‘No reasonable basis’ to suggest intelligence failings led to Bondi beach terror attack, royal commission finds",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+   "published": "Fri, 18 Dec 2026 03:03:05 GMT",
+   "ts": "2026-12-18T03:03:05+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "15e27c8db3adc072",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks",
+   "link": "https://en.yna.co.kr/view/AEN20261218002651320",
+   "published": "Fri, 18 Dec 2026 11:59:27 +0900",
+   "ts": "2026-12-18T02:59:27+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "53ea300b41b9a726",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Rules for support to terror victims notified, IHC told",
+   "link": "https://www.dawn.com/news/2052046/rules-for-support-to-terror-victims-notified-ihc-told",
+   "published": "Fri, 18 Dec 2026 07:47:48 +0500",
+   "ts": "2026-12-18T02:47:48+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "f32125df673e3d50",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Key takeaways from Philippine VP Sara Duterte’s impeachment trial",
+   "link": "https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/duterte-impeachment-trial-takeaways/",
+   "published": "Fri, 18 Dec 2026 11:45:00 +0900",
+   "ts": "2026-12-18T02:45:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "9b2caf074d551376",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "State Bank governor stresses reforms for foreign direct investment",
+   "link": "https://www.dawn.com/news/2052032/state-bank-governor-stresses-reforms-for-foreign-direct-investment",
+   "published": "Fri, 18 Dec 2026 07:27:56 +0500",
+   "ts": "2026-12-18T02:27:56+00:00",
+   "matched": [
+    "foreign exchange reserves",
+    "debt default"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "a580bd7db421bbe7",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) Korea University students adopt resolution condemning chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261218003551315",
+   "published": "Fri, 18 Dec 2026 11:06:31 +0900",
+   "ts": "2026-12-18T02:06:31+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "487ba89644e91d64",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Korea University students adopt resolution condemning chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261218003500315",
+   "published": "Fri, 18 Dec 2026 10:35:07 +0900",
+   "ts": "2026-12-18T01:35:07+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "fbe3874b8cd5ae24",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Hong Kong insurer Blue Cross halts online, app services after detecting cyberattack",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378539/hong-kong-insurer-blue-cross-halts-online-app-services-after-detecting-cyberattack",
+   "published": "Fri, 18 Dec 2026 01:13:59 +0000",
+   "ts": "2026-12-18T01:13:59+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "1da5ed5fb1e0674a",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Britain's Miliband to visit Berlin for Iran talks",
+   "link": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
+   "published": "2026-12-17T19:46:27-0500",
+   "ts": "2026-12-18T00:46:27+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom",
+    "Germany",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "c83834a4f2e321aa",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "S. Korea to launch consultative group to neutralize hackers, raise penalties for cyberattacks",
+   "link": "https://en.yna.co.kr/view/AEN20261218002600320",
+   "published": "Fri, 18 Dec 2026 09:36:14 +0900",
+   "ts": "2026-12-18T00:36:14+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "18d35fc570f55bbe",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Keep calm and verify: how to guard against scammers after wave of data leaks",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378528/keep-calm-and-verify-how-guard-against-scammers-after-wave-data-leaks",
+   "published": "Fri, 18 Dec 2026 00:30:08 +0000",
+   "ts": "2026-12-18T00:30:08+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
+  {
+   "id": "638d4c678818b5aa",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Ukraine's Zelenskiy says he discussed peace efforts with India's Modi",
+   "link": "https://www.straitstimes.com/asia/ukraines-zelenskiy-says-he-discussed-peace-efforts-with-indias-modi",
+   "published": "Fri, 18 Dec 2026 08:26:32 +0800",
+   "ts": "2026-12-18T00:26:32+00:00",
+   "matched": [
+    "Black Sea shipping"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "India"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
+  },
   {
    "id": "1948868cf74f5787",
    "region": "Global",
@@ -2011,6 +2293,27 @@
     "Yemen"
    ],
    "fetched_at": "2026-12-17T14:37:45+00:00"
+  },
+  {
+   "id": "f4ba16df24c6ee3c",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "Europe’s drugs agency will be ‘predictable’ and ‘agile,’ says incoming chief",
+   "link": "https://www.politico.eu/article/eu-europe-next-drugs-agency-chief-wants-science-to-do-the-talking/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Thu, 17 Dec 2026 14:14:15 +0000",
+   "ts": "2026-12-17T14:14:15+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "fetched_at": "2026-12-18T03:21:30+00:00"
   },
   {
    "id": "b0b968b710f3fed9",
