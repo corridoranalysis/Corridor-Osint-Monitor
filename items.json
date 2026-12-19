@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T05:40:01+00:00",
+  "updated": "2026-12-19T11:51:56+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -459,7 +459,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -705,6 +705,511 @@
   }
  },
  "items": [
+  {
+   "id": "a5a220aae2386f1a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
+   "published": "Sat, 19 Dec 2026 11:11:43 +0000",
+   "ts": "2026-12-19T11:11:43+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "1cc934b650c5cfea",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Proposed $7bn US weapons deal for Israel: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 11:03:33 +0000",
+   "ts": "2026-12-19T11:03:33+00:00",
+   "matched": [
+    "arms deal"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "81d25962f1fc7c44",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "SBU formally identifies suspect behind Kyiv car bomb attack that killed 3 military servicemen",
+   "link": "https://kyivindependent.com/sbu-formally-identifies-suspect-behind-kyiv-car-bomb-attack-that-killed-3-military-servicemen/",
+   "published": "Sat, 19 Dec 2026 10:50:58 GMT",
+   "ts": "2026-12-19T10:50:58+00:00",
+   "matched": [
+    "car bomb"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "1211a3913de76075",
+   "region": "Global",
+   "source": "DW",
+   "title": "Germany news: Berlin marks 10 years since Christmas market attack",
+   "link": "https://www.dw.com/en/germany-news-berlin-marks-10-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sat, 19 Dec 2026 10:48:00 GMT",
+   "ts": "2026-12-19T10:48:00+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Germany"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "51686eb82afd755d",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Balochistan CM Bugti reviews security situation during Pasni visit",
+   "link": "https://www.dawn.com/news/2052343/balochistan-cm-bugti-reviews-security-situation-during-pasni-visit",
+   "published": "Sat, 19 Dec 2026 15:40:36 +0500",
+   "ts": "2026-12-19T10:40:36+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "d9123498c73de259",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "SIR, Constitution Amendment Bill exposed PM Modi, BJP, says CJP leader Saurav Das",
+   "link": "https://www.thehindu.com/news/national/kerala/sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp-leader-saurav-das/article71834721.ece",
+   "published": "Sat, 19 Dec 2026 16:03:16 +0530",
+   "ts": "2026-12-19T10:33:16+00:00",
+   "matched": [
+    "election rigging"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "51bb70633554a0a1",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Ecuador floods kill 11, 12 missing amid El Nino storms",
+   "link": "https://www.scmp.com/news/world/americas/article/3378714/ecuador-floods-kill-11-12-missing-amid-el-nino-storms",
+   "published": "Sat, 19 Dec 2026 10:24:05 +0000",
+   "ts": "2026-12-19T10:24:05+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Ecuador"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "278b56354d247dde",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Amid controversies, Kerala State Electricity Board turns to influencers to boost PR, fight ‘disinformation’",
+   "link": "https://www.thehindu.com/news/national/kerala/amid-controversies-kerala-state-electricity-board-turns-to-influencers-to-boost-pr-fight-disinformation/article71834236.ece",
+   "published": "Sat, 19 Dec 2026 15:28:36 +0530",
+   "ts": "2026-12-19T09:58:36+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "d0bebc035669c6b4",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-918688",
+   "published": "Sat, 19 Dec 2026 09:39:40 GMT",
+   "ts": "2026-12-19T09:39:40+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "ef45b6b7a15d59fd",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+   "link": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+   "published": "2026-12-19T04:30:23-0500",
+   "ts": "2026-12-19T09:30:23+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "ac39f81a03247a17",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Cuba’s solar power drive gains momentum amid US oil blockade",
+   "link": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
+   "published": "Sat, 19 Dec 2026 09:24:25 +0000",
+   "ts": "2026-12-19T09:24:25+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "b4a084b734b43435",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "New faces. Same ethnic cleansing?",
+   "link": "https://www.newarab.com/podcast/new-faces-same-ethnic-cleansing",
+   "published": "Sat, 19 Dec 2026 09:13:32 +0000",
+   "ts": "2026-12-19T09:13:32+00:00",
+   "matched": [
+    "ethnic cleansing"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "2102695428d8040c",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Islamabad, Riyadh hail ‘special bond’ as Dar meets Saudi, British, French FMs in Berlin",
+   "link": "https://www.dawn.com/news/2052334/islamabad-riyadh-hail-special-bond-as-dar-meets-saudi-british-french-fms-in-berlin",
+   "published": "Sat, 19 Dec 2026 14:11:53 +0500",
+   "ts": "2026-12-19T09:11:53+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "Bab el-Mandeb",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan",
+    "United Kingdom",
+    "France",
+    "Germany"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "026b8643418a803a",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Israeli strike kills three in Gaza, tankers explode in Hormuz",
+   "link": "https://www.newarab.com/news/israeli-strike-kills-three-gaza-tankers-explode-hormuz",
+   "published": "Sat, 19 Dec 2026 09:06:18 +0000",
+   "ts": "2026-12-19T09:06:18+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "643ca0b9ab74744d",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "France passes 2027 budget after no-confidence motions fail",
+   "link": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "published": "Sat, 19 Dec 2026 09:35:44 +0100",
+   "ts": "2026-12-19T08:35:44+00:00",
+   "matched": [
+    "no-confidence vote"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "b88073f0b0c29c3e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Morning recap",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-181",
+   "published": "Sat, 19 Dec 2026 07:53:41 +0000",
+   "ts": "2026-12-19T07:53:41+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "022c29c37a038063",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "IRGC says two tankers 'violating restrictions' catch fire after hitting mines",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after",
+   "published": "Sat, 19 Dec 2026 07:44:56 +0000",
+   "ts": "2026-12-19T07:44:56+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "15f407c920a8cb59",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "UN extends peacekeeping mission in DR Congo for a year",
+   "link": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 07:17:08 +0000",
+   "ts": "2026-12-19T07:17:08+00:00",
+   "matched": [
+    "troop withdrawal"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "499e1982cbe9b4a5",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Lebanon Moves to Clear Beirut’s Garbage as Hezbollah Blockade Stokes Tensions",
+   "link": "https://english.aawsat.com/node/5354447",
+   "published": "Sat, 19 Dec 2026 07:12:04 +0000",
+   "ts": "2026-12-19T07:12:04+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "80ed3a4d4809c868",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Seedly hit by data breach, affecting some users’ bank account details and transaction records",
+   "link": "https://www.channelnewsasia.com/singapore/seedly-data-breach-cyberattack-banking-finance-6726886",
+   "published": "Sat, 19 Dec 2026 15:01:00 +0800",
+   "ts": "2026-12-19T07:01:00+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "d3394159753ba128",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "US approves $6bn in arms sales to Israel",
+   "link": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
+   "published": "Sat, 19 Dec 2026 11:52:18 +0500",
+   "ts": "2026-12-19T06:52:18+00:00",
+   "matched": [
+    "arms transfer"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "900b07c04d84db6c",
+   "region": "Southern Africa",
+   "source": "The Namibian",
+   "title": "Editorial: Genocide Talks Betrayal?",
+   "link": "https://www.namibian.com.na/editorial-genocide-talks-betrayal/",
+   "published": "Sat, 19 Dec 2026 06:00:00 +0000",
+   "ts": "2026-12-19T06:00:00+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Namibia"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "b71d7d66f5f46757",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Several dead and many missing after floods in Ecuador",
+   "link": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+   "published": "Sat, 19 Dec 2026 05:58:46 GMT",
+   "ts": "2026-12-19T05:58:46+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Ecuador"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "2985455e143cda18",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Smoke seen near aviation plant in Russia's Rostov Oblast amid Ukrainian attack",
+   "link": "https://kyivindependent.com/smoke-seen-near-aviation-plant-in-russias-rostov-oblast-amid-ukrainian-attack/",
+   "published": "Sat, 19 Dec 2026 05:50:47 GMT",
+   "ts": "2026-12-19T05:50:47+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
+   "id": "58cec635ef27ade8",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
+   "link": "https://tribune.com.pk/story/2646373/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-russia",
+   "published": "Sat, 19 Dec 26 10:40:48 +0500",
+   "ts": "2026-12-19T05:40:48+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
   {
    "id": "b6f50a8e9a03d040",
    "region": "South Asia",
@@ -1246,6 +1751,26 @@
    "fetched_at": "2026-12-19T00:19:09+00:00"
   },
   {
+   "id": "ecce3abfae3a7015",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+   "link": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
+   "published": "Sat, 19 Dec 26 04:18:54 +0500",
+   "ts": "2026-12-18T23:18:54+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
+  },
+  {
    "id": "9e671929193783ae",
    "region": "East Asia",
    "source": "SCMP Asia",
@@ -1690,6 +2215,26 @@
     "Palestine"
    ],
    "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "ab983be21ba99db0",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Iran touts AI drone upgrade as it renews threats over Strait of Hormuz",
+   "link": "https://www.al-monitor.com/originals/2026/12/iran-touts-ai-drone-upgrade-it-renews-threats-over-strait-hormuz",
+   "published": "2026-12-18T13:23:54-0500",
+   "ts": "2026-12-18T18:23:54+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
   },
   {
    "id": "9e753204e03de02f",
@@ -2398,6 +2943,26 @@
     "Germany"
    ],
    "fetched_at": "2026-12-18T16:01:13+00:00"
+  },
+  {
+   "id": "d75dabde40b6366b",
+   "region": "Global",
+   "source": "DW",
+   "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
+   "link": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Fri, 18 Dec 2026 14:59:00 GMT",
+   "ts": "2026-12-18T14:59:00+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Germany"
+   ],
+   "fetched_at": "2026-12-19T11:51:56+00:00"
   },
   {
    "id": "368dc372544a3637",
