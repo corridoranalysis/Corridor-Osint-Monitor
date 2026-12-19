@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T00:19:09+00:00",
+  "updated": "2026-12-19T05:40:01+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -459,7 +459,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -706,6 +706,442 @@
  },
  "items": [
   {
+   "id": "b6f50a8e9a03d040",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+   "link": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
+   "published": "Sat, 19 Dec 2026 10:39:37 +0530",
+   "ts": "2026-12-19T05:09:37+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "428feaa2d6e6876c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "'Number of mines equals the number of fish': Iran releases video of Hormuz mines",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/number-mines-equals-number-fish-iran-releases-video-hormuz-mines",
+   "published": "Sat, 19 Dec 2026 05:00:56 +0000",
+   "ts": "2026-12-19T05:00:56+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "09071c87fa253848",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "France faces fresh protests amid Christmas shopping rush",
+   "link": "https://www.dawn.com/news/2052326/france-faces-fresh-protests-amid-christmas-shopping-rush",
+   "published": "Sat, 19 Dec 2026 09:48:31 +0500",
+   "ts": "2026-12-19T04:48:31+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "2c73f5b91854ed5d",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister",
+   "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece",
+   "published": "Sat, 19 Dec 2026 10:14:47 +0530",
+   "ts": "2026-12-19T04:44:47+00:00",
+   "matched": [
+    "tariff hike"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "fdb52e99da87f675",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "South Africa Warns of Data Breach Spike",
+   "link": "https://www.riotimesonline.com/south-africa-data-breach-warning-pick-n-pay-transnet/",
+   "published": "Sat, 19 Dec 2026 04:37:12 +0000",
+   "ts": "2026-12-19T04:37:12+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "South Africa"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "e0bbe3471a914988",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-state-departments-disregard-israel-arms-sale",
+   "published": "Sat, 19 Dec 2026 04:04:13 +0000",
+   "ts": "2026-12-19T04:04:13+00:00",
+   "matched": [
+    "arms transfer"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "2387679617efbd8f",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan agrees to five new IMF benchmarks",
+   "link": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+   "published": "Sat, 19 Dec 2026 08:52:06 +0500",
+   "ts": "2026-12-19T03:52:06+00:00",
+   "matched": [
+    "foreign exchange reserves"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "c51286713e8fc6d2",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "link": "https://www.straitstimes.com/asia/australianz/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack",
+   "published": "Sat, 19 Dec 2026 11:45:00 +0800",
+   "ts": "2026-12-19T03:45:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "f1e8f51f8b06e652",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Winning creditors, losing trust",
+   "link": "https://www.dawn.com/news/2052250/winning-creditors-losing-trust",
+   "published": "Sat, 19 Dec 2026 08:41:14 +0500",
+   "ts": "2026-12-19T03:41:14+00:00",
+   "matched": [
+    "foreign exchange reserves",
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "9f2f36d6e5d0ec06",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-representative-accuses-trump-bypassing-congress-over-israel-uae-arms",
+   "published": "Sat, 19 Dec 2026 03:26:17 +0000",
+   "ts": "2026-12-19T03:26:17+00:00",
+   "matched": [
+    "arms transfer"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Israel",
+    "United Arab Emirates"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "2705d8807525d518",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Cyberattacks are suddenly everywhere—and CEOs are freaking out",
+   "link": "https://www.hindustantimes.com/world-news/cyberattacks-are-suddenly-everywhere-and-ceos-are-freaking-out-101797647616848.html",
+   "published": "Sat, 19 Dec 2026 08:45:24 +0530",
+   "ts": "2026-12-19T03:15:24+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "a997cd74971238ff",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Australian retailer Kmart apologises after customers hit in cyberattack",
+   "link": "https://www.channelnewsasia.com/business/australia-kmart-apologises-cyberattack-yotpo-6726686",
+   "published": "Sat, 19 Dec 2026 11:06:00 +0800",
+   "ts": "2026-12-19T03:06:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "e2713d967be5fbf6",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "At least 200 ships hit in Hormuz, 27 seafarers killed since Iran war started",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/least-200-ships-hit-hormuz-27-seafarers-killed-iran-war-started-report",
+   "published": "Sat, 19 Dec 2026 02:58:44 +0000",
+   "ts": "2026-12-19T02:58:44+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "b91d25f489c04eaf",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "UK PM details plan to reduce House of Lords by ‘at least half’",
+   "link": "https://www.dawn.com/news/2052275/uk-pm-details-plan-to-reduce-house-of-lords-by-at-least-half",
+   "published": "Sat, 19 Dec 2026 07:49:48 +0500",
+   "ts": "2026-12-19T02:49:48+00:00",
+   "matched": [
+    "snap election"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "f5e83d4db5407930",
+   "region": "Southeast Asia",
+   "source": "The Irrawaddy",
+   "title": "How Myanmar’s Generals Use Peace Talks to Divide and Rule",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/how-myanmars-generals-use-peace-talks-to-divide-and-rule.html",
+   "published": "Sat, 19 Dec 2026 01:59:28 +0000",
+   "ts": "2026-12-19T01:59:28+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "74238f0e533eed62",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-israeli-airstrike-gazas-maghazi-refugee-camp",
+   "published": "Sat, 19 Dec 2026 01:35:00 +0000",
+   "ts": "2026-12-19T01:35:00+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "6d64b819be413145",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-ship-ship-transfers-face-decisive-measures-two-tankers-hit",
+   "published": "Sat, 19 Dec 2026 01:30:54 +0000",
+   "ts": "2026-12-19T01:30:54+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "02015866f64f3d30",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "University of Toronto prepares for cyberattack risks, tells employees to work without digital tools",
+   "link": "https://www.hindustantimes.com/world-news/university-of-toronto-prepares-for-cyberattack-risks-tells-employees-to-work-without-digital-tools-101797642287100.html",
+   "published": "Sat, 19 Dec 2026 06:55:37 +0530",
+   "ts": "2026-12-19T01:25:37+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "dc1da761c3c4f2d7",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "IDF strikes suspects breaching Gaza's Yellow Line ceasefire buffer",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918674",
+   "published": "Sat, 19 Dec 2026 01:13:44 GMT",
+   "ts": "2026-12-19T01:13:44+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "2d931f906bbb79e1",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran says US continues to arm insurgents, 500 weapons seized",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-continues-arm-insurgents-500-weapons-seized",
+   "published": "Sat, 19 Dec 2026 01:09:10 +0000",
+   "ts": "2026-12-19T01:09:10+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "b12387b4b495f7ab",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Post-impeachment: No backlash, just a reshaped political landscape",
+   "link": "https://www.rappler.com/voices/thought-leaders/sara-duterte-impeachment-no-backlash-just-reshaped-political-landscape/",
+   "published": "Sat, 19 Dec 2026 09:00:00 +0800",
+   "ts": "2026-12-19T01:00:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
+   "id": "a55ed7b0b8a5526d",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
+   "link": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
+   "published": "Sat, 19 Dec 2026 00:42:09 +0000",
+   "ts": "2026-12-19T00:42:09+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Taiwan",
+    "China"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
+  },
+  {
    "id": "8fa63c74fb880314",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -766,6 +1202,26 @@
     "Taiwan"
    ],
    "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "997e478aa10e79ec",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+   "link": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 23:54:45 +0000",
+   "ts": "2026-12-18T23:54:45+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "fetched_at": "2026-12-19T05:40:01+00:00"
   },
   {
    "id": "18c6448c657cea97",
