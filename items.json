@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18T20:45:59+00:00",
+  "updated": "2026-12-19T00:19:09+00:00",
   "schema": 3,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -464,7 +464,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 429"
+    "err": "HTTP 403"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -706,6 +706,291 @@
  },
  "items": [
   {
+   "id": "8fa63c74fb880314",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Need Congress to pass defence bill to finish 'the job with Iran', Trump says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/need-congress-pass-defence-bill-finish-job-iran-trump-says",
+   "published": "Sat, 19 Dec 2026 00:16:55 +0000",
+   "ts": "2026-12-19T00:16:55+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "49977ce551716298",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Yemen's Houthis say they targeted energy facilities across Saudi",
+   "link": "https://www.newarab.com/news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi",
+   "published": "Sat, 19 Dec 2026 00:04:19 +0000",
+   "ts": "2026-12-19T00:04:19+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "64e6a5456785cc50",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
+   "link": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
+   "published": "Sat, 19 Dec 2026 00:00:11 +0000",
+   "ts": "2026-12-19T00:00:11+00:00",
+   "matched": [
+    "Taiwan Strait"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Taiwan"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "18c6448c657cea97",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
+   "published": "Fri, 18 Dec 2026 23:40:22 +0000",
+   "ts": "2026-12-18T23:40:22+00:00",
+   "matched": [
+    "arms transfer"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "9e671929193783ae",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+   "link": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
+   "published": "Fri, 18 Dec 2026 23:17:34 +0000",
+   "ts": "2026-12-18T23:17:34+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China",
+    "Iran"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "5f40ed25e3a67896",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "‘Actions will speak louder than words’: Jewish Australians respond to antisemitism royal commission findings",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/19/actions-will-speak-louder-than-words-jewish-australians-respond-to-antisemitism-royal-commission-findings-ntwnfb",
+   "published": "Fri, 18 Dec 2026 23:00:20 GMT",
+   "ts": "2026-12-18T23:00:20+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Australia"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "d0216e34e07778ec",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+   "published": "Fri, 18 Dec 2026 22:43:57 +0000",
+   "ts": "2026-12-18T22:43:57+00:00",
+   "matched": [
+    "economic sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "e3770b5ba07ba7e9",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthi shelling kills two, including child, in Yemen's besieged Taiz",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-shelling-kills-two-including-child-yemens-besieged-taiz",
+   "published": "Fri, 18 Dec 2026 22:36:39 +0000",
+   "ts": "2026-12-18T22:36:39+00:00",
+   "matched": [
+    "shelling",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "224cce261e079b8e",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Kmart becomes latest to reveal customer data breach via third party",
+   "link": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+   "published": "Fri, 18 Dec 2026 22:35:45 +0000",
+   "ts": "2026-12-18T22:35:45+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "ced8d46f12f00141",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "‘World cannot silently accept’ U.S. blockade against Cuba: Cuban envoy",
+   "link": "https://www.thehindu.com/news/international/world-cannot-silently-accept-us-blockade-against-cuba-cuban-envoy/article71832665.ece",
+   "published": "Sat, 19 Dec 2026 03:52:03 +0530",
+   "ts": "2026-12-18T22:22:03+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "254a941e5efce63c",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Charities welcome surge in food donations amid Woolies cyber attack",
+   "link": "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758",
+   "published": "Fri, 18 Dec 2026 21:34:51 +0000",
+   "ts": "2026-12-18T21:34:51+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "d7a92784199eb99b",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Zelensky unveils phased ceasefire plan after talks with Trump",
+   "link": "https://www.hindustantimes.com/world-news/zelenskyy-unveils-phased-ceasefire-plan-after-talks-with-trump-101797625189550.html",
+   "published": "Sat, 19 Dec 2026 02:53:45 +0530",
+   "ts": "2026-12-18T21:23:45+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "ea2a98b2d77f1985",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Gun control row rumbles on despite royal commission vindicating PM's stance",
+   "link": "https://www.abc.net.au/news/2026-12-19/royal-commission-vindicates-albanese-gun-buyback-push/107517144",
+   "published": "Fri, 18 Dec 2026 21:09:19 +0000",
+   "ts": "2026-12-18T21:09:19+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "3eb80ec0843d3f09",
+   "region": "Global",
+   "source": "France 24",
+   "title": "French government passes 2027 budget after surviving all no-confidence votes",
+   "link": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes",
+   "published": "Fri, 18 Dec 2026 20:50:07 GMT",
+   "ts": "2026-12-18T20:50:07+00:00",
+   "matched": [
+    "no-confidence vote"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
    "id": "42eb53d0965966f1",
    "region": "South Asia",
    "source": "Hindustan Times",
@@ -766,6 +1051,42 @@
     "Ukraine"
    ],
    "fetched_at": "2026-12-18T20:45:59+00:00"
+  },
+  {
+   "id": "f5993c6750944c83",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Farmers stage road blockade against Tiruvannamalai Collector",
+   "link": "https://www.thehindu.com/news/cities/chennai/farmers-stage-road-blockade-against-tiruvannamalai-collector/article71831441.ece",
+   "published": "Sat, 19 Dec 2026 01:15:29 +0530",
+   "ts": "2026-12-18T19:45:29+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
+  },
+  {
+   "id": "5801647be4a96f32",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece",
+   "published": "Sat, 19 Dec 2026 01:02:39 +0530",
+   "ts": "2026-12-18T19:32:39+00:00",
+   "matched": [
+    "Line of Control"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "fetched_at": "2026-12-19T00:19:09+00:00"
   },
   {
    "id": "16720ad4fd38e1e2",
