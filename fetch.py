@@ -326,6 +326,24 @@ THEMES = {
         ("tanker seized", "seizes tanker", "vessel seized", "ship seized"),
         ("shipping attack", "ship attacked", "vessel attacked", "attack on shipping"),
         "freedom of navigation",
+        ("piracy attack", "pirate attack", "pirates hijack", "pirates attack", "piracy incident"),
+        ("vessel hijacked", "ship hijacked", "hijacked vessel", "hijacked ship"),
+        ("anti-ship missile", "anti-ship ballistic missile"),
+        ("naval escort", "escorting ships", "escort mission"),
+        ("naval exercise", "joint naval exercise", "naval drills", "maritime exercise"),
+        ("carrier strike group", "aircraft carrier deployed", "carrier group"),
+        ("naval mine", "sea mine", "limpet mine", "mine clearance"),
+        "UKMTO",
+        ("maritime security", "maritime advisory"),
+        ("tanker attacked", "oil tanker attack", "container ship attacked", "cargo ship attacked", "bulk carrier attacked"),
+        ("unmanned surface vessel", "naval drone", "drone boat", "explosive-laden boat"),
+        ("shipping lanes", "sea lanes", "sea lines of communication"),
+        ("fishermen arrested", "fishermen detained", "fishermen apprehended", "arrests fishermen", "detains fishermen",
+         "arrests Indian fishermen", "arrests Sri Lankan fishermen", "arrests Pakistani fishermen",
+         "detains Indian fishermen", "detains Sri Lankan fishermen", "detains Pakistani fishermen"),
+        ("Aegean dispute", "Aegean tensions", "Aegean airspace", "Greece Turkey tensions", "Greek Turkish tensions"),
+        ("Bosphorus closure", "Bosphorus transit", "Montreux Convention"),
+        ("Eastern Mediterranean tensions", "gas exploration dispute", "drilling dispute", "EEZ dispute", "exclusive economic zone dispute"),
     ],
     "Diplomatic & legal": [
         "diplomatic row",
@@ -406,13 +424,14 @@ HIGH = {
     "naval blockade", "chokepoint blockade", "pipeline sabotage", "internet shutdown",
     "cyberattack on infrastructure", "ethnic cleansing", "mass grave", "genocide",
     "diplomats expelled", "ambassador recalled", "severs diplomatic ties", "embassy attacked",
+    "vessel hijacked", "anti-ship missile", "shipping attack", "tanker attacked", "naval mine",
 }
 
 # Multi-word phrases that are still too noisy to match inside article summaries.
 TITLE_ONLY = {
     "military exercise", "data breach", "disease outbreak",
     "tariff hike", "energy security", "critical minerals", "satellite imagery",
-    "flight tracking", "media censorship", "Panama Canal", "Suez Canal",
+    "flight tracking", "media censorship", "Panama Canal", "Suez Canal", "naval exercise", "maritime security",
 }
 
 # Headlines containing these are skipped (sport and entertainment noise).
@@ -423,7 +442,7 @@ EXCLUDE = [
     "transfer window", "ipl", "nfl", "nba",
 ]
 
-SCHEMA = 3          # bump when the item format changes; old data is then rebuilt
+SCHEMA = 4          # bump when the item format changes; old data is then rebuilt
 KEYWORD_COUNT = sum(len(v) for v in THEMES.values())
 
 
@@ -555,6 +574,7 @@ Bangladesh|Bangladeshi|Dhaka
 Belarus|Belarusian|Minsk
 Belgium|Belgian
 Bolivia|Bolivian
+Bhutan|Bhutanese|Thimphu
 Bosnia and Herzegovina|Bosnia|Bosnian
 Botswana
 Brazil|Brazilian|Brasilia
@@ -746,6 +766,75 @@ def find_countries(title, summary=""):
     return found[:4]
 
 
+# ---- Sea areas and regional focus (MENA, South Asia and the adjacent seas) ----
+# Format: Label|alias|alias...  Matching ignores case and hyphens. Ports and coastal names map to their sea.
+SEA_DATA = """
+Mediterranean Sea|Mediterranean|Eastern Mediterranean|Levant Basin
+Aegean Sea|Aegean
+Bosphorus Strait|Bosphorus|Bosporus|Turkish Straits|Dardanelles
+Suez Canal|Suez
+Red Sea|Hodeidah|Hodeida|Port Sudan
+Bab el-Mandeb|Bab al-Mandab
+Gulf of Aden|Aden Gulf|Djibouti|Berbera
+Horn of Africa|Somali coast|Somali waters|off Somalia|Puntland
+Persian Gulf|Arabian Gulf
+Strait of Hormuz|Hormuz|Bandar Abbas
+Gulf of Oman|Sea of Oman|Fujairah|Chabahar|Jask
+Arabian Sea|Gwadar
+Indian Ocean|Hambantota
+Bay of Bengal|Chittagong|Chattogram|Visakhapatnam|Kyaukphyu|Sittwe
+Palk Strait|Palk Bay|Gulf of Mannar
+Andaman Sea|Andaman Islands|Nicobar Islands
+Strait of Malacca|Malacca Strait|Straits of Malacca
+"""
+
+FOCUS_COUNTRIES = {
+    # MENA and the eastern Mediterranean
+    "Morocco", "Algeria", "Tunisia", "Libya", "Egypt", "Sudan", "Western Sahara", "Mauritania",
+    "Palestine", "Israel", "Lebanon", "Syria", "Jordan", "Iraq", "Iran", "Turkey", "Cyprus", "Greece",
+    "Saudi Arabia", "Yemen", "Oman", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait",
+    # Horn of Africa
+    "Somalia", "Somaliland", "Djibouti", "Eritrea", "Ethiopia",
+    # South Asia
+    "Pakistan", "India", "Afghanistan", "Bangladesh", "Nepal", "Sri Lanka", "Bhutan", "Maldives",
+}
+FOCUS_REGIONS = {"MENA", "South Asia"}   # an untagged story from a regional outlet still counts as in focus
+
+
+def _sea_pat(alias):
+    return re.compile(r"\b" + r"\s+".join(re.escape(w) for w in norm(alias).split()) + r"\b")
+
+
+SEA_PATS = []
+SEA_LABELS = []
+for _line in SEA_DATA.strip().splitlines():
+    _parts = _line.split("|")
+    SEA_LABELS.append(_parts[0])
+    _aliases = [_parts[0]] + _parts[1:]
+    for _a in _aliases:
+        SEA_PATS.append((len(norm(_a)), _sea_pat(_a), _parts[0]))
+SEA_PATS.sort(key=lambda x: -x[0])          # longest first: "Gulf of Aden" before "Aden"
+FOCUS_META = {"countries": sorted(FOCUS_COUNTRIES), "seas": SEA_LABELS}
+
+
+def _scan_seas(text):
+    found, text = [], norm(text)
+    for _, rx, label in SEA_PATS:
+        if rx.search(text):
+            if label not in found:
+                found.append(label)
+            text = rx.sub(lambda m: " " * len(m.group()), text)
+    return found
+
+
+def find_seas(title, summary=""):
+    """Sea areas named in the headline; if none, up to 2 from the start of the summary."""
+    found = _scan_seas(title)
+    if not found and summary:
+        found = _scan_seas(html.unescape(re.sub(r"<[^>]+>", " ", summary))[:300])[:2]
+    return found[:3]
+
+
 def is_excluded(title):
     t = norm(title)
     return any(p.search(t) for p in EXCL_PATS)
@@ -769,13 +858,13 @@ def matches(title, summary):
     return labels, themes, high
 
 
-def make_item(region, source, it, hits, now, themes=(), high=False, countries=()):
+def make_item(region, source, it, hits, now, themes=(), high=False, countries=(), seas=(), focus=False):
     uid = hashlib.sha256(it["link"].encode()).hexdigest()[:16]
     return uid, {
         "id": uid, "region": region, "source": source, "title": it["title"],
         "link": it["link"], "published": it["published"],
         "ts": parse_ts(it["published"]) or now,
-        "matched": hits, "themes": list(themes), "high": high, "countries": list(countries), "fetched_at": now,
+        "matched": hits, "themes": list(themes), "high": high, "countries": list(countries), "seas": list(seas), "focus": focus, "fetched_at": now,
     }
 
 
@@ -840,6 +929,88 @@ def send_telegram(text):
         return False
 
 
+# ---- Subscriber email list (Buttondown, optional) ----
+# Needs the GitHub secret BUTTONDOWN_API_KEY. People subscribe on your Buttondown page (linked from the Subscribe tab).
+SUBSCRIBER_MIN_INTERVAL_H = 6   # at most one subscriber email per this many hours (new HIGH stories are queued until then)
+SUBSCRIBER_MAX_AGE_H = 24       # queued stories older than this are dropped
+BUTTONDOWN_URL = "https://api.buttondown.com/v1/emails"
+
+
+def buttondown_configured():
+    return bool(os.environ.get("BUTTONDOWN_API_KEY"))
+
+
+def send_buttondown(subject, body, status="about_to_send"):
+    """Create (status='draft') or send (status='about_to_send') an email to the whole Buttondown list."""
+    key = os.environ.get("BUTTONDOWN_API_KEY")
+    if not key:
+        return False
+    req = urllib.request.Request(
+        BUTTONDOWN_URL, method="POST",
+        data=json.dumps({"subject": subject, "body": body, "status": status}).encode(),
+        headers={"Authorization": f"Token {key}", "Content-Type": "application/json",
+                 "User-Agent": "osint-monitor/0.5", "X-API-Version": "2026-04-01",
+                 "X-Buttondown-Live-Dangerously": "true"})   # one-time send confirmation Buttondown asks for
+    try:
+        urllib.request.urlopen(req, timeout=20).read()
+        return True
+    except urllib.error.HTTPError as e:
+        print(f"[!] Buttondown send failed: HTTP {e.code}")
+        return False
+    except Exception as e:
+        print(f"[!] Buttondown send failed: {type(e).__name__}")     # never print the key
+        return False
+
+
+def _md(text):
+    return re.sub(r"([\\`*_{}\[\]()#+!|<>])", r"\\\1", text)
+
+
+def update_subscriber_queue(existing, old_meta, new_high, first_run):
+    """Queue new HIGH stories; email subscribers one digest at most every SUBSCRIBER_MIN_INTERVAL_H hours.
+    Returns the small state dict that is stored in items.json (so nothing is lost between runs)."""
+    last = old_meta.get("last_subscriber_send")
+    if not buttondown_configured():
+        return {"pending_ids": [], "last_subscriber_send": last}
+    pending = list(old_meta.get("pending_ids", []))
+    if not first_run:
+        pending += [i["id"] for i in new_high if i["id"] not in pending]
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=SUBSCRIBER_MAX_AGE_H)
+
+    def fresh(it):
+        try:
+            return datetime.fromisoformat(it["ts"]) >= cutoff
+        except (KeyError, ValueError):
+            return False
+
+    items = [existing[i] for i in pending if i in existing and fresh(existing[i])]
+    items.sort(key=lambda i: i["ts"], reverse=True)
+    pending = [i["id"] for i in items]
+    try:
+        due = last is None or now - datetime.fromisoformat(last) >= timedelta(hours=SUBSCRIBER_MIN_INTERVAL_H)
+    except ValueError:
+        due = True
+    if items and due:
+        shown = items[:ALERT_MAX_PER_RUN]
+        lines = []
+        for it in shown:
+            where = ", ".join(it["countries"]) if it.get("countries") else it["region"]
+            lines.append(f"- **{_md(where)}**: [{_md(it['title'])}]({it['link']})  \n  _{_md(it['source'])} | {_md(', '.join(it['matched'][:3]))}_")
+        body = "New HIGH-priority stories from public news feeds:\n\n" + "\n".join(lines)
+        if len(items) > len(shown):
+            body += f"\n\n+{len(items) - len(shown)} more on the dashboard."
+        body += f"\n\n[Open the dashboard]({DASHBOARD_URL})\n\n_Automatic keyword matches from public sources. Not verified, not advice._"
+        places = list(dict.fromkeys(c for it in shown for c in it.get("countries", [])))[:3]
+        subject = f"Corridor OSINT alert: {len(items)} new" + (f" ({', '.join(places)})" if places else "")
+        if send_buttondown(subject, body):
+            print(f"Subscribers: sent 1 email with {len(items)} stories")
+            return {"pending_ids": [], "last_subscriber_send": now.isoformat(timespec="seconds")}
+    elif items:
+        print(f"Subscribers: {len(items)} HIGH stories queued; next email allowed after the {SUBSCRIBER_MIN_INTERVAL_H}-hour gap")
+    return {"pending_ids": pending, "last_subscriber_send": last}
+
+
 def _format_item(it):
     where = ", ".join(it["countries"]) if it.get("countries") else it["region"]
     return f"HIGH | {where}\n{it['title']}\n[{it['source']}] {', '.join(it['matched'][:3])}\n{it['link']}"
@@ -849,7 +1020,7 @@ def send_alerts(new_high):
     if not new_high:
         return
     if not (email_configured() or telegram_configured()):
-        print(f"[i] {len(new_high)} new HIGH item(s); no alert channel configured, nothing sent")
+        print(f"[i] {len(new_high)} new HIGH item(s); no personal email/Telegram alert configured, nothing sent")
         return
     cutoff = datetime.now(timezone.utc) - timedelta(hours=ALERT_MAX_AGE_H)
     todo = []
@@ -884,8 +1055,8 @@ def send_alerts(new_high):
 
 
 def test_alerts():
-    if not (email_configured() or telegram_configured()):
-        print("Alert test: no channel configured. Add SMTP_USER and SMTP_PASSWORD (email) or the Telegram secrets.")
+    if not (email_configured() or telegram_configured() or buttondown_configured()):
+        print("Alert test: no channel configured. Add SMTP_USER and SMTP_PASSWORD (email), the Telegram secrets, or BUTTONDOWN_API_KEY.")
         sys.exit(1)
     failed = False
     if email_configured():
@@ -896,6 +1067,11 @@ def test_alerts():
     if telegram_configured():
         ok = send_telegram("\u2705 OSINT monitor: Telegram alerts are working.")
         print("Telegram test:", "sent" if ok else "FAILED (check the two Telegram secrets)")
+        failed = failed or not ok
+    if buttondown_configured():
+        ok = send_buttondown("OSINT monitor: connection test (safe to delete)",
+                             "Created by the connection test. This draft was NOT sent to anyone.", status="draft")
+        print("Buttondown test:", "draft created (see Emails > Drafts in Buttondown, then delete it)" if ok else "FAILED (check BUTTONDOWN_API_KEY)")
         failed = failed or not ok
     if failed:
         sys.exit(1)
@@ -955,8 +1131,10 @@ def main():
                     spare += 1
                     fallback.append((region, source, it))
                 continue
-            uid, item = make_item(region, source, it, hits, now, themes, high,
-                                  find_countries(it["title"], it["summary"]))
+            countries = find_countries(it["title"], it["summary"])
+            seas = find_seas(it["title"], it["summary"])
+            focus = bool(set(countries) & FOCUS_COUNTRIES) or bool(seas) or (region in FOCUS_REGIONS and not countries)
+            uid, item = make_item(region, source, it, hits, now, themes, high, countries, seas, focus)
             if uid not in existing:
                 existing[uid] = item
                 new_count += 1
@@ -977,7 +1155,9 @@ def main():
 
     if not first_run:        # the very first run would flood you with old stories
         send_alerts(new_high)
-    status_changed = status != old_meta.get("feed_status") or SOURCE_HOME != old_meta.get("source_home")
+    sub_state = update_subscriber_queue(existing, old_meta, new_high, first_run)
+    status_changed = (status != old_meta.get("feed_status") or SOURCE_HOME != old_meta.get("source_home") or FOCUS_META != old_meta.get("focus")
+                      or sub_state != {k: old_meta.get(k) for k in sub_state})
     if new_count or status_changed or not OUT.exists():
         items = sorted(existing.values(), key=lambda i: i.get("ts") or "", reverse=True)[:MAX_ITEMS]
         regions = list(dict.fromkeys(r for r, _, _ in FEEDS))
@@ -986,7 +1166,7 @@ def main():
                 "updated": now, "schema": SCHEMA, "themes": list(THEMES),
                 "keyword_count": KEYWORD_COUNT, "regions": regions,
                 "sources": [n for _, n, _ in FEEDS], "feed_status": status,
-                "source_home": SOURCE_HOME,
+                "source_home": SOURCE_HOME, "focus": FOCUS_META, **sub_state,
             },
             "items": items,
         }

@@ -14,20 +14,7 @@
 # draft: yes                     (keeps the note hidden while you write it)
 # Do not start a line of your text with "## ".
 
-## Reported US contingency planning for military action against Cuba
-date: 2026-12-18
-countries: United States, Cuba
-level: Elevated
-confidence: Medium
-links: https://www.jpost.com/international/article-917924, https://www.wzdm.com/2026/12/17/washington-ramps-up-high-level-planning-for-possible-military-operation-in-cuba-report/, https://www.cbsnews.com/news/u-s-groundwork-potential-action-cuba-trump/
-pinned: yes
-expires: 2027-01-31
-
-Several outlets report that US officials are drafting options for military action against Cuba. The Atlantic, citing six sources, says the plans await approval from Rubio and Trump. CNN reports high-level planning involving SOUTHCOM and special operations forces. This rests on anonymous sourcing and no decision has been announced.
-
-Trump has said military action is not under consideration "quite yet", while predicting something will happen with Cuba within two years. Havana is reported to be preparing defensively.
-
-Watch for: troop or aircraft movements at Guantanamo Bay, changes in US alert levels, new sanctions or evacuation advisories, and Congress's response when it changes hands in January.
+## Example note (delete this one)
 date: 2026-12-18
 countries: Pakistan, India
 level: Elevated

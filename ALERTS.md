@@ -40,3 +40,15 @@ Create a bot with @BotFather, press Start on it, get your numeric ID from @useri
 - Credentials live only in GitHub Secrets. Never put them in a file in the repo.
 - With no secrets set, alerts are skipped and the site still works.
 - Emails are automatic keyword matches from public feeds and are not verified.
+
+## Subscriber email list (Buttondown)
+Visitors subscribe from the **Subscribe** tab of the site (link: your-site/#subscribe). Their addresses stay with Buttondown, never in your repo.
+1. Create a free account at buttondown.com (free for the first 100 subscribers) and pick your newsletter address.
+2. In Buttondown's settings, find the API section and create an API key. Copy it.
+3. GitHub: Settings -> Secrets and variables -> Actions -> New repository secret: `BUTTONDOWN_API_KEY` = the key.
+4. Make sure `.github/workflows/update.yml` has the line `BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}` under `env:`.
+5. In `index.html` set `const SUBSCRIBE_URL = "https://buttondown.com/yourname";` (your public signup page).
+6. Test: Actions -> Update feed -> Run workflow with the test box ticked. The step prints `Buttondown test: draft created`.
+   This only creates a DRAFT in Buttondown (Emails -> Drafts). Delete it. Nothing is sent to anyone.
+How sending works: new HIGH stories are queued and sent as ONE email at most every 6 hours (`SUBSCRIBER_MIN_INTERVAL_H` in `fetch.py`).
+Queued stories older than 24 hours are dropped. The first run after setup sends nothing. Your own email/Telegram alerts keep working separately.

@@ -1,6 +1,6 @@
 # Keyword phrases
 
-177 phrases in 10 themes. `!` = HIGH priority. Variants (other wordings that also match) are in brackets.
+193 phrases in 10 themes. `!` = HIGH priority. Variants (other wordings that also match) are in brackets.
 Matching ignores case, hyphens and punctuation, and allows simple plurals. One-word phrases match headlines only.
 Headlines containing any of these are skipped: football, soccer, cricket, tennis, rugby, golf, basketball, baseball, olympics, premier league, champions league, world cup, box office, film festival, movie review, celebrity, fashion week, recipe, horoscope, transfer window, ipl, nfl, nba.
 
@@ -138,8 +138,24 @@ Headlines containing any of these are skipped: football, soccer, cricket, tennis
 - Suez Canal
 - Panama Canal
 - tanker seized (seizes tanker, vessel seized, ship seized)
-- shipping attack (ship attacked, vessel attacked, attack on shipping)
+- shipping attack `!` (ship attacked, vessel attacked, attack on shipping)
 - freedom of navigation
+- piracy attack (pirate attack, pirates hijack, pirates attack, piracy incident)
+- vessel hijacked `!` (ship hijacked, hijacked vessel, hijacked ship)
+- anti-ship missile `!` (anti-ship ballistic missile)
+- naval escort (escorting ships, escort mission)
+- naval exercise (joint naval exercise, naval drills, maritime exercise)
+- carrier strike group (aircraft carrier deployed, carrier group)
+- naval mine `!` (sea mine, limpet mine, mine clearance)
+- UKMTO
+- maritime security (maritime advisory)
+- tanker attacked `!` (oil tanker attack, container ship attacked, cargo ship attacked, bulk carrier attacked)
+- unmanned surface vessel (naval drone, drone boat, explosive-laden boat)
+- shipping lanes (sea lanes, sea lines of communication)
+- fishermen arrested (fishermen detained, fishermen apprehended, arrests fishermen, detains fishermen, arrests Indian fishermen, arrests Sri Lankan fishermen, arrests Pakistani fishermen, detains Indian fishermen, detains Sri Lankan fishermen, detains Pakistani fishermen)
+- Aegean dispute (Aegean tensions, Aegean airspace, Greece Turkey tensions, Greek Turkish tensions)
+- Bosphorus closure (Bosphorus transit, Montreux Convention)
+- Eastern Mediterranean tensions (gas exploration dispute, drilling dispute, EEZ dispute, exclusive economic zone dispute)
 
 ## Diplomatic & legal
 
@@ -211,3 +227,27 @@ Headlines containing any of these are skipped: football, soccer, cricket, tennis
 - Bellingcat
 - missile site (missile base)
 - radar installation (radar site)
+
+## Sea areas tagged on stories (not keywords by themselves)
+
+- Mediterranean Sea (Mediterranean, Eastern Mediterranean, Levant Basin)
+- Aegean Sea (Aegean)
+- Bosphorus Strait (Bosphorus, Bosporus, Turkish Straits, Dardanelles)
+- Suez Canal (Suez)
+- Red Sea (Hodeidah, Hodeida, Port Sudan)
+- Bab el-Mandeb (Bab al-Mandab)
+- Gulf of Aden (Aden Gulf, Djibouti, Berbera)
+- Horn of Africa (Somali coast, Somali waters, off Somalia, Puntland)
+- Persian Gulf (Arabian Gulf)
+- Strait of Hormuz (Hormuz, Bandar Abbas)
+- Gulf of Oman (Sea of Oman, Fujairah, Chabahar, Jask)
+- Arabian Sea (Gwadar)
+- Indian Ocean (Hambantota)
+- Bay of Bengal (Chittagong, Chattogram, Visakhapatnam, Kyaukphyu, Sittwe)
+- Palk Strait (Palk Bay, Gulf of Mannar)
+- Andaman Sea (Andaman Islands, Nicobar Islands)
+- Strait of Malacca (Malacca Strait, Straits of Malacca)
+
+## Regional focus countries
+
+Afghanistan, Algeria, Bahrain, Bangladesh, Bhutan, Cyprus, Djibouti, Egypt, Eritrea, Ethiopia, Greece, India, Iran, Iraq, Israel, Jordan, Kuwait, Lebanon, Libya, Maldives, Mauritania, Morocco, Nepal, Oman, Pakistan, Palestine, Qatar, Saudi Arabia, Somalia, Somaliland, Sri Lanka, Sudan, Syria, Tunisia, Turkey, United Arab Emirates, Western Sahara, Yemen.

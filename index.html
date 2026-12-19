@@ -2,7 +2,12 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>OSINT://monitor</title>
+<title>Corridor OSINT Monitor</title>
+<meta name="description" content="Open-source geopolitical monitoring of MENA, South Asia and the adjacent seas, from the Mediterranean to the Bay of Bengal.">
+<meta property="og:title" content="Corridor OSINT Monitor">
+<meta property="og:description" content="Open-source geopolitical monitoring of MENA, South Asia and the adjacent seas.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
   :root { color-scheme: dark; --bg:#05090c; --card:#0b1317; --text:#d4e7ee; --muted:#6f8f9c; --line:#16303a; --accent:#22d3ee; --accent-text:#031a20; --tag:#0c2b34; --tag-text:#67e8f9;
@@ -22,6 +27,18 @@
   @media (max-width:560px) { .trow { grid-template-columns:100px 1fr; } .tval { grid-column:1 / -1; } }
   .ctag { background:transparent; border:1px solid var(--line); color:var(--text); cursor:pointer; }
   .note { margin-top:8px; line-height:1.5; }
+  .tabs { display:flex; gap:6px; margin:12px 0; }
+  .tab { padding:6px 14px; border:1px solid var(--line); background:var(--card); color:var(--text); text-decoration:none; font-size:13px; }
+  .tab.on { background:var(--accent); color:var(--accent-text); border-color:var(--accent); font-weight:700; }
+  .subh { font-size:16px; color:var(--accent); margin:14px 0 6px; }
+  .subp { line-height:1.6; font-size:14px; }
+  .subbtn { display:inline-block; padding:10px 18px; background:var(--accent); color:var(--accent-text); font-weight:700; text-decoration:none; margin:8px 0 14px; }
+  .sublist { line-height:1.7; font-size:13px; color:var(--muted); padding-left:18px; }
+  .scope { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }
+  .scopebtn { padding:5px 12px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:12px; cursor:pointer; }
+  .scopebtn.on { border-color:var(--accent); color:var(--accent); font-weight:700; }
+  .tagline { font-size:13px; color:var(--muted); margin:0 0 4px; }
+  .stag { color:var(--accent); }
   .linkbtn { background:none; border:none; color:var(--accent); padding:6px 0; cursor:pointer; font:inherit; font-size:12px; }
   .ttrend { white-space:nowrap; }
   .ncard { border:1px solid var(--line); background:var(--card); padding:10px 12px; margin:8px 0; }
@@ -59,9 +76,13 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>&gt; osint-monitor --watch <span class="cursor"></span></h1>
+  <h1>&gt; Corridor OSINT Monitor <span class="cursor"></span></h1>
+  <div class="tagline" id="tagline"></div>
   <div class="updated">last update: <span id="updated">…</span></div>
   <div class="updated" id="checked-row" hidden>last checked: <span id="checked"></span></div>
+  <nav class="tabs"><a id="tab-monitor" class="tab on" href="#monitor">Monitor</a><a id="tab-subscribe" class="tab" href="#subscribe">Subscribe</a></nav>
+  <div id="view-monitor">
+  <div class="scope"><button class="scopebtn on" id="scope-focus">Focus: MENA · South Asia · seas</button><button class="scopebtn" id="scope-context">Global context</button><button class="scopebtn" id="scope-all">Everything</button></div>
   <div id="err" hidden>Could not load items.json. It may not exist yet. Run the workflow once from the Actions tab.</div>
 
   <div class="stats">
@@ -76,23 +97,45 @@
     <div class="note">How the score works: each story from the last 72 hours counts by its theme (armed conflict and weapons count most), doubles if it is HIGH priority, and fades with a 24-hour half-life. Stories an outlet publishes about its own country count half, and only outside outlets count as independent confirmation. The global figure is the average of the ten highest country scores. Arrows compare with 24 hours ago (they appear once a day of history is stored). Scores run 0 to 100: Low, Guarded, Elevated, High, Severe. This measures recent news volume and severity from the monitored sources. It is not a prediction and not an assessment of real-world risk.</div>
   </details>
 
+  <details id="seas" open><summary>maritime activity (last 72 hours, click a sea area to filter)</summary><div id="slist"></div></details>
+
   <details id="notes" open hidden><summary id="nsum"></summary><div id="nlist"></div></details>
 
   <div class="controls">
     <input id="q" placeholder="search headlines…" aria-label="Search headlines">
     <select id="region" aria-label="Filter by region"><option value="">all regions</option></select>
     <select id="country" aria-label="Filter by country"><option value="">all countries</option></select>
+    <select id="sea" aria-label="Filter by sea area"><option value="">all sea areas</option></select>
     <select id="source" aria-label="Filter by source"><option value="">all sources</option></select>
   </div>
   <div id="chips"></div>
   <div id="count"></div>
   <div id="list"></div>
   <button id="more" hidden>show more</button>
+  </div>
+  <div id="view-subscribe" hidden>
+    <h2 class="subh">Get alerts by email</h2>
+    <p class="subp">Subscribe to a short email whenever new <b>HIGH-priority</b> stories appear in the monitor: coups, martial law, missile tests, internet shutdowns and similar events, each with its country and a link to the original report.</p>
+    <a id="sub-btn" class="subbtn" href="#" target="_blank" rel="noopener noreferrer" hidden>Subscribe by email</a>
+    <div id="sub-missing" class="note">Email alerts are opening soon. Check back shortly.</div>
+    <div class="ncard">
+      <b class="ntitle">What an alert looks like</b>
+      <p class="nbody"><b>Pakistan, India</b>: Border clash reported along the Line of Control<br><span class="nmeta">Dawn | border clash</span></p>
+      <p class="nbody"><b>Niger</b>: Coup attempt as troops seize state broadcaster<br><span class="nmeta">Africanews | coup attempt</span></p>
+    </div>
+    <ul class="sublist">
+      <li>At most one email every 6 hours, and only when new HIGH-priority stories appear.</li>
+      <li>Every email has an unsubscribe link. Your address is held by the email provider, not on this site.</li>
+      <li>Alerts are <b>automatic keyword matches from public sources</b>. They are not verified and are not advice.</li>
+    </ul>
+  </div>
   <footer>headlines and links from public RSS feeds · content belongs to the original publishers · matched automatically by keyword; threat scores reflect news volume, not verified facts</footer>
 </div>
 
 <script>
 const $ = id => document.getElementById(id);
+// Paste your Buttondown signup page here, e.g. "https://buttondown.com/yourname". Leave empty until your list exists.
+const SUBSCRIBE_URL = "";
 const PAGE = 100;
 let DATA = { items: [], meta: {} }, activeTheme = null, highOnly = false, shown = PAGE;
 
@@ -138,7 +181,7 @@ async function load() {
   rsel.innerHTML = '<option value="">all regions</option>';
   (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
   rsel.value = rcur;
-  await loadNotes(); fillSources(); updateCountries(); renderThreat(); renderChips(); renderNotes(); render(); loadLastCheck();
+  await loadNotes(); fillSources(); updateCountries(); updateSeas(); renderThreat(); renderChips(); renderNotes(); render(); loadLastCheck();
 }
 
 function renderChips() {
@@ -169,12 +212,13 @@ function itemWeight(i, now) {
   return w * Math.pow(0.5, age / HALF_LIFE_H);
 }
 
-function computeThreat(items, now, home) {
-  now = now || Date.now(); home = home || {};
+function computeThreat(items, now, home, field, keep) {
+  now = now || Date.now(); home = home || {}; field = field || "countries";
   const by = {};
   items.forEach(i => {
     const w = itemWeight(i, now); if (!w) return;
-    (i.countries || []).forEach(c => {
+    (i[field] || []).forEach(c => {
+      if (keep && !keep(c)) return;
       const o = by[c] || (by[c] = { raw: 0, n: 0, hi: 0, foreign: new Set(), local: new Set() });
       const local = home[i.source] === c;          // outlet reporting on its own country
       o.raw += local ? w * HOME_DISCOUNT : w;
@@ -191,9 +235,9 @@ function computeThreat(items, now, home) {
 }
 
 // the same scores as they stood 24 hours ago, for the trend arrows
-function computeThreatPrev(items, now, home) {
+function computeThreatPrev(items, now, home, field, keep) {
   const then = (now || Date.now()) - 864e5;
-  return computeThreat(items.filter(i => new Date(i.ts || i.fetched_at) <= then), then, home);
+  return computeThreat(items.filter(i => new Date(i.ts || i.fetched_at) <= then), then, home, field, keep);
 }
 
 function threatLevel(s) { return s < 20 ? "Low" : s < 40 ? "Guarded" : s < 60 ? "Elevated" : s < 80 ? "High" : "Severe"; }
@@ -204,7 +248,7 @@ function levelColor(s) {
 
 function updateCountries() {
   const counts = {};
-  DATA.items.forEach(i => (i.countries || []).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
+  scopeItems().forEach(i => (i.countries || []).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
   const sel = $("country"), cur = sel.value;
   sel.innerHTML = '<option value="">all countries</option>';
   Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).forEach(c => {
@@ -213,23 +257,19 @@ function updateCountries() {
   sel.value = counts[cur] ? cur : "";
 }
 
-let showAllCountries = false;
-function renderThreat() {
-  const now = Date.now(), home = (DATA.meta || {}).source_home || {};
-  const t = computeThreat(DATA.items, now, home), p = computeThreatPrev(DATA.items, now, home);
-  const hasHist = Object.keys(p.by).length > 0;      // trends need about a day of stored stories
-  const gd = t.global - p.global;
-  $("s-threat").textContent = t.global;
-  $("s-threat").style.color = levelColor(t.global);
-  $("s-threat-l").textContent = "global threat · " + threatLevel(t.global) + (hasHist && gd >= TREND_MIN ? " ▲" : hasHist && gd <= -TREND_MIN ? " ▼" : "");
+let scope = "focus", showAllCountries = false, showAllSeas = false;   // focus = MENA, South Asia and adjacent seas
+function inScope(i) { return scope === "all" || (scope === "focus" ? !!i.focus : !i.focus); }
+function scopeItems() { return DATA.items.filter(inScope); }
+function scrollToList() { window.scrollTo({ top: $("count").offsetTop - 20, behavior: "smooth" }); }
+
+function rankPanel(box, t, p, hasHist, showAll, toggle, onPick, emptyText) {
   const all = Object.entries(t.by).sort((a, b) => b[1].score - a[1].score).slice(0, 10);
-  const rows = showAllCountries ? all : all.slice(0, 5);
-  const box = $("tlist"); box.innerHTML = "";
-  if (!rows.length) { box.textContent = "no scored stories in the last 72 hours"; return; }
+  const rows = showAll ? all : all.slice(0, 5);
+  box.innerHTML = "";
+  if (!rows.length) { box.textContent = emptyText; return; }
   rows.forEach(([name, o]) => {
     const prev = p.by[name], d = o.score - (prev ? prev.score : 0);
-    const row = document.createElement("div"); row.className = "trow";
-    row.onclick = () => { $("country").value = name; shown = PAGE; render(); window.scrollTo({ top: $("count").offsetTop - 20, behavior: "smooth" }); };
+    const row = document.createElement("div"); row.className = "trow"; row.onclick = () => onPick(name);
     const n = document.createElement("span"); n.className = "tname"; n.textContent = name;
     const bar = document.createElement("span"); bar.className = "tbar";
     const fill = document.createElement("i"); fill.style.width = o.score + "%"; fill.style.background = levelColor(o.score); bar.appendChild(fill);
@@ -243,17 +283,50 @@ function renderThreat() {
       else if (d <= -TREND_MIN) { tr.textContent = "▼ " + d; tr.style.color = "var(--lvl-low)"; }
       else { tr.textContent = "► steady"; tr.style.color = "var(--muted)"; }
     }
+    v.append(lv, rest, tr);
     const an = analystLevel(name);
-    if (an) { const a = document.createElement("span"); a.className = "ttrend"; a.textContent = " · analyst: " + an.level; a.style.color = levelColorByName(an.level); v.append(lv, rest, tr, a); }
-    else v.append(lv, rest, tr);
+    if (an) { const a = document.createElement("span"); a.className = "ttrend"; a.textContent = " · analyst: " + an.level; a.style.color = levelColorByName(an.level); v.append(a); }
     row.append(n, bar, v); box.appendChild(row);
   });
   if (all.length > 5) {
     const b = document.createElement("button"); b.className = "linkbtn";
-    b.textContent = showAllCountries ? "show top 5 ▴" : "show top 10 ▾";
-    b.onclick = () => { showAllCountries = !showAllCountries; renderThreat(); };
+    b.textContent = showAll ? "show top 5 ▴" : "show top 10 ▾";
+    b.onclick = () => toggle(!showAll);
     box.appendChild(b);
   }
+}
+
+function renderThreat() {
+  const now = Date.now(), meta = DATA.meta || {}, home = meta.source_home || {}, items = scopeItems();
+  const fc = new Set((meta.focus || {}).countries || []);
+  const keep = scope === "focus" && fc.size ? (c => fc.has(c)) : null;   // in focus mode, rank only focus countries
+  const t = computeThreat(items, now, home, "countries", keep), p = computeThreatPrev(items, now, home, "countries", keep);
+  const hasHist = Object.keys(p.by).length > 0, gd = t.global - p.global;
+  $("s-threat").textContent = t.global; $("s-threat").style.color = levelColor(t.global);
+  $("s-threat-l").textContent = (scope === "focus" ? "regional" : "global") + " threat · " + threatLevel(t.global) + (hasHist && gd >= TREND_MIN ? " ▲" : hasHist && gd <= -TREND_MIN ? " ▼" : "");
+  rankPanel($("tlist"), t, p, hasHist, showAllCountries, v => { showAllCountries = v; renderThreat(); },
+    name => { $("country").value = name; shown = PAGE; render(); scrollToList(); }, "no scored stories in the last 72 hours");
+  const ts = computeThreat(items, now, home, "seas"), ps = computeThreatPrev(items, now, home, "seas");
+  rankPanel($("slist"), ts, ps, Object.keys(ps.by).length > 0, showAllSeas, v => { showAllSeas = v; renderThreat(); },
+    name => { $("sea").value = name; shown = PAGE; render(); scrollToList(); }, "no scored maritime stories in the last 72 hours");
+}
+
+function updateSeas() {
+  const counts = {};
+  scopeItems().forEach(i => (i.seas || []).forEach(s => { counts[s] = (counts[s] || 0) + 1; }));
+  const sel = $("sea"), cur = sel.value;
+  sel.innerHTML = '<option value="">all sea areas</option>';
+  Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).forEach(s => {
+    const o = document.createElement("option"); o.value = s; o.textContent = s + " (" + counts[s] + ")"; sel.appendChild(o);
+  });
+  sel.value = counts[cur] ? cur : "";
+}
+
+function setScope(s) {
+  scope = s;
+  ["focus", "context", "all"].forEach(k => $("scope-" + k).classList.toggle("on", k === s));
+  $("country").value = ""; $("sea").value = ""; shown = PAGE;
+  updateCountries(); updateSeas(); renderThreat(); renderNotes(); render();
 }
 
 // When did the scheduled job last finish successfully? (GitHub's public API; hidden if unavailable)
@@ -339,7 +412,8 @@ async function loadNotes() {
     const r = await fetch("notes.md?t=" + Date.now(), { cache: "no-store" });
     if (!r.ok) { NOTES = []; return; }
     const known = new Set();
-    DATA.items.forEach(i => (i.countries || []).forEach(c => known.add(c)));
+    DATA.items.forEach(i => (i.countries || []).concat(i.seas || []).forEach(c => known.add(c)));
+    ((DATA.meta || {}).focus || {}).seas && DATA.meta.focus.seas.forEach(c => known.add(c));
     Object.values((DATA.meta || {}).source_home || {}).forEach(c => known.add(c));
     NOTES = cleanNotes(parseNotes(await r.text()), known, Date.now());
   } catch (e) { NOTES = []; }
@@ -350,12 +424,12 @@ function levelColorByName(l) { return levelColor({ Low: 10, Guarded: 30, Elevate
 function mk(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
 
 function renderNotes() {
-  const cty = $("country").value; notesCountry = cty;
-  const list = cty ? NOTES.filter(n => n.countries.includes(cty)) : NOTES;
+  const cty = $("country").value, sea = $("sea").value; notesCountry = cty + "|" + sea;
+  const list = NOTES.filter(n => (!cty || n.countries.includes(cty)) && (!sea || n.countries.includes(sea)));
   const box = $("nlist"); box.innerHTML = "";
   $("notes").hidden = !NOTES.length;
-  $("nsum").textContent = "analyst notes" + (cty ? " for " + cty : "") + " (" + list.length + ")";
-  if (!list.length) { box.textContent = cty ? "no analyst notes for " + cty : ""; return; }
+  $("nsum").textContent = "analyst notes" + ((cty || sea) ? " for " + [cty, sea].filter(Boolean).join(", ") : "") + " (" + list.length + ")";
+  if (!list.length) { box.textContent = (cty || sea) ? "no analyst notes for " + [cty, sea].filter(Boolean).join(", ") : ""; return; }
   (showAllNotes ? list : list.slice(0, 3)).forEach(n => {
     const card = mk("div", "ncard");
     card.appendChild(mk("b", "ntitle", (n.pinned ? "★ " : "") + n.title));
@@ -363,7 +437,7 @@ function renderNotes() {
     if (n.date) meta.appendChild(mk("span", "", n.date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })));
     n.countries.forEach(c => {
       const t = mk("span", "tag ctag", c);
-      t.onclick = () => { if ([...$("country").options].some(o => o.value === c)) { $("country").value = c; shown = PAGE; render(); } };
+      t.onclick = () => { if ([...$("country").options].some(o => o.value === c)) { $("country").value = c; shown = PAGE; render(); } else if ([...$("sea").options].some(o => o.value === c)) { $("sea").value = c; shown = PAGE; render(); } };
       meta.appendChild(t);
     });
     if (n.level) { const b = mk("span", "nlevel", "analyst: " + n.level); b.style.color = levelColorByName(n.level); b.style.borderColor = levelColorByName(n.level); meta.appendChild(b); }
@@ -394,11 +468,13 @@ function renderNotes() {
 }
 
 function render() {
-  if (notesCountry !== $("country").value) renderNotes();
+  if (notesCountry !== $("country").value + "|" + $("sea").value) renderNotes();
   const q = $("q").value.toLowerCase(), src = $("source").value, reg = $("region").value;
   const rows = DATA.items.filter(i =>
     (!q || i.title.toLowerCase().includes(q)) &&
     (!$("country").value || (i.countries || []).includes($("country").value)) &&
+    inScope(i) &&
+    (!$("sea").value || (i.seas || []).includes($("sea").value)) &&
     (!reg || i.region === reg) &&
     (!src || i.source === src) &&
     (!activeTheme || (i.themes || []).includes(activeTheme)) &&
@@ -416,6 +492,8 @@ function render() {
     i.matched.slice(0, 3).forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
     (i.countries || []).slice(0, 3).forEach(c => { const t = document.createElement("span"); t.className = "tag ctag"; t.textContent = c;
       t.onclick = () => { $("country").value = c; shown = PAGE; render(); }; m.appendChild(t); });
+    (i.seas || []).slice(0, 2).forEach(sv => { const t = document.createElement("span"); t.className = "tag ctag stag"; t.textContent = "≈ " + sv;
+      t.onclick = () => { $("sea").value = sv; shown = PAGE; render(); }; m.appendChild(t); });
     d.append(a, m); list.appendChild(d);
   });
   $("more").hidden = rows.length <= shown;
@@ -425,7 +503,18 @@ $("q").addEventListener("input", () => { shown = PAGE; render(); });
 $("region").addEventListener("change", () => { shown = PAGE; $("source").value = ""; fillSources(); render(); });
 $("source").addEventListener("change", () => { shown = PAGE; render(); });
 $("country").addEventListener("change", () => { shown = PAGE; render(); });
+$("sea").addEventListener("change", () => { shown = PAGE; render(); });
+["focus", "context", "all"].forEach(k => $("scope-" + k).addEventListener("click", () => setScope(k)));
 $("more").addEventListener("click", () => { shown += PAGE; render(); });
+function showTab() {
+  const sub = location.hash === "#subscribe";
+  $("view-monitor").hidden = sub; $("view-subscribe").hidden = !sub;
+  $("tab-monitor").classList.toggle("on", !sub); $("tab-subscribe").classList.toggle("on", sub);
+}
+if (/^https:\/\//.test(SUBSCRIBE_URL)) { $("sub-btn").href = SUBSCRIBE_URL; $("sub-btn").hidden = false; $("sub-missing").hidden = true; }
+const TAGLINE = "From the Mediterranean to the Bay of Bengal: open-source geopolitical monitoring of MENA and South Asia.";
+$("tagline").textContent = TAGLINE;
+window.addEventListener("hashchange", showTab); showTab();
 load();
 setInterval(load, 5 * 60 * 1000);
 </script>

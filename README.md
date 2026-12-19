@@ -48,3 +48,9 @@ saves matches to `items.json`, and GitHub Pages serves `index.html`.
 
 ## Your own analyst notes
 Edit `notes.md` in the repo (pencil icon on GitHub). Each note has a title, a few fields (date, countries, your level, confidence, links) and your text. Notes appear on the site within a couple of minutes, filter by country, and show your own level next to the automated score. See the instructions at the top of `notes.md`.
+
+## Subscribe tab
+The site has a Monitor tab and a Subscribe tab. Email signups go through Buttondown (see `ALERTS.md`).
+
+## Regional focus
+The site opens in Focus mode: MENA, South Asia and the adjacent seas (Mediterranean, Aegean, Bosphorus, Red Sea, Gulf of Aden, Horn of Africa, Persian Gulf, Hormuz, Arabian Sea, Indian Ocean, Bay of Bengal, Malacca and more). Switch to Global context or Everything with the buttons at the top. Edit `FOCUS_COUNTRIES` and `SEA_DATA` in `fetch.py` to change the scope, and `TAGLINE` in `index.html` for the line under the name.
