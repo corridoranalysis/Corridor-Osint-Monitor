@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T20:11:53+00:00",
+  "updated": "2026-12-19T23:24:44+00:00",
   "schema": 4,
   "themes": [
    "Political",
@@ -199,8 +199,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -460,7 +459,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -770,6 +769,189 @@
  },
  "items": [
   {
+   "id": "c7a5ace93166dfea",
+   "region": "Global",
+   "source": "NPR World",
+   "title": "Rare reporting from inside Sudan's Darfur region amid civil war",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081490/rare-reporting-from-inside-sudans-darfur-region-amid-civil-war",
+   "published": "Sat, 19 Dec 2026 17:27:10 -0500",
+   "ts": "2026-12-19T22:27:10+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "d3a1d58249f95884",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Police fire tear gas as anti-government protests sweep France",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 21:53:46 +0000",
+   "ts": "2026-12-19T21:53:46+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "ddb867c3be2bd24f",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+   "link": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+   "published": "Sat, 19 Dec 2026 16:43:58 EST",
+   "ts": "2026-12-19T21:43:58+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "16c14e1b75c316d4",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+   "link": "https://www.middleeasteye.net/news/massacre-them-all-we-want-videos-french-pupils-jewish-schools-sent-help-israeli-army-during",
+   "published": "Sat, 19 Dec 2026 21:21:59 +0000",
+   "ts": "2026-12-19T21:21:59+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "France",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "449fb2448eaf264b",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Violence erupts in Tirana as anti-government protesters target ruling party headquarters",
+   "link": "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters",
+   "published": "Sat, 19 Dec 2026 21:53:44 +0100",
+   "ts": "2026-12-19T20:53:44+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Albania"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "24b4612ef8848535",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+   "link": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+   "published": "2026-12-19T15:46:36-0500",
+   "ts": "2026-12-19T20:46:36+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "2961093ee6befefc",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+   "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:24:59 +0000",
+   "ts": "2026-12-19T20:24:59+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Spain"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
+   "id": "ebbd9f84d90dd5e3",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
+   "link": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 20:02:06 +0000",
+   "ts": "2026-12-19T20:02:06+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
+  },
+  {
    "id": "da4eef5a995591a3",
    "region": "Southeast Asia",
    "source": "CNA",
@@ -835,6 +1017,31 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "ceaef4b51937fa21",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Houthis threaten Red Sea ports after Saudi strikes",
+   "link": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
+   "published": "Sat, 19 Dec 2026 19:28:03 +0000",
+   "ts": "2026-12-19T19:28:03+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
   },
   {
    "id": "8dd809e43370e731",
@@ -1067,6 +1274,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "2e3e1378a2704230",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Yemen's Houthis say Saudi strikes kill 10 in Sanaa",
+   "link": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-10-sanaa",
+   "published": "Sat, 19 Dec 2026 17:41:21 +0000",
+   "ts": "2026-12-19T17:41:21+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T23:24:44+00:00"
   },
   {
    "id": "4573ac35700ded5e",
