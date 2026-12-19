@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T16:54:58+00:00",
+  "updated": "2026-12-19T20:11:53+00:00",
   "schema": 4,
   "themes": [
    "Political",
@@ -199,7 +199,8 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -769,6 +770,419 @@
  },
  "items": [
   {
+   "id": "da4eef5a995591a3",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+   "link": "https://www.channelnewsasia.com/world/yemen-houthi-threaten-saudi-port-ras-isa-6727426",
+   "published": "Sun, 20 Dec 2026 03:43:26 +0800",
+   "ts": "2026-12-19T19:43:26+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "266e7d4e59c3dce7",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "WHO's chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "link": "https://www.hindustantimes.com/world-news/us-news/whos-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response-101797708949553.html",
+   "published": "Sun, 20 Dec 2026 01:05:49 +0530",
+   "ts": "2026-12-19T19:35:49+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "b6e39603e25bf171",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Antisemitic terror attack fears persist after royal commission findings",
+   "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
+   "published": "Sat, 19 Dec 2026 19:33:35 +0000",
+   "ts": "2026-12-19T19:33:35+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "8dd809e43370e731",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
+   "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
+   "published": "Sat, 19 Dec 2026 18:57:38 GMT",
+   "ts": "2026-12-19T18:57:38+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "0f6082e3ace12440",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Romania blames Russia for Black Sea drone strikes on ships",
+   "link": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+   "published": "Sat, 19 Dec 2026 18:51:13 +0000",
+   "ts": "2026-12-19T18:51:13+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "dabce53b60aa2122",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "France moves to normalise ties with Israel without demanding concessions on Palestine",
+   "link": "https://www.middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
+   "published": "Sat, 19 Dec 2026 18:49:30 +0000",
+   "ts": "2026-12-19T18:49:30+00:00",
+   "matched": [
+    "war crimes",
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine",
+    "France",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "6f493c0c45cb9323",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "UN to Asharq Al-Awsat: Houthis Blocking Aid Deliveries to Taiz",
+   "link": "https://english.aawsat.com/node/5354643",
+   "published": "Sat, 19 Dec 2026 18:45:46 +0000",
+   "ts": "2026-12-19T18:45:46+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "0eb1efd8c1e79b41",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+   "link": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
+   "published": "Sat, 19 Dec 2026 19:35:54 +0100",
+   "ts": "2026-12-19T18:35:54+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "d296f123f311f698",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+   "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+   "published": "Sat, 19 Dec 2026 18:33:48 GMT",
+   "ts": "2026-12-19T18:33:48+00:00",
+   "matched": [
+    "car bomb"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "9d9e20bc2b2bf0c0",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Iran expands attacks across Persian Gulf, hits 14 vessels over past week: Report",
+   "link": "https://www.hindustantimes.com/world-news/iran-expands-attacks-across-persian-gulf-hits-14-vessels-since-december-13-report-101797700651288.html",
+   "published": "Sat, 19 Dec 2026 23:46:56 +0530",
+   "ts": "2026-12-19T18:16:56+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Persian Gulf"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "0659db76def1091c",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
+   "link": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
+   "published": "Sat, 19 Dec 2026 18:00:00 +0000",
+   "ts": "2026-12-19T18:00:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "New Zealand",
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "e61dfae3972abbaa",
+   "region": "Caribbean",
+   "source": "Jamaica Observer",
+   "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+   "link": "https://www.jamaicaobserver.com/2026/12/19/romania-accuses-russia-black-sea-drone-attacks-ships/",
+   "published": "Sat, 19 Dec 2026 17:42:41 +0000",
+   "ts": "2026-12-19T17:42:41+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "d88e3751e38f4b69",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Yemen's Houthis say Saudi strikes kill seven in Sanaa",
+   "link": "https://www.newarab.com/news/yemens-houthis-say-saudi-strikes-kill-seven-sanaa",
+   "published": "Sat, 19 Dec 2026 17:41:21 +0000",
+   "ts": "2026-12-19T17:41:21+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "4573ac35700ded5e",
+   "region": "Caribbean",
+   "source": "Jamaica Observer",
+   "title": "Spain’s rail operator hit by cyberattack",
+   "link": "https://www.jamaicaobserver.com/2026/12/19/spains-rail-operator-hit-cyberattack/",
+   "published": "Sat, 19 Dec 2026 17:35:17 +0000",
+   "ts": "2026-12-19T17:35:17+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Spain"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "6554c913f938e13f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+   "link": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+   "published": "Sat, 19 Dec 2026 17:20:59 GMT",
+   "ts": "2026-12-19T17:20:59+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "7035cb76fb8b7d48",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+   "published": "Sat, 19 Dec 2026 17:19:35 +0000",
+   "ts": "2026-12-19T17:19:35+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "d96b088a8d43bab9",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+   "link": "https://www.channelnewsasia.com/world/romania-accuses-russia-black-sea-attack-6727316",
+   "published": "Sun, 20 Dec 2026 01:05:31 +0800",
+   "ts": "2026-12-19T17:05:31+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
+   "id": "750afe361d619efd",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "link": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+   "published": "Sat, 19 Dec 2026 12:04:41 -0500",
+   "ts": "2026-12-19T17:04:41+00:00",
+   "matched": [
+    "truce",
+    "humanitarian corridor"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
+  },
+  {
    "id": "81966ed90ace572c",
    "region": "Global",
    "source": "DW",
@@ -1066,6 +1480,30 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-19T16:54:58+00:00"
+  },
+  {
+   "id": "998ed96565e0efa5",
+   "region": "MENA",
+   "source": "Egypt Independent",
+   "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+   "link": "https://www.egyptindependent.com/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/",
+   "published": "Sat, 19 Dec 2026 15:19:30 +0000",
+   "ts": "2026-12-19T15:19:30+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Nepal",
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
   },
   {
    "id": "facf5b1b30010feb",
@@ -2182,6 +2620,32 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-19T13:36:32+00:00"
+  },
+  {
+   "id": "7fdac23fb61b138f",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Coalition strikes Sanaa as Houthis target Saudi power stations",
+   "link": "https://www.newarab.com/news/coalition-strikes-sanaa-houthis-target-saudi-power-stations",
+   "published": "Sat, 19 Dec 2026 09:06:18 +0000",
+   "ts": "2026-12-19T09:06:18+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
   },
   {
    "id": "0f41c57b2d6269d2",
@@ -4280,6 +4744,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-19T13:36:32+00:00"
+  },
+  {
+   "id": "32d97001b0a7dbc9",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Zelensky says Ukraine is ready for a ceasefire along the front line, calling it a ‘very big compromise’",
+   "link": "https://meduza.io/en/news/2026/11/30/zelensky-says-ukraine-is-ready-for-a-ceasefire-along-the-front-line-calling-it-a-very-big-compromise",
+   "published": "Mon, 30 Nov 2026 09:16:20 +0300",
+   "ts": "2026-11-30T06:16:20+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-19T20:11:53+00:00"
   },
   {
    "id": "db8f6855e1ae98a8",
