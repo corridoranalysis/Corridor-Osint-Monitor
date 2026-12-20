@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T10:30:05+00:00",
+  "updated": "2026-12-20T15:11:42+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -304,7 +304,8 @@
    },
    "Kathmandu Post": {
     "region": "South Asia",
-    "ok": true
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Pajhwok Afghan News": {
     "region": "South Asia",
@@ -322,7 +323,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -570,7 +571,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -803,6 +804,490 @@
  },
  "items": [
   {
+   "id": "e0459914fad7c13c",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
+   "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+   "published": "Sun, 20 Dec 2026 14:44:43 GMT",
+   "ts": "2026-12-20T14:44:43+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "06825623afae32b1",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "International News: WHO chief calls for truce in Congo as violence threatens Ebola response",
+   "link": "https://www.breakingbelizenews.com/2026/12/20/international-news-who-chief-calls-for-truce-in-congo-as-violence-threatens-ebola-response/",
+   "published": "Sun, 20 Dec 2026 14:42:25 +0000",
+   "ts": "2026-12-20T14:42:25+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "9422af7cd0860af7",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Parts of South Sudan could face famine as early as this month",
+   "link": "https://www.newarab.com/news/parts-south-sudan-could-face-famine-early-month",
+   "published": "Sun, 20 Dec 2026 14:39:27 +0000",
+   "ts": "2026-12-20T14:39:27+00:00",
+   "matched": [
+    "famine"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "South Sudan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "399748b67a3cac3a",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 20 Dec 2026 14:38:23 GMT",
+   "ts": "2026-12-20T14:38:23+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "70b4d22f67c68ea5",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
+   "link": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Sun, 20 Dec 2026 14:37:02 +0000",
+   "ts": "2026-12-20T14:37:02+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "a1f073dd40e1e9ef",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "NIA court issues fresh non-bailable warrants against top JeM commander, six associates over 2016 Nagrota terror attack",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/nia-court-issues-fresh-non-bailable-warrants-against-top-jem-commander-six-associates-over-2016-nagrota-terror-attack/article71838377.ece",
+   "published": "Sun, 20 Dec 2026 19:59:47 +0530",
+   "ts": "2026-12-20T14:29:47+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "56bede6ee2163ed5",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "WHO chief visits Ebola-stricken eastern Congo as he calls for humanitarian truces",
+   "link": "https://www.euronews.com/2026/12/20/who-chief-visits-ebola-stricken-eastern-congo-as-he-calls-for-humanitarian-truces",
+   "published": "Sun, 20 Dec 2026 15:20:52 +0100",
+   "ts": "2026-12-20T14:20:52+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "7e02db33f5c928de",
+   "region": "Global",
+   "source": "NPR World",
+   "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
+   "published": "Sun, 20 Dec 2026 09:12:40 -0500",
+   "ts": "2026-12-20T14:12:40+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "969b3507bb997822",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Guardian Essential poll: how Labor lost its mojo in 2026 in four charts",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+   "published": "Sun, 20 Dec 2026 14:00:10 GMT",
+   "ts": "2026-12-20T14:00:10+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "96fc6ea961e2471d",
+   "region": "Global",
+   "source": "NPR World",
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "link": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+   "published": "Sun, 20 Dec 2026 08:41:34 -0500",
+   "ts": "2026-12-20T13:41:34+00:00",
+   "matched": [
+    "power struggle"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "5319baf8126d7a66",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Economic agenda ’27",
+   "link": "https://www.dawn.com/news/2052466/economic-agenda-27",
+   "published": "Sun, 20 Dec 2026 18:40:44 +0500",
+   "ts": "2026-12-20T13:40:44+00:00",
+   "matched": [
+    "terror attack",
+    "export controls"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "826042150c9d4857",
+   "region": "Sub-Saharan Africa",
+   "source": "Capital FM Kenya",
+   "title": "Gachagua accuses Murkomen of masterminding Miru Systems tender",
+   "link": "https://capitalfm.africa/gachagua-accuses-murkomen-of-masterminding-miru-systems-tender/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "published": "Sun, 20 Dec 2026 13:34:00 +0000",
+   "ts": "2026-12-20T13:34:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "ea137ee856961259",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "PM Shehbaz to embark on 2-day Oman visit on Monday",
+   "link": "https://www.dawn.com/news/2052577/pm-shehbaz-to-embark-on-2-day-oman-visit-on-monday",
+   "published": "Sun, 20 Dec 2026 18:31:00 +0500",
+   "ts": "2026-12-20T13:31:00+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Oman"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "99397fb645b14aa6",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+   "link": "https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests",
+   "published": "Sun, 20 Dec 2026 17:57:14 +0500",
+   "ts": "2026-12-20T12:57:14+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "5fa8009c202b0876",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Police arrest one, hunt three others after attack on Jukwa youth chief",
+   "link": "https://www.myjoyonline.com/police-arrest-one-hunt-three-others-after-attack-on-jukwa-youth-chief/",
+   "published": "Sun, 20 Dec 2026 12:49:52 +0000",
+   "ts": "2026-12-20T12:49:52+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "729a902c6f0eb92f",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+   "link": "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 12:33:11 +0000",
+   "ts": "2026-12-20T12:33:11+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "c0228a29e38ed87a",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Washington’s choice",
+   "link": "https://www.dawn.com/news/2052464/washingtons-choice",
+   "published": "Sun, 20 Dec 2026 17:26:49 +0500",
+   "ts": "2026-12-20T12:26:49+00:00",
+   "matched": [
+    "naval blockade",
+    "Strait of Hormuz",
+    "Bab el-Mandeb",
+    "freedom of navigation",
+    "shipping lanes"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "8ef7dedb879a0559",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Kyrgyzstan bows to EU's crypto sanctions pressure, Ukraine says",
+   "link": "https://kyivindependent.com/kyrgyzstan-bows-to-eus-crypto-sanctions-pressure-ukraine-says/",
+   "published": "Sun, 20 Dec 2026 12:20:02 GMT",
+   "ts": "2026-12-20T12:20:02+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Kyrgyzstan",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "03b1e92b863be13a",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Cyberattack disrupts Libyan state websites",
+   "link": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971",
+   "published": "Sun, 20 Dec 2026 20:18:34 +0800",
+   "ts": "2026-12-20T12:18:34+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Libya"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "99b8322a9bc989a3",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+   "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 11:22:57 +0000",
+   "ts": "2026-12-20T11:22:57+00:00",
+   "matched": [
+    "power struggle"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "0f9c18edf03363f4",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Australia's home affairs department hit by cyberattack",
+   "link": "https://www.euronews.com/2026/12/20/australias-home-affairs-department-hit-by-cyberattack",
+   "published": "Sun, 20 Dec 2026 11:56:02 +0100",
+   "ts": "2026-12-20T10:56:02+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "0c5035a31fd98ba9",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Sudan army drone strike on displacement camp kills 13",
+   "link": "https://www.newarab.com/news/sudan-army-drone-strike-displacement-camp-kills-13",
+   "published": "Sun, 20 Dec 2026 10:51:43 +0000",
+   "ts": "2026-12-20T10:51:43+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
    "id": "f09582393f36bb55",
    "region": "Global",
    "source": "DW",
@@ -958,6 +1443,50 @@
    "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
+   "id": "1affc9d63434ae91",
+   "region": "MENA",
+   "source": "Egypt Independent",
+   "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks",
+   "link": "https://www.egyptindependent.com/canada-issues-emergency-checklist-as-it-warns-of-ai-enabled-cyberattacks/",
+   "published": "Sun, 20 Dec 2026 09:47:02 +0000",
+   "ts": "2026-12-20T09:47:02+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "4be815121bdc6dea",
+   "region": "MENA",
+   "source": "Egypt Independent",
+   "title": "ICC unseals warrants for former Venezuelan military officials in crimes against humanity probe tied to Maduro",
+   "link": "https://www.egyptindependent.com/icc-unseals-warrants-for-former-venezuelan-military-officials-in-crimes-against-humanity-probe-tied-to-maduro/",
+   "published": "Sun, 20 Dec 2026 09:43:38 +0000",
+   "ts": "2026-12-20T09:43:38+00:00",
+   "matched": [
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
    "id": "f7a9f16d8c755e05",
    "region": "MENA",
    "source": "Al-Monitor",
@@ -1076,6 +1605,28 @@
    "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
+   "id": "4db2ee71ac8ab534",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Power struggle: Germany’s aging grid feels the strain",
+   "link": "https://www.japantimes.co.jp/news/2026/12/20/world/germany-power-grid-strain/",
+   "published": "Sun, 20 Dec 2026 18:14:00 +0900",
+   "ts": "2026-12-20T09:14:00+00:00",
+   "matched": [
+    "power struggle"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Germany"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
    "id": "49a05dd30ac7482f",
    "region": "Southeast Asia",
    "source": "CNA",
@@ -1118,6 +1669,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "f8779e4d4fc592de",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Was Modi rally a foreign influence operation that should have been registered?",
+   "link": "https://www.cbc.ca/news/investigates/modi-rally-toronto-foreign-influence-registry-9.7468249?cmp=rss",
+   "published": "Sun, 20 Dec 2026 04:00:00 EST",
+   "ts": "2026-12-20T09:00:00+00:00",
+   "matched": [
+    "influence operation"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
   },
   {
    "id": "d70d479bfaa89199",
@@ -1163,6 +1737,26 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "57048566fc745638",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Netanyahu trying to spark 'intifada' through anti-government protests, Minister Golan says",
+   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918746",
+   "published": "Sun, 20 Dec 2026 08:45:20 GMT",
+   "ts": "2026-12-20T08:45:20+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
   },
   {
    "id": "3ef0f218653f214a",
@@ -1258,6 +1852,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "36e747ec91e7ebcb",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Hezbollah stages largest ever anti-government protests as tens of thousands rally in Beirut",
+   "link": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+   "published": "Sun, 20 Dec 2026 08:30:52 GMT",
+   "ts": "2026-12-20T08:30:52+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
   },
   {
    "id": "52b626b3eaea5781",
@@ -5067,6 +5683,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "a15b479e02eed3c8",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "Guterres: Pakistan’s Airstrikes in Afghanistan Have Targeted Civilians - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iMWZUME5WcGR3M0NWUmFBUHUxWXBSNEltUlFjbkpLNHJubGNkYWhnc0FwSklhZkRnWlF5MHc5bWxLVjlFQmJVbWpqcF9RT2c3emZrUHY2U0tRdVNkX2FRWUhnTjF5WHlqUEE?oc=5",
+   "published": "Thu, 17 Dec 2026 19:36:35 GMT",
+   "ts": "2026-12-17T19:36:35+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T15:11:42+00:00"
   },
   {
    "id": "9d8448aa4e398f13",
