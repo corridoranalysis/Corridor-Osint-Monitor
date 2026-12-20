@@ -39,6 +39,22 @@
   .scopebtn.on { border-color:var(--accent); color:var(--accent); font-weight:700; }
   .tagline { font-size:13px; color:var(--muted); margin:0 0 4px; }
   .stag { color:var(--accent); }
+  #map { height:68vh; min-height:420px; border:1px solid var(--line); background:var(--card); }
+  .mk { border:2px solid; border-radius:50%; box-sizing:border-box; cursor:pointer; }
+  .mk.sea { background:transparent; border-width:3px; }
+  .mklab { position:absolute; top:100%; left:50%; transform:translateX(-50%); font-size:10px; white-space:nowrap; color:#fff; text-shadow:0 0 3px #000, 0 0 3px #000; pointer-events:none; }
+  .maplegend { display:flex; flex-wrap:wrap; gap:12px; font-size:12px; color:var(--muted); margin:8px 0; }
+  .maplegend span::before { content:""; display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--c); margin-right:5px; vertical-align:middle; }
+  .maplegend .lgsea::before { background:transparent; border:2px solid var(--muted); box-sizing:border-box; }
+  .maplibregl-popup .maplibregl-popup-content { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:0; font-family:inherit; font-size:12px; padding:10px 12px; }
+  .maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color:var(--card); }
+  .maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color:var(--card); }
+  .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color:var(--card); }
+  .maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color:var(--card); }
+  .maplibregl-popup-close-button { color:var(--text); }
+  .pmeta { font-size:11px; color:var(--muted); margin:2px 0 6px; }
+  .plink { display:block; color:var(--text); text-decoration:none; font-weight:600; margin-top:6px; }
+  .plink:hover { color:var(--accent); }
   .linkbtn { background:none; border:none; color:var(--accent); padding:6px 0; cursor:pointer; font:inherit; font-size:12px; }
   .ttrend { white-space:nowrap; }
   .ncard { border:1px solid var(--line); background:var(--card); padding:10px 12px; margin:8px 0; }
@@ -80,7 +96,7 @@
   <div class="tagline" id="tagline"></div>
   <div class="updated">last update: <span id="updated">…</span></div>
   <div class="updated" id="checked-row" hidden>last checked: <span id="checked"></span></div>
-  <nav class="tabs"><a id="tab-monitor" class="tab on" href="#monitor">Monitor</a><a id="tab-subscribe" class="tab" href="#subscribe">Subscribe</a></nav>
+  <nav class="tabs"><a id="tab-monitor" class="tab on" href="#monitor">Monitor</a><a id="tab-map" class="tab" href="#map">Map</a><a id="tab-subscribe" class="tab" href="#subscribe">Subscribe</a></nav>
   <div id="view-monitor">
   <div class="scope"><button class="scopebtn on" id="scope-focus">Focus: MENA · South Asia · seas</button><button class="scopebtn" id="scope-context">Global context</button><button class="scopebtn" id="scope-all">Everything</button></div>
   <div id="err" hidden>Could not load items.json. It may not exist yet. Run the workflow once from the Actions tab.</div>
@@ -112,6 +128,14 @@
   <div id="count"></div>
   <div id="list"></div>
   <button id="more" hidden>show more</button>
+  </div>
+  <div id="view-map" hidden>
+    <div class="scope"><button class="scopebtn on" id="mscope-focus">Focus: MENA · South Asia · seas</button><button class="scopebtn" id="mscope-context">Global context</button><button class="scopebtn" id="mscope-all">Everything</button></div>
+    <div class="scope"><button class="scopebtn on" data-base="dark">Dark</button><button class="scopebtn" data-base="streets">Streets</button><button class="scopebtn" data-base="sat">Satellite (NASA)</button><button class="scopebtn" id="seamarks">Seamarks</button></div>
+    <div class="updated" id="map-status"></div>
+    <div id="map"></div>
+    <div class="maplegend"><span style="--c:var(--lvl-low)">Low</span><span style="--c:var(--lvl-guarded)">Guarded</span><span style="--c:var(--lvl-elevated)">Elevated</span><span style="--c:var(--lvl-high)">High</span><span style="--c:var(--lvl-severe)">Severe</span><span class="lgsea">ring = sea area</span></div>
+    <div class="note">Markers sit at the centre of a country or sea area, not at the exact place of an event. Size and colour follow the activity score of the last 72 hours; click a marker for its latest stories. Satellite imagery is NASA GIBS (about 250 m, not sub-metre). Seamarks (buoys, lights, ports) come from OpenSeaMap and switch the map to its light look.</div>
   </div>
   <div id="view-subscribe" hidden>
     <h2 class="subh">Get alerts by email</h2>
@@ -181,7 +205,7 @@ async function load() {
   rsel.innerHTML = '<option value="">all regions</option>';
   (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
   rsel.value = rcur;
-  await loadNotes(); fillSources(); updateCountries(); updateSeas(); renderThreat(); renderChips(); renderNotes(); render(); loadLastCheck();
+  await loadNotes(); fillSources(); updateCountries(); updateSeas(); renderThreat(); renderChips(); renderNotes(); render(); loadLastCheck(); if (typeof renderMapData === "function" && MAP) renderMapData();
 }
 
 function renderChips() {
@@ -324,9 +348,10 @@ function updateSeas() {
 
 function setScope(s) {
   scope = s;
-  ["focus", "context", "all"].forEach(k => $("scope-" + k).classList.toggle("on", k === s));
+  ["focus", "context", "all"].forEach(k => { $("scope-" + k).classList.toggle("on", k === s); $("mscope-" + k).classList.toggle("on", k === s); });
   $("country").value = ""; $("sea").value = ""; shown = PAGE;
   updateCountries(); updateSeas(); renderThreat(); renderNotes(); render();
+  if (typeof renderMapData === "function" && MAP) renderMapData();
 }
 
 // When did the scheduled job last finish successfully? (GitHub's public API; hidden if unavailable)
@@ -504,12 +529,12 @@ $("region").addEventListener("change", () => { shown = PAGE; $("source").value =
 $("source").addEventListener("change", () => { shown = PAGE; render(); });
 $("country").addEventListener("change", () => { shown = PAGE; render(); });
 $("sea").addEventListener("change", () => { shown = PAGE; render(); });
-["focus", "context", "all"].forEach(k => $("scope-" + k).addEventListener("click", () => setScope(k)));
+["focus", "context", "all"].forEach(k => { $("scope-" + k).addEventListener("click", () => setScope(k)); $("mscope-" + k).addEventListener("click", () => setScope(k)); });
 $("more").addEventListener("click", () => { shown += PAGE; render(); });
 function showTab() {
-  const sub = location.hash === "#subscribe";
-  $("view-monitor").hidden = sub; $("view-subscribe").hidden = !sub;
-  $("tab-monitor").classList.toggle("on", !sub); $("tab-subscribe").classList.toggle("on", sub);
+  const hh = location.hash, v = hh === "#subscribe" ? "subscribe" : hh === "#map" ? "map" : "monitor";
+  ["monitor", "map", "subscribe"].forEach(k => { $("view-" + k).hidden = k !== v; $("tab-" + k).classList.toggle("on", k === v); });
+  if (v === "map" && typeof openMap === "function") openMap();
 }
 if (/^https:\/\//.test(SUBSCRIBE_URL)) { $("sub-btn").href = SUBSCRIBE_URL; $("sub-btn").hidden = false; $("sub-missing").hidden = true; }
 const TAGLINE = "From the Mediterranean to the Bay of Bengal: open-source geopolitical monitoring of MENA and South Asia.";
@@ -518,5 +543,6 @@ window.addEventListener("hashchange", showTab); showTab();
 load();
 setInterval(load, 5 * 60 * 1000);
 </script>
+<script src="map.js"></script>
 </body>
 </html>

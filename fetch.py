@@ -24,7 +24,7 @@ from pathlib import Path
 # ---- EDIT THESE ---------------------------------------------------------
 # (region, source name, feed URL). One line per source; add your own freely.
 FEEDS = [
-    # Global
+    # Global wires and broadcasters (context for the regional picture)
     ("Global", "BBC World", "http://feeds.bbci.co.uk/news/world/rss.xml"),
     ("Global", "Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml"),
     ("Global", "The Guardian", "https://www.theguardian.com/world/rss"),
@@ -32,60 +32,15 @@ FEEDS = [
     ("Global", "France 24", "https://www.france24.com/en/rss"),
     ("Global", "UN News", "https://news.un.org/feed/subscribe/en/news/all/rss.xml"),
     ("Global", "NPR World", "https://feeds.npr.org/1004/rss.xml"),
-    # North America
-    ("North America", "CBC World", "https://www.cbc.ca/webfeed/rss/rss-world"),
-    ("North America", "PBS NewsHour", "https://www.pbs.org/newshour/feeds/rss/world"),
-    ("North America", "Mexico News Daily", "https://mexiconewsdaily.com/feed/"),
-    ("North America", "Global News Canada", "https://globalnews.ca/world/feed/"),
-    # Central America
-    ("Central America", "Tico Times", "https://ticotimes.net/feed"),
-    ("Central America", "Breaking Belize News", "https://www.breakingbelizenews.com/feed/"),
-    ("Central America", "Newsroom Panama", "https://www.newsroompanama.com/feed"),
-    # Caribbean
-    ("Caribbean", "Jamaica Gleaner", "https://jamaica-gleaner.com/feed"),
-    ("Caribbean", "Jamaica Observer", "https://www.jamaicaobserver.com/feed/"),
-    ("Caribbean", "Stabroek News", "https://www.stabroeknews.com/feed/"),
-    ("Caribbean", "Barbados Today", "https://barbadostoday.bb/feed/"),
-    ("Caribbean", "Haitian Times", "https://haitiantimes.com/feed/"),
-    ("Caribbean", "Havana Times", "https://havanatimes.org/feed/"),
-    # South America
-    ("South America", "MercoPress", "https://en.mercopress.com/rss"),
-    ("South America", "Rio Times", "https://www.riotimesonline.com/feed/"),
-    ("South America", "Buenos Aires Times", "https://www.batimes.com.ar/feed"),
-    ("South America", "Colombia Reports", "https://colombiareports.com/feed/"),
-    # Latin America (pan-regional)
-    ("Latin America", "InSight Crime", "https://insightcrime.org/feed/"),
-    ("Latin America", "Americas Quarterly", "https://www.americasquarterly.org/feed/"),
-    ("Latin America", "Latin America Reports", "https://latinamericareports.com/feed/"),
-    # Europe
-    ("Europe", "Euronews", "https://www.euronews.com/rss"),
-    ("Europe", "Politico Europe", "https://www.politico.eu/feed/"),
-    ("Europe", "Kyiv Independent", "https://kyivindependent.com/news-archive/rss/"),
-    ("Europe", "Balkan Insight", "https://balkaninsight.com/feed/"),
-    ("Europe", "Notes from Poland", "https://notesfrompoland.com/feed/"),
-    ("Europe", "Brussels Times", "https://www.brusselstimes.com/feed"),
-    ("Europe", "TheJournal.ie", "https://www.thejournal.ie/feed/"),
-    # Africa (pan-African)
-    ("Africa", "Africanews", "https://www.africanews.com/feed/rss"),
-    ("Africa", "The Africa Report", "https://www.theafricareport.com/feed/"),
-    # Sub-Saharan Africa
-    ("Sub-Saharan Africa", "Premium Times", "https://www.premiumtimesng.com/feed"),
-    ("Sub-Saharan Africa", "Guardian Nigeria", "https://guardian.ng/feed"),
-    ("Sub-Saharan Africa", "TheCable", "https://www.thecable.ng/feed"),
-    ("Sub-Saharan Africa", "Capital FM Kenya", "https://www.capitalfm.co.ke/news/feed/"),
-    ("Sub-Saharan Africa", "MyJoyOnline", "https://www.myjoyonline.com/feed/"),
-    ("Sub-Saharan Africa", "Addis Standard", "https://addisstandard.com/feed/"),
-    ("Sub-Saharan Africa", "Nile Post", "https://nilepost.co.ug/feed/"),
-    ("Sub-Saharan Africa", "Sudan Tribune", "https://sudantribune.com/feed/"),
-    # Southern Africa
-    ("Southern Africa", "Mail & Guardian", "https://mg.co.za/feed/"),
-    ("Southern Africa", "Daily Maverick", "https://www.dailymaverick.co.za/dmrss/"),
-    ("Southern Africa", "News24", "https://feeds.news24.com/articles/news24/TopStories/rss"),
-    ("Southern Africa", "NewZimbabwe", "https://www.newzimbabwe.com/feed/"),
-    ("Southern Africa", "Club of Mozambique", "https://clubofmozambique.com/feed/"),
-    ("Southern Africa", "The Namibian", "https://www.namibian.com.na/feed/"),
-    ("Southern Africa", "Lusaka Times", "https://www.lusakatimes.com/feed/"),
-    # Middle East & North Africa
+    # Maritime and shipping
+    ("Maritime", "Splash247", "https://splash247.com/feed/"),
+    ("Maritime", "The Maritime Executive", "https://www.maritime-executive.com/articles.rss"),
+    ("Maritime", "gCaptain", "https://feeds.feedburner.com/gcaptain"),
+    ("Maritime", "MarineLink", "https://www.marinelink.com/news/rss"),
+    # Analysis and Asia-wide
+    ("Analysis", "International Crisis Group", "https://www.crisisgroup.org/rss"),
+    ("Asia-Pacific", "The Diplomat", "https://thediplomat.com/feed/"),
+    # Middle East and North Africa (including Turkey)
     ("MENA", "Middle East Eye", "https://www.middleeasteye.net/rss"),
     ("MENA", "Times of Israel", "https://www.timesofisrael.com/feed/"),
     ("MENA", "Jerusalem Post", "https://www.jpost.com/rss/rssfeedsfrontpage.aspx"),
@@ -97,6 +52,11 @@ FEEDS = [
     ("MENA", "Morocco World News", "https://www.moroccoworldnews.com/feed"),
     ("MENA", "The National (UAE)", "https://www.thenationalnews.com/rss"),
     ("MENA", "L'Orient Today", "https://today.lorientlejour.com/rss"),
+    ("MENA", "Syrian Observer", "https://syrianobserver.com/feed"),
+    ("MENA", "Hurriyet Daily News", "https://www.hurriyetdailynews.com/rss"),
+    # Horn of Africa
+    ("Horn of Africa", "Sudan Tribune", "https://sudantribune.com/feed/"),
+    ("Horn of Africa", "Addis Standard", "https://addisstandard.com/feed/"),
     # South Asia
     ("South Asia", "Dawn", "https://www.dawn.com/feeds/home/"),
     ("South Asia", "Express Tribune", "https://tribune.com.pk/feed/home"),
@@ -111,49 +71,9 @@ FEEDS = [
     ("South Asia", "TOLOnews", "https://news.google.com/rss/search?q=site:tolonews.com&hl=en-US&gl=US&ceid=US:en"),
     ("South Asia", "Kuensel (Bhutan)", "https://kuenselonline.com/feed/"),
     ("South Asia", "EconomyNext (Sri Lanka)", "https://economynext.com/feed/"),
-    # Southeast Asia
+    # Malacca and the eastern end of the Indian Ocean
     ("Southeast Asia", "Straits Times", "https://www.straitstimes.com/news/asia/rss.xml"),
     ("Southeast Asia", "CNA", "https://www.channelnewsasia.com/rssfeeds/8395986"),
-    ("Southeast Asia", "Antara", "https://en.antaranews.com/rss/news.xml"),
-    ("Southeast Asia", "Bangkok Post", "https://www.bangkokpost.com/rss/data/topstories.xml"),
-    ("Southeast Asia", "Rappler", "https://www.rappler.com/feed/"),
-    ("Southeast Asia", "VnExpress International", "https://e.vnexpress.net/rss/news.rss"),
-    ("Southeast Asia", "The Irrawaddy", "https://www.irrawaddy.com/feed"),
-    ("Southeast Asia", "Mizzima", "https://eng.mizzima.com/feed"),
-    ("Southeast Asia", "Khmer Times", "https://www.khmertimeskh.com/feed/"),
-    # East Asia
-    ("East Asia", "SCMP Asia", "https://www.scmp.com/rss/91/feed"),
-    ("East Asia", "Japan Times", "https://www.japantimes.co.jp/feed/"),
-    ("East Asia", "Yonhap", "https://en.yna.co.kr/RSS/news.xml"),
-    ("East Asia", "Korea Herald", "https://www.koreaherald.com/common/rss_xml.php?ct=102"),
-    ("East Asia", "Taipei Times", "https://www.taipeitimes.com/xml/index.rss"),
-    ("East Asia", "Focus Taiwan", "https://focustaiwan.tw/rss"),
-    ("East Asia", "Hong Kong Free Press", "https://hongkongfp.com/feed/"),
-    ("East Asia", "Nikkei Asia", "https://asia.nikkei.com/rss/feed/nar"),
-    ("East Asia", "NHK World", "https://www3.nhk.or.jp/nhkworld/en/news/feeds/"),
-    # Asia-Pacific (pan-regional)
-    ("Asia-Pacific", "The Diplomat", "https://thediplomat.com/feed/"),
-    # Central Asia
-    ("Central Asia", "Eurasianet", "https://eurasianet.org/rss.xml"),
-    ("Central Asia", "The Astana Times", "https://astanatimes.com/feed/"),
-    ("Central Asia", "Times of Central Asia", "https://timesca.com/feed/"),
-    # North Asia (Russia, Mongolia)
-    ("North Asia", "The Moscow Times", "https://www.themoscowtimes.com/rss/news"),
-    ("North Asia", "Meduza", "https://meduza.io/rss/en/all"),
-    # Eurasia (Caucasus, Turkey)
-    ("Eurasia", "Civil.ge", "https://civil.ge/feed"),
-    ("Eurasia", "OC Media", "https://oc-media.org/feed/"),
-    ("Eurasia", "Hurriyet Daily News", "https://www.hurriyetdailynews.com/rss"),
-    # Pacific
-    ("Pacific", "RNZ Pacific", "https://www.rnz.co.nz/rss/pacific.xml"),
-    ("Pacific", "Fiji Times", "https://www.fijitimes.com.fj/feed/"),
-    ("Pacific", "PNG Post-Courier", "https://postcourier.com.pg/feed/"),
-    ("Pacific", "Islands Business", "https://islandsbusiness.com/feed/"),
-    # Australia & New Zealand
-    ("Australia & NZ", "ABC News Australia", "https://www.abc.net.au/news/feed/51120/rss.xml"),
-    ("Australia & NZ", "SBS News", "https://www.sbs.com.au/news/feed"),
-    ("Australia & NZ", "Guardian Australia", "https://www.theguardian.com/australia-news/rss"),
-    ("Australia & NZ", "RNZ National", "https://www.rnz.co.nz/rss/national.xml"),
 ]
 
 # Home country of each outlet. A country's own media count half when scoring it, and only
@@ -191,6 +111,8 @@ SOURCE_HOME = {
     "PNG Post-Courier": "Papua New Guinea", "ABC News Australia": "Australia",
     "SBS News": "Australia", "Guardian Australia": "Australia", "RNZ National": "New Zealand",
 }
+SOURCE_HOME["Syrian Observer"] = "Syria"
+SOURCE_HOME = {k: v for k, v in SOURCE_HOME.items() if k in {n for _, n, _ in FEEDS}}   # only sources that are still listed
 # Each theme holds phrases. A phrase is either a string or a tuple of wording
 # variants (the first one is the label shown on the site).
 # Matching ignores case, hyphens and punctuation, and allows simple plurals.
@@ -442,7 +364,7 @@ EXCLUDE = [
     "transfer window", "ipl", "nfl", "nba",
 ]
 
-SCHEMA = 4          # bump when the item format changes; old data is then rebuilt
+SCHEMA = 5          # bump when the item format changes; old data is then rebuilt
 KEYWORD_COUNT = sum(len(v) for v in THEMES.values())
 
 
@@ -798,7 +720,7 @@ FOCUS_COUNTRIES = {
     # South Asia
     "Pakistan", "India", "Afghanistan", "Bangladesh", "Nepal", "Sri Lanka", "Bhutan", "Maldives",
 }
-FOCUS_REGIONS = {"MENA", "South Asia"}   # an untagged story from a regional outlet still counts as in focus
+FOCUS_REGIONS = {"MENA", "South Asia", "Horn of Africa"}   # an untagged story from a regional outlet still counts as in focus
 
 
 def _sea_pat(alias):

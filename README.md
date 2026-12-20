@@ -54,3 +54,6 @@ The site has a Monitor tab and a Subscribe tab. Email signups go through Buttond
 
 ## Regional focus
 The site opens in Focus mode: MENA, South Asia and the adjacent seas (Mediterranean, Aegean, Bosphorus, Red Sea, Gulf of Aden, Horn of Africa, Persian Gulf, Hormuz, Arabian Sea, Indian Ocean, Bay of Bengal, Malacca and more). Switch to Global context or Everything with the buttons at the top. Edit `FOCUS_COUNTRIES` and `SEA_DATA` in `fetch.py` to change the scope, and `TAGLINE` in `index.html` for the line under the name.
+
+## Map tab
+`map.js` powers the Map tab (upload it together with `index.html`). Basemaps: OpenFreeMap vector styles (free, no key) and NASA GIBS satellite imagery; optional OpenSeaMap seamarks. Markers sit at country and sea-area centres, not exact event locations. Coordinates are in `COUNTRY_XY` and `SEA_XY` at the top of `map.js`.
