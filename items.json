@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-19T23:24:44+00:00",
+  "updated": "2026-12-20T02:16:45+00:00",
   "schema": 4,
   "themes": [
    "Political",
@@ -218,7 +218,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -351,7 +351,7 @@
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -464,7 +464,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -768,6 +768,316 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "4b6553263a4b5a4b",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "House session petitions toppled governments. This one will try to hold the administration to account",
+   "link": "https://kathmandupost.com/politics/2026/12/20/house-session-petitions-toppled-governments-this-one-will-try-to-hold-the-administration-to-account",
+   "published": "",
+   "ts": "2026-12-20T02:16:45+00:00",
+   "matched": [
+    "no-confidence vote"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "f8ed5dc09c0fef15",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "Treat cyber attacks the way we learned to treat Covid-19",
+   "link": "https://kathmandupost.com/columns/2026/12/19/treat-cyber-attacks-the-way-we-learned-to-treat-covid-19",
+   "published": "",
+   "ts": "2026-12-20T02:16:45+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "965dc6349a1867ed",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "IRGC says four tankers on fire in Hormuz after explosions",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+   "published": "Sun, 20 Dec 2026 01:58:04 +0000",
+   "ts": "2026-12-20T01:58:04+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "c5eb533d21d802ed",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
+   "link": "https://en.yna.co.kr/view/AEN20261220001500320",
+   "published": "Sun, 20 Dec 2026 10:56:26 +0900",
+   "ts": "2026-12-20T01:56:26+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "feeb93be569179d3",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
+   "link": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+   "published": "Sun, 20 Dec 2026 01:53:14 GMT",
+   "ts": "2026-12-20T01:53:14+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "0a894a49120b40e5",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "U.S. adds three Japanese companies to export control list",
+   "link": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+   "published": "Sun, 20 Dec 2026 10:25:00 +0900",
+   "ts": "2026-12-20T01:25:00+00:00",
+   "matched": [
+    "export ban"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Japan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "6468be381339f9ef",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Lee heads home after G20 summit, talks with Fujimori, Trump",
+   "link": "https://en.yna.co.kr/view/AEN20261220000200315",
+   "published": "Sun, 20 Dec 2026 10:20:03 +0900",
+   "ts": "2026-12-20T01:20:03+00:00",
+   "matched": [
+    "summit talks"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "a82d10311f968c54",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes",
+   "published": "Sun, 20 Dec 2026 01:16:26 +0000",
+   "ts": "2026-12-20T01:16:26+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "ccaf565ee56d8a09",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-threaten-strike-saudi-red-sea-ports-coalition-downs-cruise",
+   "published": "Sun, 20 Dec 2026 00:57:06 +0000",
+   "ts": "2026-12-20T00:57:06+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "7982955d9ae659f5",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+   "link": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+   "published": "Sun, 20 Dec 2026 00:29:45 GMT",
+   "ts": "2026-12-20T00:29:45+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "a9934e2aaa62b460",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Explosions reported near Crimean Bridge amid suspected renewed attack",
+   "link": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+   "published": "Sun, 20 Dec 2026 00:14:35 GMT",
+   "ts": "2026-12-20T00:14:35+00:00",
+   "matched": [
+    "open source intelligence"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "0297ad9248e6e70b",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Trump wants progress on Gaza, Lebanon, and Syria from Eisenkot at Mar-a-Lago - analysis",
+   "link": "https://www.jpost.com/american-politics/article-918711",
+   "published": "Sat, 19 Dec 2026 23:50:04 GMT",
+   "ts": "2026-12-19T23:50:04+00:00",
+   "matched": [
+    "arms deal"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon",
+    "Syria",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "bbef83b43277bdbc",
+   "region": "North America",
+   "source": "Global News Canada",
+   "title": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+   "link": "https://globalnews.ca/news/12199526/who-congo-ebola-response/",
+   "published": "Sat, 19 Dec 2026 23:46:06 +0000",
+   "ts": "2026-12-19T23:46:06+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
+  {
+   "id": "0d698e4288a13ae3",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Brett McGurk’s 'Brink' traces the long road to the January 2025 hostage deal - review",
+   "link": "https://www.jpost.com/middle-east/article-918520",
+   "published": "Sat, 19 Dec 2026 23:13:48 GMT",
+   "ts": "2026-12-19T23:13:48+00:00",
+   "matched": [
+    "hostage"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Qatar"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T02:16:45+00:00"
+  },
   {
    "id": "c7a5ace93166dfea",
    "region": "Global",
