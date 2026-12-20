@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T15:11:42+00:00",
+  "updated": "2026-12-20T19:32:31+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -571,7 +571,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -803,6 +803,454 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "4e2a3860c25515f9",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Yemen's Houthis hit Saudi gas company with drone",
+   "link": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
+   "published": "Mon, 21 Dec 2026 03:08:51 +0800",
+   "ts": "2026-12-20T19:08:51+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "3e3d6a40c7a2cfd1",
+   "region": "Global",
+   "source": "DW",
+   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
+   "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 20 Dec 2026 19:05:00 GMT",
+   "ts": "2026-12-20T19:05:00+00:00",
+   "matched": [
+    "famine"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "acc4757930583a61",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Australia is being swamped by cyber attacks, but it's far from alone",
+   "link": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270",
+   "published": "Sun, 20 Dec 2026 18:45:53 +0000",
+   "ts": "2026-12-20T18:45:53+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "669332dda842ccd2",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "WHO Chief in Beni Area, Urges Ebola Truce",
+   "link": "https://www.riotimesonline.com/who-chief-beni-ebola-truce-congo/",
+   "published": "Sun, 20 Dec 2026 18:15:25 +0000",
+   "ts": "2026-12-20T18:15:25+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "906967bff41fb827",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Trump Says Election Report Stays Classified",
+   "link": "https://www.riotimesonline.com/trump-election-fraud-interference-report-classified-2026/",
+   "published": "Sun, 20 Dec 2026 18:10:59 +0000",
+   "ts": "2026-12-20T18:10:59+00:00",
+   "matched": [
+    "election rigging"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "4a891e054e48a71c",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+   "link": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
+   "published": "Sun, 20 Dec 2026 13:08:03 -0500",
+   "ts": "2026-12-20T18:08:03+00:00",
+   "matched": [
+    "power struggle"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "ccd14bb58ebaf397",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
+   "link": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+   "published": "Sun, 20 Dec 2026 19:04:32 +0100",
+   "ts": "2026-12-20T18:04:32+00:00",
+   "matched": [
+    "drone strike",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Iraq",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "4e316974a71c311f",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
+   "link": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
+   "published": "Sun, 20 Dec 2026 17:53:47 GMT",
+   "ts": "2026-12-20T17:53:47+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "7914c89e9d018e76",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Israeli drone strikes kill three in Gaza: civil defence, hospital",
+   "link": "https://www.channelnewsasia.com/world/israel-drone-strike-kill-three-gaza-6728231",
+   "published": "Mon, 21 Dec 2026 01:40:28 +0800",
+   "ts": "2026-12-20T17:40:28+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "7a9223c976a0dc68",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Israeli Drone Strikes Kill Three in Gaza",
+   "link": "https://english.aawsat.com/node/5354934",
+   "published": "Sun, 20 Dec 2026 17:39:30 +0000",
+   "ts": "2026-12-20T17:39:30+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "3d14128a2e0a62d6",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 17:39:17 +0000",
+   "ts": "2026-12-20T17:39:17+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "9fa4be1195291717",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Beating Iran’s ballistic missiles long-term requires EU help, Israeli think tank argues",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-918805",
+   "published": "Sun, 20 Dec 2026 17:36:25 GMT",
+   "ts": "2026-12-20T17:36:25+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "b5099625e890c0b9",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
+   "published": "Sun, 20 Dec 2026 17:31:13 +0000",
+   "ts": "2026-12-20T17:31:13+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "ffd8d623a08e1aaf",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Europe and Iran are engaged in a shadow war, and Tehran is winning – opinion",
+   "link": "https://www.jpost.com/opinion/article-918393",
+   "published": "Sun, 20 Dec 2026 17:10:18 GMT",
+   "ts": "2026-12-20T17:10:18+00:00",
+   "matched": [
+    "proxy war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "19cff41ff61a591b",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+   "published": "Sun, 20 Dec 2026 22:35:31 +0530",
+   "ts": "2026-12-20T17:05:31+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "853ec59dbbbc4160",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Iran girl hailed over Tehran pitch invasion to hug player",
+   "link": "https://www.newarab.com/news/iran-girl-hailed-over-tehran-pitch-invasion-hug-player",
+   "published": "Sun, 20 Dec 2026 16:31:55 +0000",
+   "ts": "2026-12-20T16:31:55+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "510f8a88354bce35",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "link": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
+   "published": "Mon, 21 Dec 2026 00:24:40 +0800",
+   "ts": "2026-12-20T16:24:40+00:00",
+   "matched": [
+    "sectarian violence"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "f2a71ab5f73e4e85",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Houthis Carry Out Retaliatory Executions in Mount Sabr Villages",
+   "link": "https://english.aawsat.com/node/5354896",
+   "published": "Sun, 20 Dec 2026 16:03:53 +0000",
+   "ts": "2026-12-20T16:03:53+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "51e080007c086aa0",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+   "published": "Sun, 20 Dec 2026 15:37:00 GMT",
+   "ts": "2026-12-20T15:37:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "6b8551400f28bc25",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 15:29:28 +0000",
+   "ts": "2026-12-20T15:29:28+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
   {
    "id": "e0459914fad7c13c",
    "region": "Global",
@@ -1127,6 +1575,50 @@
    "fetched_at": "2026-12-20T15:11:42+00:00"
   },
   {
+   "id": "267fa4cc7a0af13c",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "link": "https://www.al-monitor.com/originals/2026/12/two-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+   "published": "2026-12-20T07:46:30-0500",
+   "ts": "2026-12-20T12:46:30+00:00",
+   "matched": [
+    "sectarian violence"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "ae18963e7629ffb1",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "2 killed after Hezbollah stages largest anti-government rally yet in Lebanon",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3378770/hezbollah-rallies-opposition-lebanese-plans-disarmament",
+   "published": "Sun, 20 Dec 2026 12:44:28 +0000",
+   "ts": "2026-12-20T12:44:28+00:00",
+   "matched": [
+    "sectarian violence"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
    "id": "729a902c6f0eb92f",
    "region": "Global",
    "source": "Al Jazeera",
@@ -1222,6 +1714,28 @@
    "fetched_at": "2026-12-20T15:11:42+00:00"
   },
   {
+   "id": "563a90069aa77233",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Australia's Home Affairs hit by cyber attack on online services",
+   "link": "https://tribune.com.pk/story/2646551/australias-home-affairs-hit-by-cyber-attack-on-online-services",
+   "published": "Sun, 20 Dec 26 16:50:34 +0500",
+   "ts": "2026-12-20T11:50:34+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
    "id": "99b8322a9bc989a3",
    "region": "Global",
    "source": "Al Jazeera",
@@ -1286,6 +1800,50 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T15:11:42+00:00"
+  },
+  {
+   "id": "6d2b35fe7ed31ed5",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Ukraine stages new attack on Crimea bridge ahead of end-of-year ceasefires",
+   "link": "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+   "published": "Sun, 20 Dec 2026 10:45:35 GMT",
+   "ts": "2026-12-20T10:45:35+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "ba5f2530aadc3773",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'",
+   "link": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+   "published": "2026-12-20T05:30:22-0500",
+   "ts": "2026-12-20T10:30:22+00:00",
+   "matched": [
+    "protesters killed"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
   },
   {
    "id": "f09582393f36bb55",
@@ -1375,6 +1933,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "dd581d25e883d04e",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Death toll rises to eight in Bangladesh clashes as Hasina supporters continue blockade",
+   "link": "https://tribune.com.pk/story/2646539/death-toll-rises-to-8-in-bangladesh-clashes-as-hasina-supporters-continue-blockades",
+   "published": "Sun, 20 Dec 26 14:54:42 +0500",
+   "ts": "2026-12-20T09:54:42+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Bangladesh"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T19:32:31+00:00"
   },
   {
    "id": "a58ab12035db283b",
