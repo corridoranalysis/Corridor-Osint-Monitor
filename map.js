@@ -1,6 +1,7 @@
-// Corridor OSINT Monitor: map view.
-// The map library is downloaded only when the Map tab is opened. Uses globals from index.html
-// ($, DATA, scope, scopeItems, computeThreat, threatLevel, levelColor, analystLevel, mk, ago, render ...).
+// Corridor OSINT Monitor: interactive map.
+// The map library is downloaded only when the Map tab is first opened. Uses globals from index.html
+// ($, DATA, scope, subregion, SUBREGIONS, scopeItems, countryKeep, seaKeep, computeThreat, threatLevel, levelColor,
+//  analystLevel, mk, ago, render, updateCountries, updateSeas, PAGE, shown).
 const MAPLIBRE_VERSION = "6.22.0";
 const MAPLIBRE_BASE = "https://unpkg.com/maplibre-gl@" + MAPLIBRE_VERSION + "/dist/";
 
@@ -26,8 +27,11 @@ const SEA_XY = {
   "Indian Ocean": [75, 3], "Bay of Bengal": [88, 14], "Palk Strait": [79.6, 9.6], "Andaman Sea": [96, 11],
   "Strait of Malacca": [100.5, 3.5],
 };
+const CHOKEPOINTS = ["Suez Canal", "Bosphorus Strait", "Bab el-Mandeb", "Strait of Hormuz", "Strait of Malacca", "Palk Strait"];
+const DEFAULT_BOUNDS = [[-18, -10], [106, 46]];
 
-let MAP = null, MAPLIB = null, MAP_BASE = "dark", MAP_SEAMARKS = false, MAP_MARKERS = [], MAP_LOADING = false;
+let MAP = null, MAPLIB = null, MAP_BASE = "dark", MAP_SEAMARKS = false, MAP_MARKERS = [], MAP_BY = {}, MAP_LOADING = false;
+const MAP_LAYERS = { countries: true, seas: true, chokepoints: true, high: false };
 
 // Basemaps: OpenFreeMap vector styles (free, no key) and NASA GIBS satellite imagery (free).
 function mapStyle(base) {
@@ -43,10 +47,10 @@ function mapStyle(base) {
                  tiles: [gibs + "MODIS_Terra_CorrectedReflectance_TrueColor/default/" + day + "/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg"] } },
       layers: [{ id: "bm", type: "raster", source: "bm" }, { id: "daily", type: "raster", source: "daily" }] };
   }
-  return "https://tiles.openfreemap.org/styles/positron";     // "dark": the light style, darkened below
+  return "https://tiles.openfreemap.org/styles/positron";     // "dark": the clean light style, darkened below
 }
 
-function applyMapLook() {          // dark = the clean light map, inverted; markers are separate page elements, so they keep their colours
+function applyMapLook() {          // dark = the light map inverted; markers are page elements, so they keep their colours
   if (!MAP) return;
   MAP.getCanvas().style.filter = (MAP_BASE === "dark" && !MAP_SEAMARKS) ? "invert(1) hue-rotate(180deg) brightness(.85) contrast(.9)" : "";
 }
@@ -82,12 +86,19 @@ function showInMonitor(name, isSea) {
   shown = PAGE; location.hash = "#monitor"; render();
 }
 
+// What is on the map: the current scope and region, the chosen time window, optionally HIGH-priority stories only.
+function mapItems() {
+  const hours = +($("mapwindow").value || 72), now = Date.now();
+  return scopeItems().filter(i => (!MAP_LAYERS.high || i.high) && now - new Date(i.ts || i.fetched_at) <= hours * 36e5);
+}
+
 function popupNode(name, o, items, isSea) {
   const d = mk("div", "pop");
   d.appendChild(mk("b", "", name));
   const an = analystLevel(name);
-  const lv = mk("div", "pmeta", o.score + " " + threatLevel(o.score) + " · " + o.n + " stories" + (o.hi ? ", " + o.hi + " HIGH" : "") + (an ? " · analyst: " + an.level : ""));
-  lv.style.color = levelColor(o.score);
+  const lv = mk("div", "pmeta", o ? o.score + " " + threatLevel(o.score) + " · " + o.n + " stories" + (o.hi ? ", " + o.hi + " HIGH" : "") + (an ? " · analyst: " + an.level : "")
+                                  : "no stories in this view" + (an ? " · analyst: " + an.level : ""));
+  if (o) lv.style.color = levelColor(o.score);
   d.appendChild(lv);
   const field = isSea ? "seas" : "countries";
   items.filter(i => (i[field] || []).includes(name)).sort((a, b) => (b.ts || "").localeCompare(a.ts || "")).slice(0, 4).forEach(i => {
@@ -102,28 +113,82 @@ function popupNode(name, o, items, isSea) {
   return d;
 }
 
+function addMarker(name, o, xy, isSea, items) {
+  const size = o ? 16 + Math.round(o.score * 0.3) : 12;
+  const el = mk("div", "mk" + (isSea ? " sea" : "") + (o ? "" : " ref") + (o && o.hi ? " pulse" : ""));
+  el.style.width = size + "px"; el.style.height = size + "px";
+  if (o) {
+    const col = levelColor(o.score);
+    el.style.borderColor = col; el.style.color = col;
+    if (!isSea) el.style.background = "color-mix(in srgb, " + col + " 35%, transparent)";
+  }
+  el.title = name + (o ? ": " + o.score + " " + threatLevel(o.score) : "");
+  if (!o || o.score >= 30) el.appendChild(mk("span", "mklab", name));
+  const popup = new MAPLIB.Popup({ offset: size / 2 + 6, maxWidth: "320px" }).setDOMContent(popupNode(name, o, items, isSea));
+  const m = new MAPLIB.Marker({ element: el }).setLngLat(xy).setPopup(popup).addTo(MAP);
+  MAP_MARKERS.push(m); MAP_BY[name] = m;
+}
+
+function focusPlace(name) {         // fly to a place and open its popup
+  const xy = COUNTRY_XY[name] || SEA_XY[name];
+  if (!MAP || !xy) return;
+  MAP.flyTo({ center: xy, zoom: Math.max(MAP.getZoom(), 4.5), duration: 800 });
+  const m = MAP_BY[name];
+  if (m) setTimeout(() => { const p = m.getPopup(); if (p && !p.isOpen()) m.togglePopup(); }, 850);
+}
+
+function flyToSub() {               // zoom to the chosen sub-region (or back to the whole focus area)
+  if (!MAP) return;
+  const sub = SUBREGIONS[subregion];
+  MAP.fitBounds(sub ? sub.bounds : DEFAULT_BOUNDS, { padding: 24, duration: 900 });
+}
+
+function mapSearch() {
+  const q = $("mapsearch").value.trim().toLowerCase();
+  if (!q) return;
+  const names = Object.keys(COUNTRY_XY).concat(Object.keys(SEA_XY));
+  const name = names.find(n => n.toLowerCase() === q) || names.find(n => n.toLowerCase().startsWith(q));
+  if (name) focusPlace(name);
+}
+
+function renderSide(items) {        // list of HIGH-priority stories in view; click one to fly to it
+  const box = $("mapside"); box.innerHTML = "";
+  box.appendChild(mk("b", "sidehead", "HIGH-priority stories in this view"));
+  const rows = [];
+  items.filter(i => i.high).sort((a, b) => (b.ts || "").localeCompare(a.ts || "")).forEach(i => {
+    const place = (i.countries || []).find(c => MAP_BY[c]) || (i.seas || []).find(s => MAP_BY[s]);
+    if (place) rows.push([i, place]);
+  });
+  if (!rows.length) box.appendChild(mk("div", "pmeta", "none in this view"));
+  rows.slice(0, 12).forEach(([i, place]) => {
+    const row = mk("div", "sideitem");
+    const a = mk("a", "plink", i.title);
+    if (/^https?:\/\//i.test(i.link)) { a.href = i.link; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    row.appendChild(a);
+    row.appendChild(mk("div", "pmeta", place + " · " + i.source + " · " + ago(i.ts || i.fetched_at)));
+    const go = mk("button", "linkbtn", "show on map ↗");
+    go.onclick = () => focusPlace(place);
+    row.appendChild(go);
+    box.appendChild(row);
+  });
+}
+
 function renderMapData() {
   if (!MAP || !MAPLIB) return;
-  MAP_MARKERS.forEach(m => m.remove()); MAP_MARKERS = [];
-  const now = Date.now(), meta = DATA.meta || {}, home = meta.source_home || {}, items = scopeItems();
-  const fc = new Set((meta.focus || {}).countries || []);
-  const keep = scope === "focus" && fc.size ? (c => fc.has(c)) : null;
-  const cs = computeThreat(items, now, home, "countries", keep), ss = computeThreat(items, now, home, "seas");
+  MAP_MARKERS.forEach(m => m.remove()); MAP_MARKERS = []; MAP_BY = {};
+  const now = Date.now(), home = (DATA.meta || {}).source_home || {}, items = mapItems();
+  const cs = computeThreat(items, now, home, "countries", countryKeep()), ss = computeThreat(items, now, home, "seas", seaKeep());
   const rows = [];
-  Object.entries(cs.by).forEach(([n, o]) => { if (COUNTRY_XY[n]) rows.push([n, o, COUNTRY_XY[n], false]); });
-  Object.entries(ss.by).forEach(([n, o]) => { if (SEA_XY[n]) rows.push([n, o, SEA_XY[n], true]); });
+  if (MAP_LAYERS.countries) Object.entries(cs.by).forEach(([n, o]) => { if (COUNTRY_XY[n]) rows.push([n, o, COUNTRY_XY[n], false]); });
+  if (MAP_LAYERS.seas) Object.entries(ss.by).forEach(([n, o]) => { if (SEA_XY[n]) rows.push([n, o, SEA_XY[n], true]); });
   rows.sort((a, b) => a[1].score - b[1].score);               // strongest markers end up on top
-  rows.forEach(([name, o, xy, isSea]) => {
-    const size = 16 + Math.round(o.score * 0.3), col = levelColor(o.score);
-    const el = mk("div", "mk" + (isSea ? " sea" : ""));
-    el.style.width = size + "px"; el.style.height = size + "px"; el.style.borderColor = col;
-    if (!isSea) el.style.background = "color-mix(in srgb, " + col + " 35%, transparent)";
-    el.title = name + ": " + o.score + " " + threatLevel(o.score);
-    if (o.score >= 30) el.appendChild(mk("span", "mklab", name));
-    const popup = new MAPLIB.Popup({ offset: size / 2 + 6, maxWidth: "320px" }).setDOMContent(popupNode(name, o, items, isSea));
-    MAP_MARKERS.push(new MAPLIB.Marker({ element: el }).setLngLat(xy).setPopup(popup).addTo(MAP));
-  });
-  $("map-status").textContent = rows.filter(r => !r[3]).length + " countries and " + rows.filter(r => r[3]).length + " sea areas with activity in the last 72 hours";
+  rows.forEach(([n, o, xy, isSea]) => addMarker(n, o, xy, isSea, items));
+  if (MAP_LAYERS.chokepoints) {                               // reference markers for quiet chokepoints
+    const sk = seaKeep();
+    CHOKEPOINTS.forEach(n => { if (!MAP_BY[n] && (!sk || sk(n))) addMarker(n, null, SEA_XY[n], true, items); });
+  }
+  renderSide(items);
+  $("map-status").textContent = rows.filter(r => !r[3]).length + " countries and " + rows.filter(r => r[3]).length + " sea areas with activity in the selected window";
 }
 
 async function openMap() {
@@ -134,14 +199,22 @@ async function openMap() {
     $("map-status").textContent = "loading the map…";
     const css = document.createElement("link"); css.rel = "stylesheet"; css.href = MAPLIBRE_BASE + "maplibre-gl.css"; document.head.appendChild(css);
     MAPLIB = await import(MAPLIBRE_BASE + "maplibre-gl.mjs");
-    MAP = new MAPLIB.Map({ container: "map", style: mapStyle(MAP_BASE), bounds: [[-18, -10], [106, 46]],
+    MAP = new MAPLIB.Map({ container: "map", style: mapStyle(MAP_BASE), bounds: DEFAULT_BOUNDS,
                            fitBoundsOptions: { padding: 10 }, attributionControl: { compact: true }, dragRotate: false });
     MAP.addControl(new MAPLIB.NavigationControl({ showCompass: false }), "top-right");
     MAP.addControl(new MAPLIB.ScaleControl(), "bottom-left");
     MAP.on("style.load", () => { applyMapLook(); if (MAP_SEAMARKS) addSeamarks(); });
-    MAP.once("load", renderMapData);
+    MAP.once("load", () => { renderMapData(); if (subregion) flyToSub(); });
     document.querySelectorAll("[data-base]").forEach(b => b.addEventListener("click", () => setBase(b.dataset.base)));
+    document.querySelectorAll("[data-layer]").forEach(b => b.addEventListener("click", () => {
+      MAP_LAYERS[b.dataset.layer] = !MAP_LAYERS[b.dataset.layer];
+      b.classList.toggle("on", MAP_LAYERS[b.dataset.layer]);
+      renderMapData();
+    }));
     $("seamarks").addEventListener("click", toggleSeamarks);
+    $("mapwindow").addEventListener("change", renderMapData);
+    $("mapsearch").addEventListener("change", mapSearch);
+    Object.keys(COUNTRY_XY).concat(Object.keys(SEA_XY)).forEach(n => { const o = document.createElement("option"); o.value = n; $("maplist").appendChild(o); });
   } catch (e) {
     $("map-status").textContent = "The map could not be loaded. Check your connection and reload the page.";
     MAP = null; MAP_LOADING = false;

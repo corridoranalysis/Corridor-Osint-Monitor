@@ -57,3 +57,9 @@ The site opens in Focus mode: MENA, South Asia and the adjacent seas (Mediterran
 
 ## Map tab
 `map.js` powers the Map tab (upload it together with `index.html`). Basemaps: OpenFreeMap vector styles (free, no key) and NASA GIBS satellite imagery; optional OpenSeaMap seamarks. Markers sit at country and sea-area centres, not exact event locations. Coordinates are in `COUNTRY_XY` and `SEA_XY` at the top of `map.js`.
+
+## Regions and sub-regions
+The monitor covers every region. It opens in Focus mode (MENA, South Asia, the Horn of Africa and the adjacent seas); Global context shows the rest of the world, and Everything shows both. In Focus mode, chips narrow the view to a sub-region (Levant; Gulf, Iraq & Iran; North Africa; Turkey & East Med; Red Sea & Horn; South Asia; Indian Ocean & Malacca). Sub-regions are defined in `SUBREGIONS` in `index.html`.
+
+## Subscribe button
+The header has a Subscribe button that opens the Subscribe tab. The tab's email button turns on when `SUBSCRIBE_URL` in `index.html` is set to your Buttondown page (see `ALERTS.md`).
