@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T03:22:20+00:00",
+  "updated": "2026-12-20T08:41:23+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -349,6 +349,561 @@
  },
  "items": [
   {
+   "id": "1741fd35b5cef9f6",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Cyber attacks hit Australia's Home Affairs department, govt systems in Canada's Alberta",
+   "link": "https://www.dawn.com/news/2052561/cyber-attacks-hit-australias-home-affairs-department-govt-systems-in-canadas-alberta",
+   "published": "Sun, 20 Dec 2026 13:37:34 +0500",
+   "ts": "2026-12-20T08:37:34+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia",
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "e32d7db7462fc878",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Cyber Attack Hits Australia’s Home Affairs Department",
+   "link": "https://english.aawsat.com/node/5354790",
+   "published": "Sun, 20 Dec 2026 08:24:04 +0000",
+   "ts": "2026-12-20T08:24:04+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "ad771e0d2527234c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Morning recap",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-182",
+   "published": "Sun, 20 Dec 2026 08:02:39 +0000",
+   "ts": "2026-12-20T08:02:39+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "5d0b7e84bdedc27e",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Japan’s Don Quijote operator reports data leak affecting over 748,000 customers",
+   "link": "https://www.straitstimes.com/asia/east-asia/japans-don-quijote-operator-reports-data-leak-affecting-over-748000-customers",
+   "published": "Sun, 20 Dec 2026 15:55:00 +0800",
+   "ts": "2026-12-20T07:55:00+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Japan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "4d82c3adbfeba6b2",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Malaysia says banking system secure, no reported theft of savings through cyberattacks",
+   "link": "https://www.channelnewsasia.com/asia/malaysia-says-banking-system-secure-no-reported-theft-savings-through-cyberattacks-6727811",
+   "published": "Sun, 20 Dec 2026 15:48:51 +0800",
+   "ts": "2026-12-20T07:48:51+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Malaysia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "618ea285e578af96",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+   "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
+   "published": "Sun, 20 Dec 2026 13:16:04 +0530",
+   "ts": "2026-12-20T07:46:04+00:00",
+   "matched": [
+    "siege"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "59e96cf6d5a75f11",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Canada's Alberta says cyberattack may affect 350,000 people",
+   "link": "https://www.hindustantimes.com/world-news/canadas-alberta-says-cyberattack-may-affect-350-000-people-101797751448661.html",
+   "published": "Sun, 20 Dec 2026 12:58:20 +0530",
+   "ts": "2026-12-20T07:28:20+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "1861071f88b95672",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition: Houthi Drone Attack Targets Gas Company in Jeddah",
+   "link": "https://english.aawsat.com/node/5354774",
+   "published": "Sun, 20 Dec 2026 07:27:42 +0000",
+   "ts": "2026-12-20T07:27:42+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "55743d3ec3bc0e50",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Power Struggle: Germany's Ageing Grid Feels the S train",
+   "link": "https://english.aawsat.com/node/5354773",
+   "published": "Sun, 20 Dec 2026 07:25:57 +0000",
+   "ts": "2026-12-20T07:25:57+00:00",
+   "matched": [
+    "power struggle"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Germany"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "cf68e5712451dc9f",
+   "region": "Global",
+   "source": "DW",
+   "title": "Australia's Home Affairs department hit in latest cyberattack",
+   "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 20 Dec 2026 07:13:00 GMT",
+   "ts": "2026-12-20T07:13:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "3da64a64f3bd1ca5",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army",
+   "published": "Sun, 20 Dec 2026 07:06:46 +0000",
+   "ts": "2026-12-20T07:06:46+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "France",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "d2dc9330610d1a36",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+   "link": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+   "published": "Sun, 20 Dec 2026 12:34:54 +0530",
+   "ts": "2026-12-20T07:04:54+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "7035051f9a1f1bc4",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
+   "link": "https://www.dawn.com/news/2052548/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
+   "published": "Sun, 20 Dec 2026 11:41:11 +0500",
+   "ts": "2026-12-20T06:41:11+00:00",
+   "matched": [
+    "political assassination",
+    "drone strike",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Political",
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "142a1c2eb5432524",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Romanian President Blames Russia for Drone Attacks on 3 Ships in Black Sea",
+   "link": "https://english.aawsat.com/node/5354763",
+   "published": "Sun, 20 Dec 2026 06:35:01 +0000",
+   "ts": "2026-12-20T06:35:01+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "640f8dd7afc286fd",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli airstrike kills two, wounds several others in Gaza",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza",
+   "published": "Sun, 20 Dec 2026 06:20:41 +0000",
+   "ts": "2026-12-20T06:20:41+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "b0897459b50d50a2",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 20 Dec 2026 05:48:41 GMT",
+   "ts": "2026-12-20T05:48:41+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "cdcf5470a587ef1c",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition Rejects Houthi Claims It Ordered Evacuation of Schools in Yemen",
+   "link": "https://english.aawsat.com/node/5354753",
+   "published": "Sun, 20 Dec 2026 05:36:29 +0000",
+   "ts": "2026-12-20T05:36:29+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "778e40f0153db4d9",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 20 Dec 2026 05:26:43 GMT",
+   "ts": "2026-12-20T05:26:43+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "51672653aa7188a3",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition Targets Vital Houthi Assets at Ras Isa Port",
+   "link": "https://english.aawsat.com/node/5354751",
+   "published": "Sun, 20 Dec 2026 05:26:07 +0000",
+   "ts": "2026-12-20T05:26:07+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "375341d242aaadcb",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Netanyahu learned nothing from October 7, and now he is flirting with civil war - opinion",
+   "link": "https://www.jpost.com/opinion/article-918723",
+   "published": "Sun, 20 Dec 2026 04:39:22 GMT",
+   "ts": "2026-12-20T04:39:22+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "a6e7901afd90fb1a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Rubio says Trump and Eisenkot to discuss regional issues",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+   "published": "Sun, 20 Dec 2026 04:38:23 +0000",
+   "ts": "2026-12-20T04:38:23+00:00",
+   "matched": [
+    "peace deal"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "32b20563fd23f4e2",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "AI-powered cyberattacks surge worldwide, CEOs prepare for disruptions as hackers target firms",
+   "link": "https://www.hindustantimes.com/world-news/us-news/aipowered-cyberattacks-surge-worldwide-ceos-prepare-for-disruptions-as-hackers-target-firms-101797728948450.html",
+   "published": "Sun, 20 Dec 2026 09:58:53 +0530",
+   "ts": "2026-12-20T04:28:53+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "f9b25fdc2aceb83a",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Politics of aspiration",
+   "link": "https://www.dawn.com/news/2052468/politics-of-aspiration",
+   "published": "Sun, 20 Dec 2026 09:17:08 +0500",
+   "ts": "2026-12-20T04:17:08+00:00",
+   "matched": [
+    "political prisoners"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "01a8634ada8325d5",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Australia’s Department of Home Affairs hit by cyberattack",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 03:55:02 +0000",
+   "ts": "2026-12-20T03:55:02+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "de35a9c49745e5fb",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "UN deadlock opens door to historic interim appointment",
+   "link": "https://www.dawn.com/news/2052484/un-deadlock-opens-door-to-historic-interim-appointment",
+   "published": "Sun, 20 Dec 2026 08:23:15 +0500",
+   "ts": "2026-12-20T03:23:15+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
    "id": "b62d36fd8c72198e",
    "region": "Analysis",
    "source": "International Crisis Group",
@@ -479,6 +1034,31 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "ebefabd7f68f5d9f",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "Yemen’s Houthis Threaten Saudi Ports After Ras Isa Operation",
+   "link": "https://gcaptain.com/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation/",
+   "published": "Sun, 20 Dec 2026 02:39:09 +0000",
+   "ts": "2026-12-20T02:39:09+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
    "id": "765e4fb14683bd64",
    "region": "South Asia",
    "source": "Hindustan Times",
@@ -521,6 +1101,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "56ad4f217bfe74e5",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "US House speaker-designate Jeffries opposes Trump administration’s arms sales to Israel",
+   "link": "https://tribune.com.pk/story/2646513/us-house-speaker-designate-jeffries-opposes-trump-administrations-arms-sales-to-israel",
+   "published": "Sun, 20 Dec 26 07:19:40 +0500",
+   "ts": "2026-12-20T02:19:40+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
    "id": "011209d9c7c2d3ed",
@@ -592,6 +1195,30 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "e9f8d95904cb7aca",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Four tankers on fire in Strait of Hormuz after explosions, Iran state media says",
+   "link": "https://tribune.com.pk/story/2646505/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says",
+   "published": "Sun, 20 Dec 26 05:59:17 +0500",
+   "ts": "2026-12-20T00:59:17+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
    "id": "ccaf565ee56d8a09",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -637,6 +1264,51 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "b9aa88120756d892",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Saudi-led coalition intercepts Houthi cruise missile, drone targeting Riyadh region",
+   "link": "https://tribune.com.pk/story/2646500/saudi-led-coalition-intercepts-houthi-cruise-missile-drone-targeting-riyadh-region",
+   "published": "Sun, 20 Dec 26 05:28:29 +0500",
+   "ts": "2026-12-20T00:28:29+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "b8fd54e865d5f1dd",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+   "link": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 20 Dec 2026 00:16:54 GMT",
+   "ts": "2026-12-20T00:16:54+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
    "id": "0297ad9248e6e70b",
