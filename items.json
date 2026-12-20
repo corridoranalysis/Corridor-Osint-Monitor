@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T19:32:31+00:00",
+  "updated": "2026-12-20T22:44:28+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -323,7 +323,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -803,6 +803,191 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "80f5ba57818f5142",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "US Senate approves new export controls amid controversy over Nvidia chips reaching China",
+   "link": "https://www.hindustantimes.com/world-news/us-news/us-senate-approves-new-export-controls-amid-controversy-over-nvidia-chips-reaching-china-101797800967034.html",
+   "published": "Mon, 21 Dec 2026 03:38:46 +0530",
+   "ts": "2026-12-20T22:08:46+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "ea9c35f74fa8de52",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+   "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
+   "published": "Sun, 20 Dec 2026 21:02:00 +0000",
+   "ts": "2026-12-20T21:02:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "d982ee6f948c2b6b",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza",
+   "link": "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza",
+   "published": "Sun, 20 Dec 2026 20:53:24 +0000",
+   "ts": "2026-12-20T20:53:24+00:00",
+   "matched": [
+    "war crimes",
+    "economic sanctions",
+    "ICC arrest warrant",
+    "International Court of Justice"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine",
+    "France",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "6e1cad79a6d0aa4a",
+   "region": "North America",
+   "source": "Global News Canada",
+   "title": "Canada, EU condemn Russia for drone strikes on 3 ships in Romanian waters",
+   "link": "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/",
+   "published": "Sun, 20 Dec 2026 20:12:37 +0000",
+   "ts": "2026-12-20T20:12:37+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Canada",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "2b3aefbd3b18ad9c",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Sudan Drone Strikes Kill Dozens, UN Says",
+   "link": "https://www.riotimesonline.com/sudan-drone-strikes-kill-dozens-nyala-camp-un-says/",
+   "published": "Sun, 20 Dec 2026 19:58:37 +0000",
+   "ts": "2026-12-20T19:58:37+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "d03e39765262c9f8",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
+   "link": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
+   "published": "Mon, 21 Dec 2026 01:16:28 +0530",
+   "ts": "2026-12-20T19:46:28+00:00",
+   "matched": [
+    "election rigging"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "4679496d9979e4d1",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Trump's promise to soon declassify the election fraud report fails to cut it with MAGA",
+   "link": "https://www.hindustantimes.com/world-news/us-news/trumps-promise-to-soon-declassify-the-election-fraud-report-fails-to-cut-it-with-maga-101797793905126.html",
+   "published": "Mon, 21 Dec 2026 01:09:09 +0530",
+   "ts": "2026-12-20T19:39:09+00:00",
+   "matched": [
+    "election rigging"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "446873b54af63305",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Yemen's Houthis attack LPG firm in Saudi port of Jeddah",
+   "link": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
+   "published": "Sun, 20 Dec 2026 19:35:46 +0000",
+   "ts": "2026-12-20T19:35:46+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
   {
    "id": "4e2a3860c25515f9",
    "region": "Southeast Asia",
@@ -1595,6 +1780,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T19:32:31+00:00"
+  },
+  {
+   "id": "9fe4d746353b4402",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+   "link": "https://www.al-monitor.com/originals/2026/12/one-killed-after-hezbollah-stages-largest-anti-government-rally-yet-beirut",
+   "published": "2026-12-20T07:46:30-0500",
+   "ts": "2026-12-20T12:46:30+00:00",
+   "matched": [
+    "sectarian violence"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T22:44:28+00:00"
   },
   {
    "id": "ae18963e7629ffb1",
