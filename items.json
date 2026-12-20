@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T08:41:23+00:00",
+  "updated": "2026-12-20T10:30:05+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -23,7 +23,22 @@
    "MENA",
    "Horn of Africa",
    "South Asia",
-   "Southeast Asia"
+   "Southeast Asia",
+   "East Asia",
+   "Central Asia",
+   "North Asia",
+   "Eurasia",
+   "Europe",
+   "Africa",
+   "Sub-Saharan Africa",
+   "Southern Africa",
+   "North America",
+   "Central America",
+   "Caribbean",
+   "South America",
+   "Latin America",
+   "Pacific",
+   "Australia & NZ"
   ],
   "sources": [
    "BBC World",
@@ -67,7 +82,80 @@
    "Kuensel (Bhutan)",
    "EconomyNext (Sri Lanka)",
    "Straits Times",
-   "CNA"
+   "CNA",
+   "Antara",
+   "Bangkok Post",
+   "Rappler",
+   "VnExpress International",
+   "The Irrawaddy",
+   "Mizzima",
+   "Khmer Times",
+   "SCMP Asia",
+   "Japan Times",
+   "Yonhap",
+   "Korea Herald",
+   "Taipei Times",
+   "Focus Taiwan",
+   "Hong Kong Free Press",
+   "Nikkei Asia",
+   "NHK World",
+   "Eurasianet",
+   "The Astana Times",
+   "Times of Central Asia",
+   "The Moscow Times",
+   "Meduza",
+   "Civil.ge",
+   "OC Media",
+   "Euronews",
+   "Politico Europe",
+   "Kyiv Independent",
+   "Balkan Insight",
+   "Notes from Poland",
+   "Brussels Times",
+   "TheJournal.ie",
+   "Africanews",
+   "The Africa Report",
+   "Premium Times",
+   "Guardian Nigeria",
+   "TheCable",
+   "Capital FM Kenya",
+   "MyJoyOnline",
+   "Nile Post",
+   "Mail & Guardian",
+   "Daily Maverick",
+   "News24",
+   "NewZimbabwe",
+   "Club of Mozambique",
+   "The Namibian",
+   "Lusaka Times",
+   "CBC World",
+   "PBS NewsHour",
+   "Mexico News Daily",
+   "Global News Canada",
+   "Tico Times",
+   "Breaking Belize News",
+   "Newsroom Panama",
+   "Jamaica Gleaner",
+   "Jamaica Observer",
+   "Stabroek News",
+   "Barbados Today",
+   "Haitian Times",
+   "Havana Times",
+   "MercoPress",
+   "Rio Times",
+   "Buenos Aires Times",
+   "Colombia Reports",
+   "InSight Crime",
+   "Americas Quarterly",
+   "Latin America Reports",
+   "RNZ Pacific",
+   "Fiji Times",
+   "PNG Post-Courier",
+   "Islands Business",
+   "ABC News Australia",
+   "SBS News",
+   "Guardian Australia",
+   "RNZ National"
   ],
   "feed_status": {
    "BBC World": {
@@ -248,6 +336,315 @@
    "CNA": {
     "region": "Southeast Asia",
     "ok": true
+   },
+   "Antara": {
+    "region": "Southeast Asia",
+    "ok": true
+   },
+   "Bangkok Post": {
+    "region": "Southeast Asia",
+    "ok": true
+   },
+   "Rappler": {
+    "region": "Southeast Asia",
+    "ok": true
+   },
+   "VnExpress International": {
+    "region": "Southeast Asia",
+    "ok": true
+   },
+   "The Irrawaddy": {
+    "region": "Southeast Asia",
+    "ok": true
+   },
+   "Mizzima": {
+    "region": "Southeast Asia",
+    "ok": false,
+    "err": "HTTP 403"
+   },
+   "Khmer Times": {
+    "region": "Southeast Asia",
+    "ok": false,
+    "err": "HTTP 403"
+   },
+   "SCMP Asia": {
+    "region": "East Asia",
+    "ok": true
+   },
+   "Japan Times": {
+    "region": "East Asia",
+    "ok": true
+   },
+   "Yonhap": {
+    "region": "East Asia",
+    "ok": true
+   },
+   "Korea Herald": {
+    "region": "East Asia",
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
+   },
+   "Taipei Times": {
+    "region": "East Asia",
+    "ok": true
+   },
+   "Focus Taiwan": {
+    "region": "East Asia",
+    "ok": false,
+    "err": "HTTP 404"
+   },
+   "Hong Kong Free Press": {
+    "region": "East Asia",
+    "ok": true
+   },
+   "Nikkei Asia": {
+    "region": "East Asia",
+    "ok": true
+   },
+   "NHK World": {
+    "region": "East Asia",
+    "ok": false,
+    "err": "HTTP 404"
+   },
+   "Eurasianet": {
+    "region": "Central Asia",
+    "ok": false,
+    "err": "HTTP 404"
+   },
+   "The Astana Times": {
+    "region": "Central Asia",
+    "ok": true
+   },
+   "Times of Central Asia": {
+    "region": "Central Asia",
+    "ok": true
+   },
+   "The Moscow Times": {
+    "region": "North Asia",
+    "ok": true
+   },
+   "Meduza": {
+    "region": "North Asia",
+    "ok": true
+   },
+   "Civil.ge": {
+    "region": "Eurasia",
+    "ok": true
+   },
+   "OC Media": {
+    "region": "Eurasia",
+    "ok": true
+   },
+   "Euronews": {
+    "region": "Europe",
+    "ok": true
+   },
+   "Politico Europe": {
+    "region": "Europe",
+    "ok": true
+   },
+   "Kyiv Independent": {
+    "region": "Europe",
+    "ok": true
+   },
+   "Balkan Insight": {
+    "region": "Europe",
+    "ok": true
+   },
+   "Notes from Poland": {
+    "region": "Europe",
+    "ok": true
+   },
+   "Brussels Times": {
+    "region": "Europe",
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
+   },
+   "TheJournal.ie": {
+    "region": "Europe",
+    "ok": true
+   },
+   "Africanews": {
+    "region": "Africa",
+    "ok": true
+   },
+   "The Africa Report": {
+    "region": "Africa",
+    "ok": true
+   },
+   "Premium Times": {
+    "region": "Sub-Saharan Africa",
+    "ok": true
+   },
+   "Guardian Nigeria": {
+    "region": "Sub-Saharan Africa",
+    "ok": false,
+    "err": "HTTP 403"
+   },
+   "TheCable": {
+    "region": "Sub-Saharan Africa",
+    "ok": false,
+    "err": "HTTP 403"
+   },
+   "Capital FM Kenya": {
+    "region": "Sub-Saharan Africa",
+    "ok": true
+   },
+   "MyJoyOnline": {
+    "region": "Sub-Saharan Africa",
+    "ok": true
+   },
+   "Nile Post": {
+    "region": "Sub-Saharan Africa",
+    "ok": true
+   },
+   "Mail & Guardian": {
+    "region": "Southern Africa",
+    "ok": false,
+    "err": "HTTP 404"
+   },
+   "Daily Maverick": {
+    "region": "Southern Africa",
+    "ok": true
+   },
+   "News24": {
+    "region": "Southern Africa",
+    "ok": false,
+    "err": "connection or DNS error"
+   },
+   "NewZimbabwe": {
+    "region": "Southern Africa",
+    "ok": false,
+    "err": "HTTP 403"
+   },
+   "Club of Mozambique": {
+    "region": "Southern Africa",
+    "ok": true
+   },
+   "The Namibian": {
+    "region": "Southern Africa",
+    "ok": true
+   },
+   "Lusaka Times": {
+    "region": "Southern Africa",
+    "ok": true
+   },
+   "CBC World": {
+    "region": "North America",
+    "ok": true
+   },
+   "PBS NewsHour": {
+    "region": "North America",
+    "ok": true
+   },
+   "Mexico News Daily": {
+    "region": "North America",
+    "ok": true
+   },
+   "Global News Canada": {
+    "region": "North America",
+    "ok": true
+   },
+   "Tico Times": {
+    "region": "Central America",
+    "ok": true
+   },
+   "Breaking Belize News": {
+    "region": "Central America",
+    "ok": true
+   },
+   "Newsroom Panama": {
+    "region": "Central America",
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
+   },
+   "Jamaica Gleaner": {
+    "region": "Caribbean",
+    "ok": false,
+    "err": "HTTP 404"
+   },
+   "Jamaica Observer": {
+    "region": "Caribbean",
+    "ok": true
+   },
+   "Stabroek News": {
+    "region": "Caribbean",
+    "ok": false,
+    "err": "HTTP 404"
+   },
+   "Barbados Today": {
+    "region": "Caribbean",
+    "ok": true
+   },
+   "Haitian Times": {
+    "region": "Caribbean",
+    "ok": true
+   },
+   "Havana Times": {
+    "region": "Caribbean",
+    "ok": true
+   },
+   "MercoPress": {
+    "region": "South America",
+    "ok": true
+   },
+   "Rio Times": {
+    "region": "South America",
+    "ok": true
+   },
+   "Buenos Aires Times": {
+    "region": "South America",
+    "ok": true
+   },
+   "Colombia Reports": {
+    "region": "South America",
+    "ok": true
+   },
+   "InSight Crime": {
+    "region": "Latin America",
+    "ok": true
+   },
+   "Americas Quarterly": {
+    "region": "Latin America",
+    "ok": false,
+    "err": "HTTP 403"
+   },
+   "Latin America Reports": {
+    "region": "Latin America",
+    "ok": true
+   },
+   "RNZ Pacific": {
+    "region": "Pacific",
+    "ok": true
+   },
+   "Fiji Times": {
+    "region": "Pacific",
+    "ok": false,
+    "err": "not a valid feed (blocked or moved?)"
+   },
+   "PNG Post-Courier": {
+    "region": "Pacific",
+    "ok": true
+   },
+   "Islands Business": {
+    "region": "Pacific",
+    "ok": true
+   },
+   "ABC News Australia": {
+    "region": "Australia & NZ",
+    "ok": true
+   },
+   "SBS News": {
+    "region": "Australia & NZ",
+    "ok": true
+   },
+   "Guardian Australia": {
+    "region": "Australia & NZ",
+    "ok": true
+   },
+   "RNZ National": {
+    "region": "Australia & NZ",
+    "ok": true
    }
   },
   "source_home": {
@@ -257,8 +654,40 @@
    "DW": "Germany",
    "France 24": "France",
    "NPR World": "United States",
+   "CBC World": "Canada",
+   "PBS NewsHour": "United States",
+   "Mexico News Daily": "Mexico",
+   "Global News Canada": "Canada",
+   "Tico Times": "Costa Rica",
+   "Newsroom Panama": "Panama",
+   "Jamaica Gleaner": "Jamaica",
+   "Jamaica Observer": "Jamaica",
+   "Stabroek News": "Guyana",
+   "Haitian Times": "Haiti",
+   "Havana Times": "Cuba",
+   "MercoPress": "Uruguay",
+   "Rio Times": "Brazil",
+   "Buenos Aires Times": "Argentina",
+   "Colombia Reports": "Colombia",
+   "Kyiv Independent": "Ukraine",
+   "Notes from Poland": "Poland",
+   "Brussels Times": "Belgium",
+   "TheJournal.ie": "Ireland",
+   "Premium Times": "Nigeria",
+   "Guardian Nigeria": "Nigeria",
+   "TheCable": "Nigeria",
+   "Capital FM Kenya": "Kenya",
+   "MyJoyOnline": "Ghana",
    "Addis Standard": "Ethiopia",
+   "Nile Post": "Uganda",
    "Sudan Tribune": "Sudan",
+   "Mail & Guardian": "South Africa",
+   "Daily Maverick": "South Africa",
+   "News24": "South Africa",
+   "NewZimbabwe": "Zimbabwe",
+   "Club of Mozambique": "Mozambique",
+   "The Namibian": "Namibia",
+   "Lusaka Times": "Zambia",
    "Times of Israel": "Israel",
    "Jerusalem Post": "Israel",
    "Arab News": "Saudi Arabia",
@@ -280,7 +709,32 @@
    "EconomyNext (Sri Lanka)": "Sri Lanka",
    "Straits Times": "Singapore",
    "CNA": "Singapore",
+   "Antara": "Indonesia",
+   "Bangkok Post": "Thailand",
+   "Rappler": "Philippines",
+   "VnExpress International": "Vietnam",
+   "The Irrawaddy": "Myanmar",
+   "Mizzima": "Myanmar",
+   "Khmer Times": "Cambodia",
+   "SCMP Asia": "Hong Kong",
+   "Japan Times": "Japan",
+   "Yonhap": "South Korea",
+   "Korea Herald": "South Korea",
+   "Taipei Times": "Taiwan",
+   "Focus Taiwan": "Taiwan",
+   "Hong Kong Free Press": "Hong Kong",
+   "Nikkei Asia": "Japan",
+   "NHK World": "Japan",
+   "The Astana Times": "Kazakhstan",
+   "The Moscow Times": "Russia",
+   "Meduza": "Russia",
+   "Civil.ge": "Georgia",
    "Hurriyet Daily News": "Turkey",
+   "PNG Post-Courier": "Papua New Guinea",
+   "ABC News Australia": "Australia",
+   "SBS News": "Australia",
+   "Guardian Australia": "Australia",
+   "RNZ National": "New Zealand",
    "Syrian Observer": "Syria"
   },
   "focus": {
@@ -349,6 +803,415 @@
  },
  "items": [
   {
+   "id": "f09582393f36bb55",
+   "region": "Global",
+   "source": "DW",
+   "title": "Germany news: Magdeburg marks 2 years since Christmas market attack",
+   "link": "https://www.dw.com/en/germany-news-magdeburg-marks-2-years-since-christmas-market-attack/live-80265925?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 20 Dec 2026 10:16:00 GMT",
+   "ts": "2026-12-20T10:16:00+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Germany"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "95aa9a594820ee3a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran's parliament approves Hamid Bovard as oil minister",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-parliament-approves-hamid-bovard-oil-minister",
+   "published": "Sun, 20 Dec 2026 10:08:48 +0000",
+   "ts": "2026-12-20T10:08:48+00:00",
+   "matched": [
+    "naval blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "1d2a7c741b48e89f",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "link": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+   "published": "Sun, 20 Dec 2026 10:02:02 GMT",
+   "ts": "2026-12-20T10:02:02+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "9ab0db7306d27ba8",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Ukraine Frontline Mayor Calls on Families to Flee During Christmas Ceasefire",
+   "link": "https://english.aawsat.com/node/5354811",
+   "published": "Sun, 20 Dec 2026 09:59:30 +0000",
+   "ts": "2026-12-20T09:59:30+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "a58ab12035db283b",
+   "region": "Sub-Saharan Africa",
+   "source": "Capital FM Kenya",
+   "title": "Israel PM Eisenkot Vows Not to Surrender to Violence as Netanyahu-Backed Protests Escalate",
+   "link": "https://capitalfm.africa/1481047-2/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "published": "Sun, 20 Dec 2026 09:54:16 +0000",
+   "ts": "2026-12-20T09:54:16+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "dd94aaf2e9365938",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+   "link": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+   "published": "Sun, 20 Dec 2026 09:52:08 GMT",
+   "ts": "2026-12-20T09:52:08+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "921d0dc8011c4553",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Sudan army drone strike on displacement camp kills 13: Rights group",
+   "link": "https://www.thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+   "published": "Sun, 20 Dec 2026 15:19:52 +0530",
+   "ts": "2026-12-20T09:49:52+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "f7a9f16d8c755e05",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+   "link": "https://www.al-monitor.com/originals/2026/12/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+   "published": "2026-12-20T04:30:26-0500",
+   "ts": "2026-12-20T09:30:26+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "fb92e4601770f060",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Military reinforcement arrives in Sudan's Gedaref after reported RSF drone strike",
+   "link": "http://www.africanews.com/2026/12/20/military-reinforcement-arrives-in-sudans-gedaref-after-reported-rsf-drone-strike/",
+   "published": "Sun, 20 Dec 2026 09:25:33 +0000",
+   "ts": "2026-12-20T09:25:33+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "aeae27c7484adde1",
+   "region": "Sub-Saharan Africa",
+   "source": "Nile Post",
+   "title": "Dozens injured as Israel anti-government protests turn violent",
+   "link": "https://nilepost.co.ug/news/395970/dozens-injured-as-israel-anti-government-protests-turn-violent",
+   "published": "Sun, 20 Dec 2026 12:24:56 +0300",
+   "ts": "2026-12-20T09:24:56+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "c4415a318133567c",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "link": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 09:24:33 +0000",
+   "ts": "2026-12-20T09:24:33+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "5c6e0b4b48ae493d",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi amid rising tensions",
+   "link": "https://www.hindustantimes.com/world-news/yemen-houthis-attack-khazeen-gas-company-jeddah-saudi-arabia-riyadh-red-sea-ports-tensions-101797749999808.html",
+   "published": "Sun, 20 Dec 2026 14:53:01 +0530",
+   "ts": "2026-12-20T09:23:01+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "49a05dd30ac7482f",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Israel PM vows no 'surrender' after violent anti-government protests",
+   "link": "https://www.channelnewsasia.com/world/israel-pm-no-surrender-violent-anti-government-protests-6727841",
+   "published": "Sun, 20 Dec 2026 17:13:49 +0800",
+   "ts": "2026-12-20T09:13:49+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "14c0b8b39a7e77f5",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Cyberattack hits Australia’s Home Affairs Department",
+   "link": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+   "published": "Sun, 20 Dec 2026 09:04:55 +0000",
+   "ts": "2026-12-20T09:04:55+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "d70d479bfaa89199",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Nearly half of cyberattacks on Philippine companies are AI-amplified, study finds",
+   "link": "https://www.straitstimes.com/asia/se-asia/nearly-half-of-cyberattacks-on-philippine-companies-are-ai-amplified-study-finds",
+   "published": "Sun, 20 Dec 2026 16:49:46 +0800",
+   "ts": "2026-12-20T08:49:46+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Philippines"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "6987ca726fc6097a",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Israeli Forces Kill 11 as Hamas Accuses Eisenkot of ‘Blatant Disregard’ for Gaza Ceasefire",
+   "link": "https://english.aawsat.com/node/5354797",
+   "published": "Sun, 20 Dec 2026 08:46:52 +0000",
+   "ts": "2026-12-20T08:46:52+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "3ef0f218653f214a",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Saudi, Houthis trade strikes; Israeli forces kill 11 in Gaza",
+   "link": "https://www.newarab.com/news/saudi-houthis-trade-strikes-israeli-forces-kill-11-gaza",
+   "published": "Sun, 20 Dec 2026 08:39:48 +0000",
+   "ts": "2026-12-20T08:39:48+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Yemen",
+    "Saudi Arabia",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "29be1dea8a495e4a",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
+   "link": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
+   "published": "Sun, 20 Dec 2026 16:39:27 +0800",
+   "ts": "2026-12-20T08:39:27+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "1741fd35b5cef9f6",
    "region": "South Asia",
    "source": "Dawn",
@@ -370,6 +1233,54 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "a07af8a88c433aad",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Saudi strikes kill 10 in Sanaa, Yemen's Houthis say",
+   "link": "https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+   "published": "Sun, 20 Dec 2026 09:35:38 +0100",
+   "ts": "2026-12-20T08:35:38+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "52b626b3eaea5781",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "How many more data breaches before companies in Hong Kong act?",
+   "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+   "published": "Sun, 20 Dec 2026 08:30:07 +0000",
+   "ts": "2026-12-20T08:30:07+00:00",
+   "matched": [
+    "ransomware attack",
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "e32d7db7462fc878",
@@ -441,6 +1352,28 @@
    "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
+   "id": "792e745e63fa03b1",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "At least 29 police officers injured as Israeli anti-government protests turn violent",
+   "link": "https://www.euronews.com/2026/12/20/at-least-29-police-officers-injured-as-israeli-anti-government-protests-turn-violent",
+   "published": "Sun, 20 Dec 2026 08:53:06 +0100",
+   "ts": "2026-12-20T07:53:06+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "4d82c3adbfeba6b2",
    "region": "Southeast Asia",
    "source": "CNA",
@@ -481,6 +1414,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "c972e469dba01f68",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Shin Bet looks to recruit Turkish speakers as security officials warn of Hamas efforts in country",
+   "link": "https://www.jpost.com/israel-news/article-918739",
+   "published": "Sun, 20 Dec 2026 07:37:43 GMT",
+   "ts": "2026-12-20T07:37:43+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Turkey",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "59e96cf6d5a75f11",
@@ -619,6 +1575,48 @@
    "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
+   "id": "2deeeb2389f72463",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(2nd LD) SNU student council to hold general assembly over chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261220001652315",
+   "published": "Sun, 20 Dec 2026 16:00:26 +0900",
+   "ts": "2026-12-20T07:00:26+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "e8d0fb6f24a3fab7",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Whatever happened to Fr. Rudy Romano?",
+   "link": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
+   "published": "Sun, 20 Dec 2026 15:00:00 +0800",
+   "ts": "2026-12-20T07:00:00+00:00",
+   "matched": [
+    "martial law"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "7035051f9a1f1bc4",
    "region": "South Asia",
    "source": "Dawn",
@@ -689,6 +1687,70 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "c41ad027d312a7e4",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
+   "published": "Sun, 20 Dec 2026 06:00:39 +0000",
+   "ts": "2026-12-20T06:00:39+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "e371665caa48e56c",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
+   "link": "https://www.rappler.com/technology/features/tech-thoughts-season-ai-powered-cyberattacks/",
+   "published": "Sun, 20 Dec 2026 14:00:00 +0800",
+   "ts": "2026-12-20T06:00:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "9d7cc37826a9d37d",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
+   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
+   "published": "Sun, 20 Dec 2026 05:57:19 +0000",
+   "ts": "2026-12-20T05:57:19+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Malaysia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "b0897459b50d50a2",
@@ -779,6 +1841,66 @@
    "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
+   "id": "96970b6dfab7864a",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Nat'l Assembly unveils legal team for chief justice's impeachment trial",
+   "link": "https://en.yna.co.kr/view/AEN20261220001900315",
+   "published": "Sun, 20 Dec 2026 14:17:44 +0900",
+   "ts": "2026-12-20T05:17:44+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "4f77b95ba9e49c2e",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Cyber attack hits 'security focussed government agency'",
+   "link": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
+   "published": "Sun, 20 Dec 2026 04:59:12 +0000",
+   "ts": "2026-12-20T04:59:12+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "5e89e2bfb83f61de",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "BCCI says funds secure after bank cyberattack",
+   "link": "https://tribune.com.pk/story/2646530/bcci-says-funds-secure-after-bank-cyberattack",
+   "published": "Sun, 20 Dec 26 09:48:32 +0500",
+   "ts": "2026-12-20T04:48:32+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "375341d242aaadcb",
    "region": "MENA",
    "source": "Jerusalem Post",
@@ -862,6 +1984,28 @@
    "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
+   "id": "d0a5eec5e8cdae07",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) SNU student council to hold general assembly over chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261220001651315",
+   "published": "Sun, 20 Dec 2026 13:12:50 +0900",
+   "ts": "2026-12-20T04:12:50+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "01a8634ada8325d5",
    "region": "Global",
    "source": "Al Jazeera",
@@ -882,6 +2026,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T08:41:23+00:00"
+  },
+  {
+   "id": "a52fa4d951514fbc",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Taiwan rejects Donald Trump’s remarks on ‘made in China’ AI chips",
+   "link": "https://hongkongfp.com/2026/12/20/taiwan-rejects-donald-trumps-remarks-on-made-in-china-ai-chips/",
+   "published": "Sun, 20 Dec 2026 03:50:21 +0000",
+   "ts": "2026-12-20T03:50:21+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Taiwan",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "de35a9c49745e5fb",
@@ -1126,6 +2293,28 @@
    "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
+   "id": "77f02b20bac12e60",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "SNU student council to hold general assembly over chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261220001600315",
+   "published": "Sun, 20 Dec 2026 11:16:21 +0900",
+   "ts": "2026-12-20T02:16:21+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "011209d9c7c2d3ed",
    "region": "Southeast Asia",
    "source": "Straits Times",
@@ -1170,6 +2359,91 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "c5eb533d21d802ed",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Cyberattacks on large Korean firms surge nearly 10-fold in Dec.",
+   "link": "https://en.yna.co.kr/view/AEN20261220001500320",
+   "published": "Sun, 20 Dec 2026 10:56:26 +0900",
+   "ts": "2026-12-20T01:56:26+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "feeb93be569179d3",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian airstrikes kill 3, injure 20 in Zaporizhzhia",
+   "link": "https://kyivindependent.com/russian-airstrikes-kill-3-injure-20-in-zaporizhzhia/",
+   "published": "Sun, 20 Dec 2026 01:53:14 GMT",
+   "ts": "2026-12-20T01:53:14+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "0a894a49120b40e5",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "U.S. adds three Japanese companies to export control list",
+   "link": "https://www.japantimes.co.jp/business/2026/12/20/companies/japanese-firms-us-export-control-list/",
+   "published": "Sun, 20 Dec 2026 10:25:00 +0900",
+   "ts": "2026-12-20T01:25:00+00:00",
+   "matched": [
+    "export ban"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Japan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "6468be381339f9ef",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Lee heads home after G20 summit, talks with Fujimori, Trump",
+   "link": "https://en.yna.co.kr/view/AEN20261220000200315",
+   "published": "Sun, 20 Dec 2026 10:20:03 +0900",
+   "ts": "2026-12-20T01:20:03+00:00",
+   "matched": [
+    "summit talks"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "a82d10311f968c54",
@@ -1311,6 +2585,28 @@
    "fetched_at": "2026-12-20T08:41:23+00:00"
   },
   {
+   "id": "a9934e2aaa62b460",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Rail traffic suspended on Crimean Bridge amid reports of renewed attack",
+   "link": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+   "published": "Sun, 20 Dec 2026 00:14:35 GMT",
+   "ts": "2026-12-20T00:14:35+00:00",
+   "matched": [
+    "open source intelligence"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "0297ad9248e6e70b",
    "region": "MENA",
    "source": "Jerusalem Post",
@@ -1333,6 +2629,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "bbef83b43277bdbc",
+   "region": "North America",
+   "source": "Global News Canada",
+   "title": "WHO chief pushes for truce in Congo as violence hampers Ebola response",
+   "link": "https://globalnews.ca/news/12199526/who-congo-ebola-response/",
+   "published": "Sat, 19 Dec 2026 23:46:06 +0000",
+   "ts": "2026-12-19T23:46:06+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "0d698e4288a13ae3",
@@ -1402,6 +2720,29 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "ddb867c3be2bd24f",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Romania accuses Russia of drones attacks on commercial ships in Black Sea",
+   "link": "https://www.cbc.ca/news/world/romania-russia-accusations-black-sea-drones-9.7469000?cmp=rss",
+   "published": "Sat, 19 Dec 2026 16:43:58 EST",
+   "ts": "2026-12-19T21:43:58+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "16c14e1b75c316d4",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -1424,6 +2765,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "449fb2448eaf264b",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Violence erupts in Tirana as anti-government protesters target ruling party headquarters",
+   "link": "https://www.euronews.com/2026/12/19/violence-erupts-in-tirana-as-anti-government-protesters-target-ruling-party-headquarters",
+   "published": "Sat, 19 Dec 2026 21:53:44 +0100",
+   "ts": "2026-12-19T20:53:44+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Albania"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "24b4612ef8848535",
@@ -1635,6 +2998,28 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "0eb1efd8c1e79b41",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+   "link": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon",
+   "published": "Sat, 19 Dec 2026 19:35:54 +0100",
+   "ts": "2026-12-19T18:35:54+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "d296f123f311f698",
    "region": "Global",
    "source": "The Guardian",
@@ -1704,6 +3089,28 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "6554c913f938e13f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Romanian F-16 pilots shoot down drone over Black Sea",
+   "link": "https://kyivindependent.com/romanian-f-16-pilots-shoot-down-drone-over-black-sea/",
+   "published": "Sat, 19 Dec 2026 17:20:59 GMT",
+   "ts": "2026-12-19T17:20:59+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "2148102b150a9640",
    "region": "Maritime",
    "source": "gCaptain",
@@ -1724,6 +3131,30 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "750afe361d619efd",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+   "link": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+   "published": "Sat, 19 Dec 2026 12:04:41 -0500",
+   "ts": "2026-12-19T17:04:41+00:00",
+   "matched": [
+    "truce",
+    "humanitarian corridor"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "DR Congo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "81966ed90ace572c",
@@ -1866,6 +3297,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "2a1c5efe4d0e01d2",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Romania accuses Russia over Black Sea drone attacks on 3 ships",
+   "link": "https://www.scmp.com/news/world/europe/article/3378728/romania-accuses-russia-over-black-sea-drone-attacks-3-ships",
+   "published": "Sat, 19 Dec 2026 15:39:29 +0000",
+   "ts": "2026-12-19T15:39:29+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "644849cbe6420f31",
@@ -2079,6 +3533,28 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "ff05bc7e831da9a4",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "China’s Fujian carrier expands long-range strike mix with YJ-15 supersonic missile",
+   "link": "https://www.scmp.com/news/china/military/article/3378483/chinas-fujian-carrier-expands-long-range-strike-mix-yj-15-supersonic-missile",
+   "published": "Sat, 19 Dec 2026 14:00:10 +0000",
+   "ts": "2026-12-19T14:00:10+00:00",
+   "matched": [
+    "anti-ship missile"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "121cbacb4b27a149",
    "region": "Global",
    "source": "France 24",
@@ -2238,6 +3714,26 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "a25da3e2bdca5d23",
+   "region": "Sub-Saharan Africa",
+   "source": "Nile Post",
+   "title": "Today in History: Obote Survives Assassination Attempt at Lugogo",
+   "link": "https://nilepost.co.ug/today-in-history/395889/today-in-history-obote-survives-assassination-attempt-at-lugogo",
+   "published": "Sat, 19 Dec 2026 16:05:24 +0300",
+   "ts": "2026-12-19T13:05:24+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "2fb5def157d73376",
    "region": "Global",
    "source": "France 24",
@@ -2259,6 +3755,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "a95450cba6fe3cc9",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Chung-Ang University student council to hold general assembly next week over chief justice's impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261219004400315",
+   "published": "Sat, 19 Dec 2026 22:01:49 +0900",
+   "ts": "2026-12-19T13:01:49+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "fcd7108568c647e7",
@@ -2327,6 +3845,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "d6bec92ccca6b390",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "One killed and seven injured after Russia hits central Ukraine with ballistic missiles and jet-powered drones",
+   "link": "https://www.euronews.com/2026/12/19/one-killed-and-seven-injured-after-russia-hits-central-ukraine-with-ballistic-missiles-and",
+   "published": "Sat, 19 Dec 2026 13:09:48 +0100",
+   "ts": "2026-12-19T12:09:48+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "359e8b060fa916d9",
@@ -2510,6 +4051,29 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "ac39f81a03247a17",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Cuba’s solar power drive gains momentum amid US oil blockade",
+   "link": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
+   "published": "Sat, 19 Dec 2026 09:24:25 +0000",
+   "ts": "2026-12-19T09:24:25+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "b4a084b734b43435",
    "region": "MENA",
    "source": "The New Arab",
@@ -2531,6 +4095,98 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "f27da853fbe00c3e",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
+   "link": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333?cmp=rss",
+   "published": "Sat, 19 Dec 2026 04:00:00 EST",
+   "ts": "2026-12-19T09:00:00+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Mexico"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "0f41c57b2d6269d2",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
+   "link": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss",
+   "published": "Sat, 19 Dec 2026 04:00:00 EST",
+   "ts": "2026-12-19T09:00:00+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "80bc57538dcd3f70",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
+   "link": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
+   "published": "Sat, 19 Dec 2026 09:51:02 +0100",
+   "ts": "2026-12-19T08:51:02+00:00",
+   "matched": [
+    "drone strike",
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "643ca0b9ab74744d",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "France passes 2027 budget after no-confidence motions fail",
+   "link": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
+   "published": "Sat, 19 Dec 2026 09:35:44 +0100",
+   "ts": "2026-12-19T08:35:44+00:00",
+   "matched": [
+    "no-confidence vote"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "499e1982cbe9b4a5",
@@ -2620,6 +4276,51 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "f5e83d4db5407930",
+   "region": "Southeast Asia",
+   "source": "The Irrawaddy",
+   "title": "How Myanmar’s Generals Use Peace Talks to Divide and Rule",
+   "link": "https://www.irrawaddy.com/opinion/guest-column/how-myanmars-generals-use-peace-talks-to-divide-and-rule.html",
+   "published": "Sat, 19 Dec 2026 01:59:28 +0000",
+   "ts": "2026-12-19T01:59:28+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "a55ed7b0b8a5526d",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
+   "link": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
+   "published": "Sat, 19 Dec 2026 00:42:09 +0000",
+   "ts": "2026-12-19T00:42:09+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Taiwan",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "49977ce551716298",
@@ -2716,6 +4417,28 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "b9496a798ab2ab8d",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
+   "link": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
+   "published": "Fri, 18 Dec 2026 18:39:01 +0000",
+   "ts": "2026-12-18T18:39:01+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Kenya"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "9e753204e03de02f",
    "region": "Asia-Pacific",
    "source": "The Diplomat",
@@ -2736,6 +4459,48 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "8d016c55c2fdbc62",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
+   "link": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
+   "published": "Fri, 18 Dec 2026 21:05:43 +0300",
+   "ts": "2026-12-18T18:05:43+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "2d984f6022bfc2f7",
+   "region": "Australia & NZ",
+   "source": "RNZ National",
+   "title": "Tertiary education provider Ara Institute hit in latest cyber attack",
+   "link": "https://www.rnz.co.nz/news/crime-and-justice/3269627/tertiary-education-provider-ara-institute-hit-in-latest-cyber-attack",
+   "published": "Sat, 19 Dec 2026 07:04:45 +1300",
+   "ts": "2026-12-18T18:04:45+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "d1cc289363c3e662",
@@ -2784,6 +4549,26 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "2c8708163ed89a7a",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
+   "link": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Fri, 18 Dec 2026 17:39:54 +0000",
+   "ts": "2026-12-18T17:39:54+00:00",
+   "matched": [
+    "spyware"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "221f21343061edce",
@@ -2884,6 +4669,53 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "dbf496c59821fab5",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
+   "link": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
+   "published": "Fri, 18 Dec 2026 18:33:35 +0300",
+   "ts": "2026-12-18T15:33:35+00:00",
+   "matched": [
+    "ceasefire",
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "d151d46863e2b4db",
+   "region": "Eurasia",
+   "source": "OC Media",
+   "title": "Five Heroes of Russia from the North Caucasus face Ukrainian criminal charges, including war crimes",
+   "link": "https://oc-media.org/five-heroes-of-russia-from-the-north-caucasus-face-ukrainian-criminal-charges-including-war-crimes/",
+   "published": "Fri, 18 Dec 2026 15:08:47 +0000",
+   "ts": "2026-12-18T15:08:47+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "d75dabde40b6366b",
    "region": "Global",
    "source": "DW",
@@ -2906,6 +4738,181 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "c12fad854b6b1ba3",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Could One Nation help the Coalition return to power? – podcast",
+   "link": "https://www.theguardian.com/australia-news/audio/2026/dec/19/could-one-nation-help-the-coalition-return-to-power-back-to-back-barries-podcast",
+   "published": "Fri, 18 Dec 2026 14:00:10 GMT",
+   "ts": "2026-12-18T14:00:10+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "8862b3e3df0c6ae7",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Antisemitism is abhorrent and unacceptable in any society. But safety can only be built by all of us | Lydia Khalil",
+   "link": "https://www.theguardian.com/commentisfree/2026/dec/19/antisemitism-is-abhorrent-and-unacceptable-in-any-society-but-safety-can-only-be-built-by-all-of-us-ntwnfb",
+   "published": "Fri, 18 Dec 2026 14:00:10 GMT",
+   "ts": "2026-12-18T14:00:10+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "710cfe4a5797db82",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
+   "link": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
+   "published": "Fri, 18 Dec 2026 11:53:07 GMT",
+   "ts": "2026-12-18T11:53:07+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "f1d3bc6a741e342b",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Satellite images of Crimean Bridge emerge after latest Ukrainian strike",
+   "link": "https://meduza.io/en/news/2026/12/18/satellite-images-of-crimean-bridge-emerge-after-latest-ukrainian-strike",
+   "published": "Fri, 18 Dec 2026 14:20:47 +0300",
+   "ts": "2026-12-18T11:20:47+00:00",
+   "matched": [
+    "satellite imagery",
+    "open source intelligence"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "ea3bb3282da9663d",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
+   "link": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect",
+   "published": "Fri, 18 Dec 2026 13:53:13 +0300",
+   "ts": "2026-12-18T10:53:13+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Germany"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "3f1a479c36e5c0ed",
+   "region": "Central Asia",
+   "source": "Times of Central Asia",
+   "title": "EU Sanctions on Russia Reach Financial Firms in Four Central Asian Countries",
+   "link": "https://timesca.com/eu-sanctions-on-russia-reach-financial-firms-in-four-central-asian-countries/",
+   "published": "Fri, 18 Dec 2026 10:07:16 +0000",
+   "ts": "2026-12-18T10:07:16+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "bb6b40e54cf56669",
+   "region": "Europe",
+   "source": "Notes from Poland",
+   "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
+   "link": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
+   "published": "Fri, 18 Dec 2026 09:41:29 +0000",
+   "ts": "2026-12-18T09:41:29+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Poland"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "9f6a7b5bf0839ab9",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Russian hacker sentenced to more than eight years in U.S. prison for cyberattacks targeting oil and gas infrastructure",
+   "link": "https://meduza.io/en/news/2026/12/18/russian-hacker-sentenced-to-more-than-eight-years-in-u-s-prison-for-cyberattacks-targeting-oil-and-gas-infrastructure",
+   "published": "Fri, 18 Dec 2026 11:25:43 +0300",
+   "ts": "2026-12-18T08:25:43+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "b6d3f2a44490a259",
    "region": "Maritime",
    "source": "Splash247",
@@ -2926,6 +4933,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "a0e330c22038deb1",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
+   "link": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
+   "published": "Fri, 18 Dec 2026 05:50:04 +0000",
+   "ts": "2026-12-18T05:50:04+00:00",
+   "matched": [
+    "deepfake propaganda"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "32d799b77d8aca31",
@@ -3018,6 +5047,28 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "0d0d49a4cf60136e",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
+   "link": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/",
+   "published": "Thu, 17 Dec 2026 20:00:34 +0000",
+   "ts": "2026-12-17T20:00:34+00:00",
+   "matched": [
+    "gunmen"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "9d8448aa4e398f13",
    "region": "Maritime",
    "source": "The Maritime Executive",
@@ -3064,6 +5115,73 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "4704ae4bf8d5e015",
+   "region": "Eurasia",
+   "source": "OC Media",
+   "title": "EU removes Georgia’s Kulevi refinery from sanctions list, says operator stopped using Russian oil",
+   "link": "https://oc-media.org/eu-removes-georgias-kulevi-refinery-from-sanctions-list-says-operator-stopped-using-russian-oil/",
+   "published": "Thu, 17 Dec 2026 13:30:46 +0000",
+   "ts": "2026-12-17T13:30:46+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "19a9ab07a619d40f",
+   "region": "Europe",
+   "source": "Balkan Insight",
+   "title": "Russian Despatch: Abrupt Change in Serbia Means Moscow Must Adapt",
+   "link": "https://balkaninsight.com/2026/12/17/russian-despatch-abrupt-change-in-serbia-means-moscow-must-adapt/bi/",
+   "published": "Thu, 17 Dec 2026 12:22:15 +0000",
+   "ts": "2026-12-17T12:22:15+00:00",
+   "matched": [
+    "regime change"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Serbia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "818a4a5b90cee9ac",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "EU Adopts 22nd Package of Sanctions Against Russia",
+   "link": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
+   "published": "Thu, 17 Dec 2026 12:09:21 GMT",
+   "ts": "2026-12-17T12:09:21+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "d55e40db1f4287c4",
    "region": "Global",
    "source": "UN News",
@@ -3086,6 +5204,162 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "f024b6daa71037f7",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
+   "link": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
+   "published": "Thu, 17 Dec 2026 11:46:20 GMT",
+   "ts": "2026-12-17T11:46:20+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "0782d55ab410c78e",
+   "region": "Eurasia",
+   "source": "Civil.ge",
+   "title": "EU Lifts Sanctions on Kulevi Refinery, Citing Progress on Stopping ‘Circumventing Behaviour’",
+   "link": "https://civil.ge/archives/764534",
+   "published": "Thu, 17 Dec 2026 11:22:02 +0000",
+   "ts": "2026-12-17T11:22:02+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "ade951d0273815ff",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Drone Attack Injures 5 in Ryazan as Russian Attacks Kill 8 in Ukraine",
+   "link": "https://www.themoscowtimes.com/2026/12/17/drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-in-ukraine-a812549",
+   "published": "Thu, 17 Dec 2026 11:01:16 GMT",
+   "ts": "2026-12-17T11:01:16+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "72ef2546b86b523c",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
+   "link": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/",
+   "published": "Thu, 17 Dec 2026 07:19:53 +0000",
+   "ts": "2026-12-17T07:19:53+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "21e58a632832abff",
+   "region": "Europe",
+   "source": "Balkan Insight",
+   "title": "Hague Verdicts Controversy Puts Kosovo’s Justice Commitments Under Spotlight",
+   "link": "https://balkaninsight.com/2026/12/17/hague-verdicts-controversy-puts-kosovos-justice-commitments-under-spotlight/bi/",
+   "published": "Thu, 17 Dec 2026 07:01:24 +0000",
+   "ts": "2026-12-17T07:01:24+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Kosovo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "517cb2618b0b90c2",
+   "region": "Southeast Asia",
+   "source": "The Irrawaddy",
+   "title": "EU Parliament Calls for More Myanmar Sanctions After Genocide Verdict",
+   "link": "https://www.irrawaddy.com/news/myanmars-crisis-the-world/eu-parliament-calls-for-more-myanmar-sanctions-after-genocide-verdict.html",
+   "published": "Thu, 17 Dec 2026 05:06:17 +0000",
+   "ts": "2026-12-17T05:06:17+00:00",
+   "matched": [
+    "sanctions",
+    "genocide"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "e240d183978698ab",
+   "region": "Pacific",
+   "source": "RNZ Pacific",
+   "title": "Tonga's drought state of emergency extended until January",
+   "link": "https://www.rnz.co.nz/news/pacific/3250307/tonga-s-drought-state-of-emergency-extended-until-january",
+   "published": "Thu, 17 Dec 2026 15:37:55 +1300",
+   "ts": "2026-12-17T02:37:55+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "ecc3c0d79f5f4d14",
    "region": "Maritime",
    "source": "The Maritime Executive",
@@ -3106,6 +5380,54 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "b5792d8d28c51a9f",
+   "region": "East Asia",
+   "source": "Hong Kong Free Press",
+   "title": "Hong Kong mulls mandatory 48-hour data breach reporting rule with large fines, amid surge in cyberattacks",
+   "link": "https://hongkongfp.com/2026/12/17/hong-kong-mulls-mandatory-48-hour-data-breach-reporting-rule-fines-up-to-hk8m-amid-surge-in-cyberattacks/",
+   "published": "Wed, 16 Dec 2026 23:43:51 +0000",
+   "ts": "2026-12-16T23:43:51+00:00",
+   "matched": [
+    "cyberattack",
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "452c6c0972cb9df5",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
+   "link": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
+   "published": "Wed, 16 Dec 2026 18:35:00 -0500",
+   "ts": "2026-12-16T23:35:00+00:00",
+   "matched": [
+    "terror attack",
+    "civilian casualties"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   },
   {
    "id": "38f20d7a8db2f155",
@@ -3158,6 +5480,95 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "f3c076b8aaf25d24",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Exclusive: State-Run Pollster Starts Asking Russians About Using Nuclear Weapons in Ukraine",
+   "link": "https://www.themoscowtimes.com/2026/12/16/exclusive-state-run-pollster-starts-asking-russians-about-using-nuclear-weapons-a812539",
+   "published": "Wed, 16 Dec 2026 10:59:03 GMT",
+   "ts": "2026-12-16T10:59:03+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "7154f00452472845",
+   "region": "Europe",
+   "source": "Notes from Poland",
+   "title": "Poland launches website to help public identify and report disinformation",
+   "link": "https://notesfrompoland.com/2026/12/16/poland-launches-website-to-help-public-identify-and-report-disinformation/",
+   "published": "Wed, 16 Dec 2026 09:40:44 +0000",
+   "ts": "2026-12-16T09:40:44+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Poland"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "bdd6edbc43d6a0ce",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "European Spy Agencies Carry Out Covert Cyberattacks Against Russia – De Volkskrant",
+   "link": "https://www.themoscowtimes.com/2026/12/15/european-spy-agencies-carry-out-covert-cyberattacks-against-russia-de-volkskrant-a812535",
+   "published": "Tue, 15 Dec 2026 17:31:47 GMT",
+   "ts": "2026-12-15T17:31:47+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "488fd7c8aef47dc2",
+   "region": "Latin America",
+   "source": "Latin America Reports",
+   "title": "Venezuela releases political prisoners after ‘largest pardon in history’",
+   "link": "https://latinamericareports.com/venezuela-releases-political-prisoners-after-largest-pardon-in-history/15829/",
+   "published": "Tue, 15 Dec 2026 14:26:11 +0000",
+   "ts": "2026-12-15T14:26:11+00:00",
+   "matched": [
+    "political prisoners"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "8f21469eee8a250e",
    "region": "Global",
    "source": "UN News",
@@ -3202,6 +5613,117 @@
    "fetched_at": "2026-12-20T03:22:20+00:00"
   },
   {
+   "id": "2f85855b06bea6dc",
+   "region": "South America",
+   "source": "Colombia Reports",
+   "title": "“Friends” of Colombia’s former president and opposition leader “want to kill me”: De la Espriella",
+   "link": "https://colombiareports.com/friends-of-colombias-former-president-and-opposition-leader-want-to-kill-me-de-la-espriella/",
+   "published": "Thu, 10 Dec 2026 14:47:46 +0000",
+   "ts": "2026-12-10T14:47:46+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Colombia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "116420241b39eba2",
+   "region": "South America",
+   "source": "Colombia Reports",
+   "title": "Drone attack in northeast Colombia: 2 dead, 15 injured",
+   "link": "https://colombiareports.com/drone-attack-in-northeast-colombia-2-dead-15-injured/",
+   "published": "Thu, 10 Dec 2026 12:26:00 +0000",
+   "ts": "2026-12-10T12:26:00+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Colombia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "6a0ab8b86cae9276",
+   "region": "Latin America",
+   "source": "Latin America Reports",
+   "title": "Families of Venezuela political prisoners call for liberation before Christmas",
+   "link": "https://latinamericareports.com/families-of-venezuela-political-prisoners-call-for-liberation/15781/",
+   "published": "Mon, 07 Dec 2026 18:44:24 +0000",
+   "ts": "2026-12-07T18:44:24+00:00",
+   "matched": [
+    "political prisoners"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "6dd874653d31cb45",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "'You have shown us the meaning of community': Anthony Albanese speaks at Bondi anniversary – video",
+   "link": "https://www.theguardian.com/australia-news/video/2026/dec/06/anthony-albanese-bondi-beach-terror-attack-anniversary-video",
+   "published": "Sun, 06 Dec 2026 12:38:23 GMT",
+   "ts": "2026-12-06T12:38:23+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
+   "id": "db8f6855e1ae98a8",
+   "region": "Latin America",
+   "source": "InSight Crime",
+   "title": "Costa Rica Seeks Extradition of Caribbean Cartel Boss’s Wife From UK",
+   "link": "https://insightcrime.org/news/costa-rica-extradition-wife-caribbean-cartel-shock/",
+   "published": "Wed, 25 Nov 2026 20:20:31 +0000",
+   "ts": "2026-11-25T20:20:31+00:00",
+   "matched": [
+    "extradition"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Costa Rica",
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
+  },
+  {
    "id": "a8a70b7d510aa473",
    "region": "MENA",
    "source": "Jerusalem Post",
@@ -3222,6 +5744,35 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
+  },
+  {
+   "id": "3fda85a40dc154ad",
+   "region": "Australia & NZ",
+   "source": "SBS News",
+   "title": "'Economic asphyxiation': US unveils sweeping new sanctions campaign in attempt to isolate Iran",
+   "link": "https://www.sbs.com.au/news/article/economic-asphyxiation-us-sanctions-campaign-isolate-iran/zaeknjsvf",
+   "published": "Mon, 24 Aug 2026 21:40:52 +0000",
+   "ts": "2026-08-24T21:40:52+00:00",
+   "matched": [
+    "peace talks",
+    "economic sanctions",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-20T10:30:05+00:00"
   }
  ]
 }
