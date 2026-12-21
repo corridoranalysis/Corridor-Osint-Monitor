@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T03:12:49+00:00",
+  "updated": "2026-12-21T08:44:40+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -314,7 +314,8 @@
    },
    "Ariana News": {
     "region": "South Asia",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 500"
    },
    "TOLOnews": {
     "region": "South Asia",
@@ -804,6 +805,557 @@
  },
  "items": [
   {
+   "id": "166291ddfdfc36a0",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "PM Shehbaz arrives in Oman for 2-day official visit",
+   "link": "https://www.dawn.com/news/2052759/pm-shehbaz-arrives-in-oman-for-2-day-official-visit",
+   "published": "Mon, 21 Dec 2026 13:34:49 +0500",
+   "ts": "2026-12-21T08:34:49+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Oman"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "47524380ffaf694b",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+   "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+   "published": "Mon, 21 Dec 2026 08:31:35 GMT",
+   "ts": "2026-12-21T08:31:35+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Spain"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "479633ea61c170bb",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Belgian tax authority hit by cyberattack affecting 600,000 people",
+   "link": "https://www.euronews.com/2026/12/21/belgian-tax-authority-hit-by-cyberattack-affecting-600000-people",
+   "published": "Mon, 21 Dec 2026 09:25:17 +0100",
+   "ts": "2026-12-21T08:25:17+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Belgium"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "e5712acbadf9c757",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "South Korean university students plan march against impeachment of top judge",
+   "link": "https://www.channelnewsasia.com/asia/south-korean-university-students-plan-march-against-impeachment-top-judge-6729196",
+   "published": "Mon, 21 Dec 2026 16:24:00 +0800",
+   "ts": "2026-12-21T08:24:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "4806f2d159ccc294",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Lawyers for South Korea’s top judge call impeachment ‘unconstitutional’",
+   "link": "https://www.straitstimes.com/asia/east-asia/lawyers-for-south-koreas-top-judge-call-impeachment-unconstitutional",
+   "published": "Mon, 21 Dec 2026 15:55:00 +0800",
+   "ts": "2026-12-21T07:55:00+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "544d583cd684801c",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Despite 'harsh' US sanctions, Iran doubles down",
+   "link": "https://www.newarab.com/news/despite-harsh-us-sanctions-iran-doubles-down",
+   "published": "Mon, 21 Dec 2026 07:40:22 +0000",
+   "ts": "2026-12-21T07:40:22+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "b3ed34d0efcf0e3d",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Remote SA residents travel hours to buy food after Woolworths cyber attack",
+   "link": "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492",
+   "published": "Mon, 21 Dec 2026 07:30:25 +0000",
+   "ts": "2026-12-21T07:30:25+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "575d2058906d7ceb",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition Vows Response to Houthis Attack on Jazan Port",
+   "link": "https://english.aawsat.com/node/5355095",
+   "published": "Mon, 21 Dec 2026 07:16:17 +0000",
+   "ts": "2026-12-21T07:16:17+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "251af3a562320fac",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US chip row damaged Singapore’s reputation, minister says",
+   "link": "https://www.scmp.com/week-asia/economics/article/3378834/us-chip-row-damaged-singapores-reputation-minister-says",
+   "published": "Mon, 21 Dec 2026 07:10:17 +0000",
+   "ts": "2026-12-21T07:10:17+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Singapore"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "4838be3e77421fc3",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "South Korean university students plan march against impeachment of top judge",
+   "link": "https://www.straitstimes.com/asia/south-korean-university-students-plan-march-against-impeachment-of-top-judge",
+   "published": "Mon, 21 Dec 2026 15:09:21 +0800",
+   "ts": "2026-12-21T07:09:21+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "1a06694536f2ca10",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Yemeni Children Caught Between Acute Malnutrition and Houthi Military Escalation",
+   "link": "https://english.aawsat.com/node/5355093",
+   "published": "Mon, 21 Dec 2026 06:58:02 +0000",
+   "ts": "2026-12-21T06:58:02+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "f04a4bcfc7959822",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(3rd LD) Constitutional Court holds full-bench meeting amid Jo's impeachment trial",
+   "link": "https://en.yna.co.kr/view/AEN20261221001453315",
+   "published": "Mon, 21 Dec 2026 15:38:15 +0900",
+   "ts": "2026-12-21T06:38:15+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "139375594790ff99",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
+   "link": "https://www.channelnewsasia.com/east-asia/south-korea-says-no-talks-us-troop-withdrawal-cuts-6728721",
+   "published": "Mon, 21 Dec 2026 13:57:05 +0800",
+   "ts": "2026-12-21T05:57:05+00:00",
+   "matched": [
+    "troop withdrawal"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "b48586c773cd6908",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(2nd LD) Constitutional Court set to hold full-bench deliberations amid Jo's impeachment trial",
+   "link": "https://en.yna.co.kr/view/AEN20261221001452315",
+   "published": "Mon, 21 Dec 2026 14:48:05 +0900",
+   "ts": "2026-12-21T05:48:05+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "96316d26c7ef943e",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
+   "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+   "published": "Mon, 21 Dec 2026 05:45:55 GMT",
+   "ts": "2026-12-21T05:45:55+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "0400f7d1a6b7ce5a",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Drone attacks reported across southern Russia, Krasnodar advises children to stay home from school",
+   "link": "https://kyivindependent.com/drone-attacks-reported-across-southern-russia-krasnodar-advises-children-to-stay-home-from-school/",
+   "published": "Mon, 21 Dec 2026 05:45:28 GMT",
+   "ts": "2026-12-21T05:45:28+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "58b29714dbd855d9",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "UN: Drone Strikes on Sudan Displacement Camp Reportedly Kill Dozens",
+   "link": "https://english.aawsat.com/node/5355077",
+   "published": "Mon, 21 Dec 2026 05:43:46 +0000",
+   "ts": "2026-12-21T05:43:46+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "e682ae81a09a847b",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Yemeni Government Forces Repel Houthi Attacks on Taiz",
+   "link": "https://english.aawsat.com/node/5355074",
+   "published": "Mon, 21 Dec 2026 05:34:04 +0000",
+   "ts": "2026-12-21T05:34:04+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "0c8ee9d7fbe6ec2b",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 05:29:11 GMT",
+   "ts": "2026-12-21T05:29:11+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "DR Congo",
+    "Burundi"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "339251766dec0dc5",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "European investigators to help Serbia establish cause of deadly explosion",
+   "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 05:14:59 GMT",
+   "ts": "2026-12-21T05:14:59+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Serbia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "a0eca9e4b0e401d4",
+   "region": "Sub-Saharan Africa",
+   "source": "Nile Post",
+   "title": "Rwizi Police Dismiss Political Claims Over Mbarara Truck Drivers&#039; Road Blockade",
+   "link": "https://nilepost.co.ug/news/396047/rwizi-police-dismiss-political-claims-over-mbarara-truck-drivers-road-blockade",
+   "published": "Mon, 21 Dec 2026 07:17:57 +0300",
+   "ts": "2026-12-21T04:17:57+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "1e1b0911087e0923",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+   "link": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+   "published": "Mon, 21 Dec 2026 04:00:04 +0000",
+   "ts": "2026-12-21T04:00:04+00:00",
+   "matched": [
+    "Taiwan Strait"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China",
+    "Taiwan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "74f91b975bea3532",
+   "region": "Southeast Asia",
+   "source": "Rappler",
+   "title": "Ending the cycle of impeachments",
+   "link": "https://www.rappler.com/voices/thought-leaders/ending-impeachments-cycles/",
+   "published": "Mon, 21 Dec 2026 11:58:46 +0800",
+   "ts": "2026-12-21T03:58:46+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "95934c0147a45aeb",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Iran imported gold at start of conflict in preparation for weathering economic blockade - report",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-918829",
+   "published": "Mon, 21 Dec 2026 03:19:47 GMT",
+   "ts": "2026-12-21T03:19:47+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "dd8794592725485e",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Israeli forces resume air strikes, tank shelling in Gaza",
+   "link": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
+   "published": "Mon, 21 Dec 2026 08:15:51 +0500",
+   "ts": "2026-12-21T03:15:51+00:00",
+   "matched": [
+    "drone strike",
+    "airstrike",
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
    "id": "1fcebc0b29c39ea0",
    "region": "South America",
    "source": "MercoPress",
@@ -824,6 +1376,30 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "3ee84d448e1aac49",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
+   "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
+   "published": "Mon, 21 Dec 2026 03:03:56 +0000",
+   "ts": "2026-12-21T03:03:56+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
   },
   {
    "id": "794e5273f32a2e2f",
@@ -915,6 +1491,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "7cd81325587e8093",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Cyberattack disrupts Libyan state websites",
+   "link": "https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/",
+   "published": "Mon, 21 Dec 2026 02:18:00 +0000",
+   "ts": "2026-12-21T02:18:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Libya"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
   },
   {
    "id": "ab41f8acc9c36897",
@@ -1112,6 +1710,29 @@
    "fetched_at": "2026-12-21T01:58:12+00:00"
   },
   {
+   "id": "ea7fa8961fc89017",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Saudi Coalition says Houthis attack port facility in Saudi Arabia’s Jazan province",
+   "link": "https://tribune.com.pk/story/2646651/houthis-attack-port-facility-in-saudi-arabias-jazan-province-coalition",
+   "published": "Mon, 21 Dec 26 06:12:01 +0500",
+   "ts": "2026-12-21T01:12:01+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
    "id": "099f664789035897",
    "region": "East Asia",
    "source": "Japan Times",
@@ -1266,6 +1887,30 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "d64c8fb475088b8f",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Tanker struck by unidentified projectile in Strait of Hormuz: UK maritime agency",
+   "link": "https://tribune.com.pk/story/2646648/tanker-struck-by-unidentified-projectile-in-strait-of-hormuz-uk-maritime-agency-1",
+   "published": "Mon, 21 Dec 26 04:32:50 +0500",
+   "ts": "2026-12-20T23:32:50+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-21T08:44:40+00:00"
   },
   {
    "id": "fb4521f3ac0c5674",
