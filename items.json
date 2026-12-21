@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T01:58:12+00:00",
+  "updated": "2026-12-21T03:12:49+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -328,7 +328,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -516,7 +516,7 @@
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -803,6 +803,267 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "1fcebc0b29c39ea0",
+   "region": "South America",
+   "source": "MercoPress",
+   "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
+   "link": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+   "published": "Mon, 21 Dec 2026 03:09:00 GMT",
+   "ts": "2026-12-21T03:09:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "794e5273f32a2e2f",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "21 Indian seafarers safe after drone attack on tanker off Iraq",
+   "link": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
+   "published": "Mon, 21 Dec 2026 08:19:07 +0530",
+   "ts": "2026-12-21T02:49:07+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "India",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "67d2156436269cfa",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
+   "link": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
+   "published": "Mon, 21 Dec 2026 02:25:42 GMT",
+   "ts": "2026-12-21T02:25:42+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "7b0a8b7aca4997c3",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Saudi-led coalition releases video of Houthi missile interceptions",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 02:25:07 +0000",
+   "ts": "2026-12-21T02:25:07+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "9ff36459a30593d3",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Shehbaz takes 170 firms to Oman for business forum",
+   "link": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
+   "published": "Mon, 21 Dec 2026 07:21:02 +0500",
+   "ts": "2026-12-21T02:21:02+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Oman"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "ab41f8acc9c36897",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
+   "link": "https://www.straitstimes.com/asia/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts",
+   "published": "Mon, 21 Dec 2026 10:16:21 +0800",
+   "ts": "2026-12-21T02:16:21+00:00",
+   "matched": [
+    "troop withdrawal"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "1e214934878eebf6",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "IMF pushes govt for sweeping tax reforms",
+   "link": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+   "published": "Mon, 21 Dec 2026 07:15:05 +0500",
+   "ts": "2026-12-21T02:15:05+00:00",
+   "matched": [
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "1670e495e9daad3e",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
+   "link": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
+   "published": "Mon, 21 Dec 2026 07:41:54 +0530",
+   "ts": "2026-12-21T02:11:54+00:00",
+   "matched": [
+    "troop withdrawal"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "0b09f17f046a4522",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) Constitutional Court set to hold full-bench deliberations amid Jo's impeachment trial",
+   "link": "https://en.yna.co.kr/view/AEN20261221001451315",
+   "published": "Mon, 21 Dec 2026 11:09:41 +0900",
+   "ts": "2026-12-21T02:09:41+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "e714c7eb1e6098b5",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "How to lock down your money in preparation for a cyber attack",
+   "link": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
+   "published": "Mon, 21 Dec 2026 02:00:41 +0000",
+   "ts": "2026-12-21T02:00:41+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "5a6e40f5d488389d",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+   "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+   "published": "Mon, 21 Dec 2026 02:00:16 GMT",
+   "ts": "2026-12-21T02:00:16+00:00",
+   "matched": [
+    "protesters killed"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
+  {
+   "id": "f811cd27b5152ed4",
+   "region": "Pacific",
+   "source": "RNZ Pacific",
+   "title": "Saipan declares emergency over fire at island’s only landfill",
+   "link": "https://www.rnz.co.nz/news/pacific/3297744/saipan-declares-emergency-over-fire-at-island-s-only-landfill",
+   "published": "Mon, 21 Dec 2026 14:50:13 +1300",
+   "ts": "2026-12-21T01:50:13+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T03:12:49+00:00"
+  },
   {
    "id": "946ea14af4a0b322",
    "region": "Global",
