@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-20T22:44:28+00:00",
+  "updated": "2026-12-21T01:58:12+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -328,7 +328,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -516,7 +516,7 @@
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -804,6 +804,229 @@
  },
  "items": [
   {
+   "id": "946ea14af4a0b322",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "US Senate passes chip export controls amid Nvidia scandal",
+   "link": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 01:46:28 +0000",
+   "ts": "2026-12-21T01:46:28+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "9fb8c5c5d8669153",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+   "link": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
+   "published": "Mon, 21 Dec 2026 07:15:52 +0530",
+   "ts": "2026-12-21T01:45:52+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "UKMTO"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "099f664789035897",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "AI chip export controls pass U.S. Senate in measure aimed at China",
+   "link": "https://www.japantimes.co.jp/business/2026/12/21/tech/ai-chip-us-senate-china/",
+   "published": "Mon, 21 Dec 2026 09:40:00 +0900",
+   "ts": "2026-12-21T00:40:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "2a81908e3111e192",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Cyberattack targets Libya’s government websites, disrupts services",
+   "link": "https://www.aljazeera.com/news/2026/12/21/cyberattack-targets-libyas-government-websites-disrupts-services?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 00:37:47 +0000",
+   "ts": "2026-12-21T00:37:47+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Libya"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "78bb92bf9f42bd4c",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Wave of data breaches hits Israel, raising fears of widespread scams using stolen information",
+   "link": "https://www.jpost.com/israel-news/article-918825",
+   "published": "Mon, 21 Dec 2026 00:25:26 GMT",
+   "ts": "2026-12-21T00:25:26+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "12a29e77bec54b35",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Hopeson Adorye calls for youth inclusion in peace talks after receiving ambassadorial honour",
+   "link": "https://www.myjoyonline.com/hopeson-adorye-calls-for-youth-inclusion-in-peace-talks-after-receiving-ambassadorial-honour/",
+   "published": "Mon, 21 Dec 2026 00:21:36 +0000",
+   "ts": "2026-12-21T00:21:36+00:00",
+   "matched": [
+    "peace talks",
+    "UN Security Council resolution"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "6f3b420e3fbdc8d1",
+   "region": "Global",
+   "source": "DW",
+   "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+   "link": "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Mon, 21 Dec 2026 00:21:00 GMT",
+   "ts": "2026-12-21T00:21:00+00:00",
+   "matched": [
+    "gunmen"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Colombia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "ac93e96a4bf7a46d",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Constitutional Court set to hold full-bench deliberations amid Jo's impeachment trial",
+   "link": "https://en.yna.co.kr/view/AEN20261221001400315",
+   "published": "Mon, 21 Dec 2026 09:06:19 +0900",
+   "ts": "2026-12-21T00:06:19+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "055273d91af1fb58",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Araghchi says Iranians will not kneel despite US sanctions",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/21/iran-war-live-araghchi-says-iranians-will-not-kneel-despite-us-sanctions?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 00:00:00 +0000",
+   "ts": "2026-12-21T00:00:00+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
+   "id": "fb4521f3ac0c5674",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Microsoft’s Satya Nadella’s says cyberattacks are entering a dangerous new era with artificial intelligence",
+   "link": "https://www.hindustantimes.com/world-news/us-news/microsofts-satya-nadella-s-says-cyberattacks-are-entering-a-dangerous-new-era-with-artificial-intelligence-101797804699912.html",
+   "published": "Mon, 21 Dec 2026 04:05:41 +0530",
+   "ts": "2026-12-20T22:35:41+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
+  },
+  {
    "id": "80f5ba57818f5142",
    "region": "South Asia",
    "source": "Hindustan Times",
@@ -876,6 +1099,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T22:44:28+00:00"
+  },
+  {
+   "id": "56ecb3b5cf986eeb",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Russian shelling kills 4 as Ukraine attacks landmark Crimea bridge",
+   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
+   "published": "Sun, 20 Dec 2026 20:36:16 +0000",
+   "ts": "2026-12-20T20:36:16+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-21T01:58:12+00:00"
   },
   {
    "id": "6e1cad79a6d0aa4a",
