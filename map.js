@@ -191,6 +191,14 @@ function renderMapData() {
   $("map-status").textContent = rows.filter(r => !r[3]).length + " countries and " + rows.filter(r => r[3]).length + " sea areas with activity in the selected window";
 }
 
+function applyLayerParam() {       // e.g. monitor.html#map&layers=seas,chokepoints
+  const l = hashInfo().params.layers;
+  if (!l) return;
+  const want = l.split(",");
+  Object.keys(MAP_LAYERS).forEach(k => { MAP_LAYERS[k] = want.includes(k); });
+  document.querySelectorAll("[data-layer]").forEach(b => b.classList.toggle("on", MAP_LAYERS[b.dataset.layer]));
+}
+
 async function openMap() {
   if (MAP) { MAP.resize(); renderMapData(); return; }
   if (MAP_LOADING) return;
@@ -199,6 +207,7 @@ async function openMap() {
     $("map-status").textContent = "loading the map…";
     const css = document.createElement("link"); css.rel = "stylesheet"; css.href = MAPLIBRE_BASE + "maplibre-gl.css"; document.head.appendChild(css);
     MAPLIB = await import(MAPLIBRE_BASE + "maplibre-gl.mjs");
+    applyLayerParam();
     MAP = new MAPLIB.Map({ container: "map", style: mapStyle(MAP_BASE), bounds: DEFAULT_BOUNDS,
                            fitBoundsOptions: { padding: 10 }, attributionControl: { compact: true }, dragRotate: false });
     MAP.addControl(new MAPLIB.NavigationControl({ showCompass: false }), "top-right");
@@ -221,4 +230,4 @@ async function openMap() {
   }
 }
 
-if (location.hash === "#map") openMap();    // direct link to the Map tab
+if (hashInfo().tab === "map") openMap();    // direct link to the Map tab

@@ -2,633 +2,201 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Corridor OSINT Monitor</title>
-<meta name="description" content="Open-source geopolitical monitoring of MENA, South Asia and the adjacent seas, from the Mediterranean to the Bay of Bengal.">
-<meta property="og:title" content="Corridor OSINT Monitor">
-<meta property="og:description" content="Open-source geopolitical monitoring of MENA, South Asia and the adjacent seas.">
+<title>Corridor Analysis | Open-source geopolitical monitoring of MENA and South Asia</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Corridor Analysis monitors political, security and maritime developments across the Middle East, North Africa, South Asia and the seas between them, from open sources.">
+<meta property="og:title" content="Corridor Analysis">
+<meta property="og:description" content="Open-source geopolitical monitoring from the Mediterranean to the Bay of Bengal.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-  :root { color-scheme: dark; --bg:#05090c; --card:#0b1317; --text:#d4e7ee; --muted:#6f8f9c; --line:#16303a; --accent:#22d3ee; --accent-text:#031a20; --tag:#0c2b34; --tag-text:#67e8f9;
-    --lvl-low:#22c55e; --lvl-guarded:#eab308; --lvl-elevated:#f97316; --lvl-high:#ef4444; --lvl-severe:#ff2d6f; }
-  body { margin:0; background:var(--bg); color:var(--text); font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; line-height:1.45; }
-  .wrap { max-width:860px; margin:0 auto; padding:20px 16px 40px; position:relative; }
-  h1 { font-size:18px; margin:0 0 4px; color:var(--accent); }
-  .cursor { display:inline-block; width:9px; height:1em; background:var(--accent); vertical-align:text-bottom; animation:blink 1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity:0; } }
-  .updated { font-size:12px; color:var(--muted); }
-  .stats { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:14px 0; }
-  @media (max-width:560px) { .stats { grid-template-columns:repeat(2,1fr); } }
-  .trow { display:grid; grid-template-columns:110px 1fr 340px; gap:8px; align-items:center; padding:3px 0; cursor:pointer; font-size:12px; }
-  .trow:hover .tname { color:var(--accent); }
-  .tbar { height:8px; background:var(--line); }
-  .tbar i { display:block; height:100%; }
-  @media (max-width:560px) { .trow { grid-template-columns:100px 1fr; } .tval { grid-column:1 / -1; } }
-  .ctag { background:transparent; border:1px solid var(--line); color:var(--text); cursor:pointer; }
-  .note { margin-top:8px; line-height:1.5; }
-  .tabs { display:flex; gap:6px; margin:12px 0; }
-  .tab { padding:6px 14px; border:1px solid var(--line); background:var(--card); color:var(--text); text-decoration:none; font-size:13px; }
-  .tab.on { background:var(--accent); color:var(--accent-text); border-color:var(--accent); font-weight:700; }
-  .subh { font-size:16px; color:var(--accent); margin:14px 0 6px; }
-  .subp { line-height:1.6; font-size:14px; }
-  .subbtn { display:inline-block; padding:10px 18px; background:var(--accent); color:var(--accent-text); font-weight:700; text-decoration:none; margin:8px 0 14px; }
-  .sublist { line-height:1.7; font-size:13px; color:var(--muted); padding-left:18px; }
-  .scope { display:flex; gap:6px; flex-wrap:wrap; margin:0 0 12px; }
-  .scopebtn { padding:5px 12px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:12px; cursor:pointer; }
-  .scopebtn.on { border-color:var(--accent); color:var(--accent); font-weight:700; }
-  .tagline { font-size:13px; color:var(--muted); margin:0 0 4px; }
-  .stag { color:var(--accent); }
-  #map { height:68vh; min-height:420px; border:1px solid var(--line); background:var(--card); }
-  .mk { border:2px solid; border-radius:50%; box-sizing:border-box; cursor:pointer; }
-  .mk.sea { background:transparent; border-width:3px; }
-  .mklab { position:absolute; top:100%; left:50%; transform:translateX(-50%); font-size:10px; white-space:nowrap; color:#fff; text-shadow:0 0 3px #000, 0 0 3px #000; pointer-events:none; }
-  .maplegend { display:flex; flex-wrap:wrap; gap:12px; font-size:12px; color:var(--muted); margin:8px 0; }
-  .maplegend span::before { content:""; display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--c); margin-right:5px; vertical-align:middle; }
-  .maplegend .lgsea::before { background:transparent; border:2px solid var(--muted); box-sizing:border-box; }
-  .maplibregl-popup .maplibregl-popup-content { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:0; font-family:inherit; font-size:12px; padding:10px 12px; }
-  .maplibregl-popup-anchor-top .maplibregl-popup-tip { border-bottom-color:var(--card); }
-  .maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color:var(--card); }
-  .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color:var(--card); }
-  .maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color:var(--card); }
-  .maplibregl-popup-close-button { color:var(--text); }
-  .pmeta { font-size:11px; color:var(--muted); margin:2px 0 6px; }
-  .plink { display:block; color:var(--text); text-decoration:none; font-weight:600; margin-top:6px; }
-  .plink:hover { color:var(--accent); }
-  .subtop { position:absolute; right:16px; top:20px; padding:6px 14px; background:var(--accent); color:var(--accent-text); font-weight:700; font-size:13px; text-decoration:none; }
-  .brow { padding:6px 0; border-bottom:1px solid var(--line); font-size:13px; }
-  .brow a { color:var(--text); text-decoration:none; font-weight:600; }
-  .brow a:hover { color:var(--accent); }
-  .mapwrap { display:grid; grid-template-columns:1fr 300px; gap:10px; }
-  #mapside { max-height:68vh; overflow:auto; border:1px solid var(--line); background:var(--card); padding:8px 10px; }
-  .sidehead { display:block; margin-bottom:6px; color:var(--accent); font-size:12px; }
-  .sideitem { padding:6px 0; border-bottom:1px solid var(--line); font-size:12px; }
-  @media (max-width:760px) { .mapwrap { grid-template-columns:1fr; } #mapside { max-height:40vh; } .subtop { top:14px; } h1 { padding-right:96px; } }
-  .mk.pulse { animation:pulse 1.8s infinite; }
-  @keyframes pulse { 0% { box-shadow:0 0 0 0 currentColor; } 100% { box-shadow:0 0 0 14px transparent; } }
-  .mk.ref { border:2px solid var(--muted); border-radius:2px; rotate:45deg; background:transparent; }
-  .mk.ref .mklab { rotate:-45deg; color:var(--muted); }
-  .maplegend .lgref::before { background:transparent; border:2px solid var(--muted); border-radius:2px; box-sizing:border-box; }
-  .linkbtn { background:none; border:none; color:var(--accent); padding:6px 0; cursor:pointer; font:inherit; font-size:12px; }
-  .ttrend { white-space:nowrap; }
-  .ncard { border:1px solid var(--line); background:var(--card); padding:10px 12px; margin:8px 0; }
-  .ntitle { color:var(--text); }
-  .nmeta { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:4px 0; font-size:12px; color:var(--muted); }
-  .nlevel { border:1px solid; padding:0 6px; font-weight:700; }
-  .nbody { margin:6px 0; line-height:1.5; color:var(--text); font-size:13px; }
-  .nmore summary { cursor:pointer; color:var(--accent); font-size:12px; }
-  .nlinks { font-size:12px; color:var(--muted); }
-  .nlinks a { color:var(--accent); }
-  .stat { background:var(--card); border:1px solid var(--line); padding:10px 12px; }
-  .stat b { display:block; font-size:22px; color:var(--accent); }
-  .stat span { font-size:12px; color:var(--muted); }
-  .controls { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:10px; }
-  input, select, button { padding:9px 11px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-size:14px; }
-  button { cursor:pointer; }
-  #q { flex:1; min-width:160px; }
-  .chip { display:inline-block; padding:3px 10px; margin:0 6px 6px 0; background:var(--card); border:1px solid var(--line); font-size:13px; cursor:pointer; user-select:none; }
-  .chip.on { background:var(--accent); border-color:var(--accent); color:var(--accent-text); }
-  #count { font-size:12px; color:var(--muted); margin:6px 0; }
-  .item { background:var(--card); border:1px solid var(--line); padding:12px 14px; margin-bottom:8px; }
-  .item a { color:var(--text); text-decoration:none; font-weight:600; }
-  .item a:hover { color:var(--accent); }
-  .meta { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:6px; font-size:12px; color:var(--muted); }
-  .tag { padding:1px 8px; background:var(--tag); color:var(--tag-text); }
-  .tag.hi { background:var(--lvl-high); color:#fff; font-weight:700; }
-  .msg { text-align:center; color:var(--muted); padding:30px 0; }
-  #more { display:block; margin:14px auto; }
-  #err { padding:8px 12px; border:1px solid #7f1d1d; color:#fca5a5; font-size:13px; margin:12px 0; }
-  details { margin:8px 0; font-size:12px; color:var(--muted); }
-  summary { cursor:pointer; }
-  #hlist div { padding:2px 0; }
-  footer { margin-top:24px; font-size:12px; color:var(--muted); text-align:center; }
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306090d'/%3E%3Cpath d='M9 26 L14 6 M18 26 L23 6' stroke='%2322d3ee' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<div class="wrap">
-  <a href="#subscribe" class="subtop">Subscribe</a>
-  <h1>&gt; Corridor OSINT Monitor <span class="cursor"></span></h1>
-  <div class="tagline" id="tagline"></div>
-  <div class="updated">last update: <span id="updated">…</span></div>
-  <div class="updated" id="checked-row" hidden>last checked: <span id="checked"></span></div>
-  <nav class="tabs"><a id="tab-monitor" class="tab on" href="#monitor">Monitor</a><a id="tab-map" class="tab" href="#map">Map</a><a id="tab-subscribe" class="tab" href="#subscribe">Subscribe</a></nav>
-  <div id="view-monitor">
-  <div class="scope"><button class="scopebtn on" id="scope-focus">Focus: MENA · South Asia · seas</button><button class="scopebtn" id="scope-context">Global context</button><button class="scopebtn" id="scope-all">Everything</button></div>
-  <div class="scope" id="subregions"></div>
-  <details id="brief" open><summary id="bsum"></summary><div id="blist"></div></details>
-  <div id="err" hidden>Could not load items.json. It may not exist yet. Run the workflow once from the Actions tab.</div>
+<body data-page="index">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
 
-  <div class="stats">
-    <div class="stat"><b id="s-total">0</b><span>items tracked</span></div>
-    <div class="stat"><b id="s-sources">0</b><span>sources reachable</span></div>
-    <div class="stat"><b id="s-kw">0</b><span>phrases tracked</span></div>
-    <div class="stat"><b id="s-threat">0</b><span id="s-threat-l">global threat</span></div>
-  </div>
-  <details id="health" hidden><summary id="hsum"></summary><div id="hlist"></div></details>
-  <details id="threat" open><summary>country threat levels (last 72 hours, click a country to filter)</summary>
-    <div id="tlist"></div>
-    <div class="note">How the score works: each story from the last 72 hours counts by its theme (armed conflict and weapons count most), doubles if it is HIGH priority, and fades with a 24-hour half-life. Stories an outlet publishes about its own country count half, and only outside outlets count as independent confirmation. The global figure is the average of the ten highest country scores. Arrows compare with 24 hours ago (they appear once a day of history is stored). Scores run 0 to 100: Low, Guarded, Elevated, High, Severe. This measures recent news volume and severity from the monitored sources. It is not a prediction and not an assessment of real-world risk.</div>
-  </details>
-
-  <details id="seas" open><summary>maritime activity (last 72 hours, click a sea area to filter)</summary><div id="slist"></div></details>
-
-  <details id="notes" open hidden><summary id="nsum"></summary><div id="nlist"></div></details>
-
-  <div class="controls">
-    <input id="q" placeholder="search headlines…" aria-label="Search headlines">
-    <select id="region" aria-label="Filter by region"><option value="">all regions</option></select>
-    <select id="country" aria-label="Filter by country"><option value="">all countries</option></select>
-    <select id="sea" aria-label="Filter by sea area"><option value="">all sea areas</option></select>
-    <select id="source" aria-label="Filter by source"><option value="">all sources</option></select>
-  </div>
-  <div id="chips"></div>
-  <div id="count"></div>
-  <div id="list"></div>
-  <button id="more" hidden>show more</button>
-  </div>
-  <div id="view-map" hidden>
-    <div class="scope"><button class="scopebtn on" id="mscope-focus">Focus: MENA · South Asia · seas</button><button class="scopebtn" id="mscope-context">Global context</button><button class="scopebtn" id="mscope-all">Everything</button></div>
-    <div class="scope" id="mapsubs"></div>
-    <div class="scope"><button class="scopebtn on" data-base="dark">Dark</button><button class="scopebtn" data-base="streets">Streets</button><button class="scopebtn" data-base="sat">Satellite (NASA)</button><button class="scopebtn" id="seamarks">Seamarks</button></div>
-    <div class="scope"><button class="scopebtn on" data-layer="countries">Countries</button><button class="scopebtn on" data-layer="seas">Sea areas</button><button class="scopebtn on" data-layer="chokepoints">Chokepoints</button><button class="scopebtn" data-layer="high">HIGH only</button></div>
-    <div class="controls"><input id="mapsearch" list="maplist" placeholder="find a country or sea area…" aria-label="Find a place on the map"><datalist id="maplist"></datalist><select id="mapwindow" aria-label="Time window"><option value="6">last 6 hours</option><option value="24">last 24 hours</option><option value="72" selected>last 72 hours</option></select></div>
-    <div class="updated" id="map-status"></div>
-    <div class="mapwrap"><div id="map"></div><div id="mapside"></div></div>
-    <div class="maplegend"><span style="--c:var(--lvl-low)">Low</span><span style="--c:var(--lvl-guarded)">Guarded</span><span style="--c:var(--lvl-elevated)">Elevated</span><span style="--c:var(--lvl-high)">High</span><span style="--c:var(--lvl-severe)">Severe</span><span class="lgsea">ring = sea area</span><span class="lgref">small square = quiet chokepoint</span></div>
-    <div class="note">Click a marker for its latest stories, or a story in the side list to fly to it. Pulsing markers have HIGH-priority stories. Markers sit at the centre of a country or sea area, not at the exact place of an event. Satellite imagery is NASA GIBS (about 250 m per pixel, not sub-metre). Seamarks (buoys, lights, ports) come from OpenSeaMap and switch the map to its light look.</div>
-  </div>
-  <div id="view-subscribe" hidden>
-    <h2 class="subh">Get alerts by email</h2>
-    <p class="subp">Subscribe to a short email whenever new <b>HIGH-priority</b> stories appear in the monitor: coups, martial law, missile tests, internet shutdowns and similar events, each with its country and a link to the original report.</p>
-    <a id="sub-btn" class="subbtn" href="#" target="_blank" rel="noopener noreferrer" hidden>Subscribe by email</a>
-    <div id="sub-missing" class="note">Email alerts are opening soon. Check back shortly.</div>
-    <div class="ncard">
-      <b class="ntitle">What an alert looks like</b>
-      <p class="nbody"><b>Pakistan, India</b>: Border clash reported along the Line of Control<br><span class="nmeta">Dawn | border clash</span></p>
-      <p class="nbody"><b>Niger</b>: Coup attempt as troops seize state broadcaster<br><span class="nmeta">Africanews | coup attempt</span></p>
+<section class="sec hero">
+  <div class="wrap">
+    <span class="live"><i></i> Live &nbsp;·&nbsp; <span id="live-updated">loading…</span></span>
+    <h1>The Mediterranean to the Bay of Bengal, in one live picture.</h1>
+    <p class="lead">Corridor Analysis monitors political, security and maritime developments across the Middle East, North Africa, South Asia and the seas between them, from open sources, updated through the day.</p>
+    <div class="btnrow">
+      <a class="btn primary" href="monitor.html#map">Open the live map</a>
+      <a class="btn ghost" href="trackers.html">Browse trackers</a>
     </div>
-    <ul class="sublist">
-      <li>At most one email every 6 hours, and only when new HIGH-priority stories appear.</li>
-      <li>Every email has an unsubscribe link. Your address is held by the email provider, not on this site.</li>
-      <li>Alerts are <b>automatic keyword matches from public sources</b>. They are not verified and are not advice.</li>
-    </ul>
+    <div class="stats4" aria-live="polite">
+      <div class="stat"><b id="st-high">–</b><span>HIGH-priority stories, last 24 h</span></div>
+      <div class="stat"><b id="st-countries">–</b><span>countries with activity</span></div>
+      <div class="stat"><b id="st-seas">–</b><span>sea areas with activity</span></div>
+      <div class="stat"><b id="st-sources">–</b><span>sources reachable</span></div>
+    </div>
+    <p class="fine" id="live-note"></p>
   </div>
-  <footer>headlines and links from public RSS feeds · content belongs to the original publishers · matched automatically by keyword; threat scores reflect news volume, not verified facts</footer>
-</div>
+</section>
 
+<section class="sec light" id="live-picture">
+  <div class="wrap">
+    <span class="eyebrow">Live picture</span>
+    <h2>Where reporting is most intense right now</h2>
+    <p class="lead">Scores combine how much is being reported, how severe it is and how many outside outlets confirm it. They describe attention, not outcomes, and are not forecasts.</p>
+    <div class="grid2" style="margin-top:34px">
+      <div class="panel"><h3>Countries</h3><div id="top-countries"><p class="empty">Loading…</p></div></div>
+      <div class="panel"><h3>Seas and chokepoints</h3><div id="top-seas"><p class="empty">Loading…</p></div></div>
+    </div>
+    <div class="btnrow"><a class="btn primary" href="monitor.html#map">Explore on the map</a><a class="btn ghost" href="methodology.html">How scores work</a></div>
+  </div>
+</section>
+
+<section class="sec dark" id="chokepoints">
+  <div class="wrap">
+    <span class="eyebrow">Corridors</span>
+    <h2>Strategic chokepoints we monitor</h2>
+    <p class="lead">Narrow waters where shipping, energy and security meet. Each one is tracked on the live map with the latest reporting.</p>
+    <div class="chokes" id="chokes"></div>
+  </div>
+</section>
+
+<section class="sec light" id="what-we-do">
+  <div class="wrap">
+    <span class="eyebrow">What we do</span>
+    <h2>Monitoring that starts with the region, not the headline</h2>
+    <div class="grid3" style="margin-top:34px">
+      <div class="card"><div class="num">01</div><h3>Regional monitoring</h3><p>More than a hundred public sources, tagged by country, sea area and theme, with the focus on MENA and South Asia.</p></div>
+      <div class="card"><div class="num">02</div><h3>Maritime and corridor watch</h3><p>Sea areas and chokepoints on a live map, from the Mediterranean to the Strait of Malacca.</p></div>
+      <div class="card"><div class="num">03</div><h3>Analyst notes</h3><p>Our own assessments sit beside the automated picture, each with a confidence level and its sources.</p></div>
+      <div class="card"><div class="num">04</div><h3>Email alerts</h3><p>A short email when new HIGH-priority stories appear, with the country and a link to the original report.</p></div>
+      <div class="card"><div class="num">05</div><h3>Custom trackers</h3><p>A tracker for a specific country, corridor or question, built on the same engine. Request one below.</p></div>
+      <div class="card"><div class="num">06</div><h3>Briefings on request</h3><p>A written briefing on the topic you need covered, delivered by email.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="method">
+  <div class="wrap">
+    <span class="eyebrow">Method</span>
+    <h2>From open sources to a structured picture</h2>
+    <div class="grid3" style="margin-top:34px">
+      <div class="step"><div class="n">COLLECT</div><h3>Public reporting</h3><p>News outlets, regional press, shipping media and analysis, read through their public feeds every half hour or so.</p></div>
+      <div class="step"><div class="n">STRUCTURE</div><h3>Themes, places, seas</h3><p>Stories are matched to a list of security, political, economic and maritime indicators, then tagged by country and sea area.</p></div>
+      <div class="step"><div class="n">ASSESS</div><h3>Score, then judge</h3><p>An activity score ranks what is intense right now. Analyst notes add the judgement a score cannot.</p></div>
+    </div>
+    <div class="btnrow"><a class="btn ghost" href="methodology.html">Read the full methodology</a></div>
+  </div>
+</section>
+
+<section class="sec light" id="ecosystem">
+  <div class="wrap">
+    <span class="eyebrow">Ecosystem</span>
+    <h2>One platform, several ways in</h2>
+    <div class="grid3" style="margin-top:34px">
+      <div class="card"><span class="tagline">Live</span><h3>Live monitor</h3><p>The feed, scores and interactive map, filtered by region.</p><div class="btnrow"><a class="btn ghost small" href="monitor.html">Open monitor</a></div></div>
+      <div class="card"><span class="tagline">Live</span><h3>Alerts by email</h3><p>Get HIGH-priority stories as they appear.</p><div class="btnrow"><a class="btn ghost small" href="monitor.html#subscribe">Subscribe</a></div></div>
+      <div class="card"><span class="tagline soon">Soon</span><h3>Reports</h3><p>Longer written assessments, published here.</p></div>
+      <div class="card" id="social-card" hidden><span class="tagline">Follow</span><h3>On social media</h3><p>Updates and visual analysis.</p><div class="btnrow" id="social-links"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="briefing">
+  <div class="wrap">
+    <span class="eyebrow">Briefings</span>
+    <h2>Request a briefing</h2>
+    <p class="lead">Tell us the country, corridor or question you need covered. We reply by email.</p>
+    <form id="brief-form" class="form" novalidate style="margin-top:30px">
+      <div class="row2">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Organisation<input name="organisation" autocomplete="organization"></label>
+      </div>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>What should we cover?<textarea name="message" rows="4" required></textarea></label>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div><button class="btn primary" type="submit">Send request</button></div>
+      <p class="fine" id="brief-status" role="status"></p>
+      <p class="fine">Your details go to our form provider and are used only to reply to you.</p>
+    </form>
+    <p class="fine" id="brief-note"></p>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+
+<script src="scoring.js"></script>
+<script src="regions.js"></script>
+<script src="site.js"></script>
 <script>
-const $ = id => document.getElementById(id);
-// Paste your Buttondown signup page here, e.g. "https://buttondown.com/yourname". Leave empty until your list exists.
-const SUBSCRIBE_URL = "";
-const PAGE = 100;
-let DATA = { items: [], meta: {} }, activeTheme = null, highOnly = false, shown = PAGE;
-
-function ago(iso) {
-  const m = Math.round((Date.now() - new Date(iso)) / 60000);
-  if (isNaN(m) || m < 0) return "";
-  if (m < 60) return Math.max(m, 1) + "m ago";
-  if (m < 1440) return Math.round(m / 60) + "h ago";
-  return Math.round(m / 1440) + "d ago";
-}
-
-function fillSources() {
-  const status = (DATA.meta || {}).feed_status || {}, reg = $("region").value;
-  const sel = $("source"), cur = sel.value;
-  sel.innerHTML = '<option value="">all sources</option>';
-  ((DATA.meta || {}).sources || []).forEach(s => {
-    if (reg && (status[s] || {}).region !== reg) return;
-    const o = document.createElement("option"); o.value = o.textContent = s; sel.appendChild(o);
-  });
-  sel.value = [...sel.options].some(o => o.value === cur) ? cur : "";
-}
-
-async function load() {
-  try {
-    const r = await fetch("items.json?t=" + Date.now(), { cache: "no-store" });
-    if (!r.ok) throw new Error(r.status);
-    DATA = await r.json();
-    $("err").hidden = true;
-  } catch (e) { $("err").hidden = false; return; }
-  const m = DATA.meta || {}, status = m.feed_status || {};
-  $("updated").textContent = m.updated ? new Date(m.updated).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", hourCycle: "h23" }) : "unknown";
-  const names = Object.keys(status), bad = names.filter(n => !status[n].ok);
-  $("s-total").textContent = DATA.items.length;
-  $("s-sources").textContent = names.length ? (names.length - bad.length) + "/" + names.length : (m.sources || []).length;
-  $("s-kw").textContent = m.keyword_count || (m.keywords || []).length;
-  $("health").hidden = !bad.length;
-  if (bad.length) {
-    $("hsum").textContent = bad.length + " source(s) unreachable in the last run";
-    const box = $("hlist"); box.innerHTML = "";
-    bad.forEach(n => { const d = document.createElement("div"); d.textContent = n + " (" + status[n].region + ")" + (status[n].err ? " — " + status[n].err : ""); box.appendChild(d); });
+function setupForm() {
+  const form = document.getElementById("brief-form"), note = document.getElementById("brief-note"), status = document.getElementById("brief-status");
+  if (!SITE.briefingFormUrl) {
+    form.hidden = true;
+    if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(SITE.contactEmail)) {
+      const a = el("a", "btn primary", "Email us"); a.href = "mailto:" + SITE.contactEmail + "?subject=" + encodeURIComponent("Briefing request"); note.replaceWith(a);
+    } else note.textContent = "Briefing requests open soon.";
+    return;
   }
-  const rsel = $("region"), rcur = rsel.value;
-  rsel.innerHTML = '<option value="">all regions</option>';
-  (m.regions || []).forEach(r => { const o = document.createElement("option"); o.value = o.textContent = r; rsel.appendChild(o); });
-  rsel.value = rcur;
-  await loadNotes(); fillSources(); updateCountries(); updateSeas(); renderThreat(); renderBriefing(); renderSubregions(); renderChips(); renderNotes(); render(); loadLastCheck(); if (typeof renderMapData === "function" && MAP) renderMapData();
-}
-
-function renderChips() {
-  const box = $("chips"); box.innerHTML = "";
-  const add = (label, on, fn) => {
-    const c = document.createElement("span");
-    c.className = "chip" + (on ? " on" : "");
-    c.textContent = label; c.onclick = () => { fn(); shown = PAGE; renderChips(); render(); };
-    box.appendChild(c);
-  };
-  add("! high priority", highOnly, () => { highOnly = !highOnly; });
-  ((DATA.meta || {}).themes || []).forEach(t => add(t, t === activeTheme, () => { activeTheme = activeTheme === t ? null : t; }));
-}
-
-// SCORE-START
-const THEME_W = { "Security & conflict": 3, "Weapons & nuclear": 3, "Political": 2, "Maritime & chokepoints": 2,
-  "Humanitarian & social": 2, "Cyber & information": 1.5, "Economic": 1.5, "Diplomatic & legal": 1.5,
-  "Trade, energy & supply chain": 1, "Imagery & OSINT methods": 0.5 };
-const WINDOW_H = 72, HALF_LIFE_H = 24, K_COUNTRY = 60, HOME_DISCOUNT = 0.5, TREND_MIN = 5;   // K_COUNTRY: raise it if too many countries read 'Severe'
-
-function itemWeight(i, now) {
-  const ws = (i.themes || []).map(t => THEME_W[t] || 1).sort((a, b) => b - a);
-  if (!ws.length) return 0;
-  let w = ws[0] + 0.3 * ws.slice(1).reduce((a, b) => a + b, 0);
-  if (i.high) w *= 2;
-  const age = Math.max(0, (now - new Date(i.ts || i.fetched_at)) / 36e5);
-  if (isNaN(age) || age > WINDOW_H) return 0;
-  return w * Math.pow(0.5, age / HALF_LIFE_H);
-}
-
-function computeThreat(items, now, home, field, keep) {
-  now = now || Date.now(); home = home || {}; field = field || "countries";
-  const by = {};
-  items.forEach(i => {
-    const w = itemWeight(i, now); if (!w) return;
-    (i[field] || []).forEach(c => {
-      if (keep && !keep(c)) return;
-      const o = by[c] || (by[c] = { raw: 0, n: 0, hi: 0, foreign: new Set(), local: new Set() });
-      const local = home[i.source] === c;          // outlet reporting on its own country
-      o.raw += local ? w * HOME_DISCOUNT : w;
-      o.n++; if (i.high) o.hi++;
-      (local ? o.local : o.foreign).add(i.source);
-    });
-  });
-  Object.values(by).forEach(o => {
-    o.raw *= 1 + 0.15 * Math.min(Math.max(o.foreign.size - 1, 0), 5);   // only outside outlets confirm
-    o.score = Math.round(100 * (1 - Math.exp(-o.raw / K_COUNTRY)));
-  });
-  const top = Object.values(by).map(o => o.score).sort((a, b) => b - a).slice(0, 10);
-  return { by, global: Math.round(top.reduce((a, b) => a + b, 0) / 10) };
-}
-
-// the same scores as they stood 24 hours ago, for the trend arrows
-function computeThreatPrev(items, now, home, field, keep) {
-  const then = (now || Date.now()) - 864e5;
-  return computeThreat(items.filter(i => new Date(i.ts || i.fetched_at) <= then), then, home, field, keep);
-}
-
-function threatLevel(s) { return s < 20 ? "Low" : s < 40 ? "Guarded" : s < 60 ? "Elevated" : s < 80 ? "High" : "Severe"; }
-function levelColor(s) {
-  return s < 20 ? "var(--lvl-low)" : s < 40 ? "var(--lvl-guarded)" : s < 60 ? "var(--lvl-elevated)" : s < 80 ? "var(--lvl-high)" : "var(--lvl-severe)";
-}
-// SCORE-END
-
-function updateCountries() {
-  const counts = {};
-  scopeItems().forEach(i => (i.countries || []).forEach(c => { counts[c] = (counts[c] || 0) + 1; }));
-  const sel = $("country"), cur = sel.value;
-  sel.innerHTML = '<option value="">all countries</option>';
-  Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).forEach(c => {
-    const o = document.createElement("option"); o.value = c; o.textContent = c + " (" + counts[c] + ")"; sel.appendChild(o);
-  });
-  sel.value = counts[cur] ? cur : "";
-}
-
-let scope = "focus", showAllCountries = false, showAllSeas = false;   // focus = MENA, South Asia and adjacent seas
-function inScope(i) { return (scope === "all" || (scope === "focus" ? !!i.focus : !i.focus)) && (scope !== "focus" || inSub(i)); }
-function scopeItems() { return DATA.items.filter(inScope); }
-function scrollToList() { window.scrollTo({ top: $("count").offsetTop - 20, behavior: "smooth" }); }
-
-// SUB-START
-// Sub-regions of the focus area: used by the chips in the Monitor and on the Map (bounds = [[west, south], [east, north]]).
-const SUBREGIONS = {
-  "Levant": { countries: ["Israel", "Palestine", "Lebanon", "Syria", "Jordan"], seas: ["Mediterranean Sea"], bounds: [[33, 29], [42.5, 37.5]] },
-  "Gulf, Iraq & Iran": { countries: ["Iran", "Iraq", "Saudi Arabia", "United Arab Emirates", "Qatar", "Bahrain", "Kuwait", "Oman"], seas: ["Persian Gulf", "Strait of Hormuz", "Gulf of Oman"], bounds: [[43, 21], [63, 34]] },
-  "North Africa": { countries: ["Morocco", "Algeria", "Tunisia", "Libya", "Egypt", "Mauritania", "Western Sahara"], seas: ["Suez Canal", "Mediterranean Sea"], bounds: [[-18, 18], [37, 38]] },
-  "Turkey & East Med": { countries: ["Turkey", "Cyprus", "Greece"], seas: ["Aegean Sea", "Bosphorus Strait", "Mediterranean Sea"], bounds: [[19, 33], [45, 43]] },
-  "Red Sea & Horn": { countries: ["Yemen", "Sudan", "Eritrea", "Ethiopia", "Djibouti", "Somalia", "Somaliland"], seas: ["Red Sea", "Bab el-Mandeb", "Gulf of Aden", "Horn of Africa", "Suez Canal"], bounds: [[32, -2], [54, 24]] },
-  "South Asia": { countries: ["Pakistan", "India", "Afghanistan", "Bangladesh", "Nepal", "Sri Lanka", "Bhutan", "Maldives"], seas: ["Arabian Sea", "Bay of Bengal", "Palk Strait"], bounds: [[60, 0], [95, 38]] },
-  "Indian Ocean & Malacca": { countries: ["Maldives", "Sri Lanka"], seas: ["Indian Ocean", "Strait of Malacca", "Andaman Sea", "Arabian Sea", "Bay of Bengal"], bounds: [[45, -12], [108, 24]] },
-};
-let subregion = "";
-
-function inSub(i) {
-  const s = SUBREGIONS[subregion];
-  if (!s) return true;
-  return (i.countries || []).some(c => s.countries.includes(c)) || (i.seas || []).some(x => s.seas.includes(x));
-}
-function countryKeep() {            // which countries are ranked / drawn: the focus countries, or just the chosen sub-region
-  const fc = new Set(((DATA.meta || {}).focus || {}).countries || []);
-  if (scope !== "focus" || !fc.size) return null;
-  const s = SUBREGIONS[subregion];
-  return s ? (c => s.countries.includes(c)) : (c => fc.has(c));
-}
-function seaKeep() { const s = scope === "focus" && SUBREGIONS[subregion]; return s ? (x => s.seas.includes(x)) : null; }
-
-function renderSubregions() {
-  ["subregions", "mapsubs"].forEach(id => {
-    const box = $(id); box.innerHTML = ""; box.hidden = scope !== "focus";
-    const add = (label, name) => {
-      const b = document.createElement("button"); b.className = "scopebtn" + (subregion === name ? " on" : ""); b.textContent = label;
-      b.onclick = () => setSubregion(name); box.appendChild(b);
-    };
-    add("All of the focus area", "");
-    Object.keys(SUBREGIONS).forEach(n => add(n, n));
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (form.website.value) return;                                   // spam trap
+    if (!form.name.value.trim() || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(form.email.value) || !form.message.value.trim()) { status.textContent = "Please fill in your name, a valid email and a message."; return; }
+    status.textContent = "Sending…";
+    try {
+      const r = await fetch(SITE.briefingFormUrl, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
+      if (!r.ok) throw new Error(r.status);
+      form.reset(); status.textContent = "Thank you. We will reply by email.";
+    } catch (err) { status.textContent = "Sorry, that did not send. Please try again later."; }
   });
 }
 
-function setSubregion(name) {
-  subregion = (subregion === name) ? "" : name;
-  $("country").value = ""; $("sea").value = ""; shown = PAGE;
-  updateCountries(); updateSeas(); renderThreat(); renderBriefing(); renderSubregions(); renderNotes(); render();
-  if (typeof renderMapData === "function" && MAP) { renderMapData(); flyToSub(); }
+function setupSocial() {
+  const links = [["Instagram", SITE.social.instagram], ["LinkedIn", SITE.social.linkedin], ["X", SITE.social.x]].filter(s => /^https:\/\//.test(s[1]));
+  if (!links.length) return;
+  document.getElementById("social-card").hidden = false;
+  links.forEach(([t, h]) => { const a = el("a", "btn ghost small", t); a.href = h; a.target = "_blank"; a.rel = "noopener noreferrer"; document.getElementById("social-links").appendChild(a); });
 }
 
-// The newest HIGH-priority stories of the current view, so the first screen answers "what just happened here?"
-function renderBriefing() {
-  const now = Date.now();
-  const items = scopeItems().filter(i => i.high && now - new Date(i.ts || i.fetched_at) <= 864e5)
-    .sort((a, b) => (b.ts || "").localeCompare(a.ts || "")).slice(0, 8);
-  $("bsum").textContent = (scope === "focus" ? (subregion ? subregion + " briefing" : "regional briefing") : "briefing") + ": newest HIGH-priority stories, last 24 hours (" + items.length + ")";
-  const box = $("blist"); box.innerHTML = "";
-  if (!items.length) { box.textContent = "no HIGH-priority stories in the last 24 hours"; return; }
-  items.forEach(i => {
-    const row = document.createElement("div"); row.className = "brow";
-    const a = document.createElement("a"); a.textContent = i.title;
-    if (/^https?:\/\//i.test(i.link)) { a.href = i.link; a.target = "_blank"; a.rel = "noopener noreferrer"; }
-    const m = document.createElement("div"); m.className = "meta";
-    const s = document.createElement("span"); s.textContent = "[" + i.source + "] " + ago(i.ts || i.fetched_at); m.appendChild(s);
-    (i.countries || []).slice(0, 2).forEach(c => { const t = document.createElement("span"); t.className = "tag ctag"; t.textContent = c; m.appendChild(t); });
-    (i.seas || []).slice(0, 1).forEach(c => { const t = document.createElement("span"); t.className = "tag ctag stag"; t.textContent = "≈ " + c; m.appendChild(t); });
-    row.append(a, m); box.appendChild(row);
-  });
-}
-// SUB-END
-
-function rankPanel(box, t, p, hasHist, showAll, toggle, onPick, emptyText) {
-  const all = Object.entries(t.by).sort((a, b) => b[1].score - a[1].score).slice(0, 10);
-  const rows = showAll ? all : all.slice(0, 5);
+function renderTop(box, by, field, n) {
   box.innerHTML = "";
-  if (!rows.length) { box.textContent = emptyText; return; }
+  const rows = topEntries(by, n);
+  if (!rows.length) { box.appendChild(el("p", "empty", "No scored stories in the last 72 hours.")); return; }
   rows.forEach(([name, o]) => {
-    const prev = p.by[name], d = o.score - (prev ? prev.score : 0);
-    const row = document.createElement("div"); row.className = "trow"; row.onclick = () => onPick(name);
-    const n = document.createElement("span"); n.className = "tname"; n.textContent = name;
-    const bar = document.createElement("span"); bar.className = "tbar";
-    const fill = document.createElement("i"); fill.style.width = o.score + "%"; fill.style.background = levelColor(o.score); bar.appendChild(fill);
-    const v = document.createElement("span"); v.className = "tval";
-    const lv = document.createElement("b"); lv.textContent = o.score + " " + threatLevel(o.score); lv.style.color = levelColor(o.score);
-    const rest = document.createTextNode(" · " + o.n + " stories" + (o.hi ? ", " + o.hi + " HIGH" : "") + " ");
-    const tr = document.createElement("span"); tr.className = "ttrend";
-    if (hasHist) {
-      if (!prev) { tr.textContent = "▲ new"; tr.style.color = "var(--lvl-high)"; }
-      else if (d >= TREND_MIN) { tr.textContent = "▲ +" + d; tr.style.color = "var(--lvl-high)"; }
-      else if (d <= -TREND_MIN) { tr.textContent = "▼ " + d; tr.style.color = "var(--lvl-low)"; }
-      else { tr.textContent = "► steady"; tr.style.color = "var(--muted)"; }
-    }
-    v.append(lv, rest, tr);
-    const an = analystLevel(name);
-    if (an) { const a = document.createElement("span"); a.className = "ttrend"; a.textContent = " · analyst: " + an.level; a.style.color = levelColorByName(an.level); v.append(a); }
-    row.append(n, bar, v); box.appendChild(row);
+    const a = el("a", "lrow"); a.href = hrefMonitor("monitor", { [field]: name });
+    a.appendChild(el("span", "lname", name));
+    const bar = el("span", "lbar"), fill = el("i"); fill.style.width = o.score + "%"; fill.style.background = levelColor(o.score); bar.appendChild(fill);
+    a.append(bar, pill(o.score)); box.appendChild(a);
   });
-  if (all.length > 5) {
-    const b = document.createElement("button"); b.className = "linkbtn";
-    b.textContent = showAll ? "show top 5 ▴" : "show top 10 ▾";
-    b.onclick = () => toggle(!showAll);
-    box.appendChild(b);
-  }
 }
 
-function renderThreat() {
-  const now = Date.now(), meta = DATA.meta || {}, home = meta.source_home || {}, items = scopeItems();
-  const fc = new Set((meta.focus || {}).countries || []);
-  const keep = countryKeep();   // in focus mode, rank only focus countries
-  const t = computeThreat(items, now, home, "countries", keep), p = computeThreatPrev(items, now, home, "countries", keep);
-  const hasHist = Object.keys(p.by).length > 0, gd = t.global - p.global;
-  $("s-threat").textContent = t.global; $("s-threat").style.color = levelColor(t.global);
-  $("s-threat-l").textContent = (scope === "focus" ? "regional" : "global") + " threat · " + threatLevel(t.global) + (hasHist && gd >= TREND_MIN ? " ▲" : hasHist && gd <= -TREND_MIN ? " ▼" : "");
-  rankPanel($("tlist"), t, p, hasHist, showAllCountries, v => { showAllCountries = v; renderThreat(); },
-    name => { $("country").value = name; shown = PAGE; render(); scrollToList(); }, "no scored stories in the last 72 hours");
-  const ts = computeThreat(items, now, home, "seas", seaKeep()), ps = computeThreatPrev(items, now, home, "seas", seaKeep());
-  rankPanel($("slist"), ts, ps, Object.keys(ps.by).length > 0, showAllSeas, v => { showAllSeas = v; renderThreat(); },
-    name => { $("sea").value = name; shown = PAGE; render(); scrollToList(); }, "no scored maritime stories in the last 72 hours");
-}
-
-function updateSeas() {
-  const counts = {};
-  scopeItems().forEach(i => (i.seas || []).forEach(s => { counts[s] = (counts[s] || 0) + 1; }));
-  const sel = $("sea"), cur = sel.value;
-  sel.innerHTML = '<option value="">all sea areas</option>';
-  Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).forEach(s => {
-    const o = document.createElement("option"); o.value = s; o.textContent = s + " (" + counts[s] + ")"; sel.appendChild(o);
+function renderChokepoints(snap, now) {
+  const box = document.getElementById("chokes"); box.innerHTML = "";
+  Object.keys(CHOKE_INFO).forEach((name, i) => {
+    const row = el("a", "choke"); row.href = "monitor.html#map&layers=seas,chokepoints"; row.style.textDecoration = "none"; row.style.color = "inherit";
+    const o = snap ? snap.ss.by[name] : null;
+    const n24 = snap ? snap.items.filter(s => (s.seas || []).includes(name) && now - new Date(s.ts || s.fetched_at) <= 864e5).length : 0;
+    row.append(el("span", "n", String(i + 1).padStart(2, "0")), el("strong", "", name), el("span", "d", CHOKE_INFO[name]));
+    const r = el("span", "r");
+    if (o) { r.appendChild(pill(o.score)); r.appendChild(el("div", "", n24 + " stories, 24 h")); } else r.textContent = snap ? "Quiet" : "";
+    row.appendChild(r); box.appendChild(row);
   });
-  sel.value = counts[cur] ? cur : "";
 }
 
-function setScope(s) {
-  scope = s; subregion = "";
-  ["focus", "context", "all"].forEach(k => { $("scope-" + k).classList.toggle("on", k === s); $("mscope-" + k).classList.toggle("on", k === s); });
-  $("country").value = ""; $("sea").value = ""; shown = PAGE;
-  updateCountries(); updateSeas(); renderThreat(); renderBriefing(); renderSubregions(); renderNotes(); render();
-  if (typeof renderMapData === "function" && MAP) { renderMapData(); flyToSub(); }
+async function initPage() {
+  setupForm(); setupSocial();
+  const now = Date.now(), data = await loadData();
+  renderChokepoints(null, now);
+  if (!data) { document.getElementById("live-updated").textContent = "data unavailable"; document.getElementById("live-note").textContent = "Live data could not be loaded right now."; return; }
+  const snap = focusSnapshot(data, now);
+  document.getElementById("live-updated").textContent = snap.updated ? "updated " + ago(snap.updated) : "live";
+  document.getElementById("st-high").textContent = snap.high24;
+  document.getElementById("st-countries").textContent = Object.keys(snap.cs.by).length;
+  document.getElementById("st-seas").textContent = Object.keys(snap.ss.by).length;
+  document.getElementById("st-sources").textContent = snap.total ? snap.ok + " / " + snap.total : "–";
+  document.getElementById("live-note").textContent = "Focus area: MENA, South Asia, the Horn of Africa and adjacent seas. Counts use the last 72 hours of stored stories.";
+  renderTop(document.getElementById("top-countries"), snap.cs.by, "country", 5);
+  renderTop(document.getElementById("top-seas"), snap.ss.by, "sea", 5);
+  renderChokepoints(snap, now);
 }
-
-// When did the scheduled job last finish successfully? (GitHub's public API; hidden if unavailable)
-async function loadLastCheck() {
-  const host = location.hostname.match(/^([^.]+)\.github\.io$/), repo = location.pathname.split("/")[1];
-  if (!host || !repo) return;
-  try {
-    const r = await fetch("https://api.github.com/repos/" + host[1] + "/" + repo + "/actions/workflows/update.yml/runs?per_page=1&status=success");
-    if (!r.ok) return;
-    const run = ((await r.json()).workflow_runs || [])[0];
-    if (!run) return;
-    const mins = Math.round((Date.now() - new Date(run.updated_at)) / 60000);
-    $("checked").textContent = new Date(run.updated_at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short", hourCycle: "h23" })
-      + " (" + ago(run.updated_at) + ")" + (mins > 120 ? " · schedule running late" : "");
-    $("checked-row").style.color = mins > 120 ? "var(--lvl-elevated)" : "";
-    $("checked-row").hidden = false;
-  } catch (e) { /* offline or rate-limited: leave the line hidden */ }
-}
-
-// NOTES-START
-const NOTE_LEVELS = ["Low", "Guarded", "Elevated", "High", "Severe"];
-const COUNTRY_ALIASES = { us: "United States", usa: "United States", america: "United States", uk: "United Kingdom",
-  britain: "United Kingdom", uae: "United Arab Emirates", drc: "DR Congo", burma: "Myanmar", turkiye: "Turkey", "türkiye": "Turkey" };
-const yes = v => /^(yes|true|1)$/i.test((v || "").trim());
-
-// Split notes.md into raw notes: "## Title", then "key: value" lines, a blank line, then the body.
-function parseNotes(txt) {
-  const notes = []; let cur = null;
-  txt.replace(/\r/g, "").split("\n").forEach(line => {
-    const h = line.match(/^##\s+(.+)$/);
-    if (h) { cur = { title: h[1].trim(), meta: {}, body: [], inMeta: true }; notes.push(cur); return; }
-    if (!cur) return;
-    if (cur.inMeta) {
-      const m = line.match(/^([A-Za-z_]+):\s*(.*)$/);
-      if (m) { cur.meta[m[1].toLowerCase()] = m[2].trim(); return; }
-      if (line.trim() === "") { if (Object.keys(cur.meta).length) cur.inMeta = false; return; }
-      cur.inMeta = false;
-    }
-    cur.body.push(line);
-  });
-  return notes;
-}
-
-// Validate and tidy. Drops drafts and expired notes. 'known' = country labels the site already uses.
-function cleanNotes(raw, known, now) {
-  const lc = {}; known.forEach(k => { lc[k.toLowerCase()] = k; });
-  const isDate = s => /^\d{4}-\d{2}-\d{2}$/.test(s || "");
-  const out = [];
-  raw.forEach(n => {
-    const m = n.meta;
-    if (yes(m.draft)) return;
-    const ex = isDate(m.expires) ? new Date(m.expires + "T23:59:59Z") : null;
-    if (ex && ex < now) return;
-    const countries = (m.countries || "").split(",").map(s => s.trim()).filter(Boolean)
-      .map(s => COUNTRY_ALIASES[s.toLowerCase()] || lc[s.toLowerCase()] || s);
-    out.push({
-      title: n.title,
-      date: isDate(m.date) ? new Date(m.date + "T00:00:00Z") : null,
-      countries,
-      level: NOTE_LEVELS.find(l => l.toLowerCase() === (m.level || "").toLowerCase()) || "",
-      conf: ["Low", "Medium", "High"].find(c => c.toLowerCase() === (m.confidence || "").toLowerCase()) || "",
-      links: (m.links || "").split(/[\s,]+/).filter(u => /^https?:\/\/\S+$/i.test(u)),
-      paras: n.body.join("\n").split(/\n\s*\n/).map(p => p.replace(/\n/g, " ").trim()).filter(Boolean),
-      pinned: yes(m.pinned),
-    });
-  });
-  out.sort((a, b) => (b.pinned - a.pinned) || ((b.date || 0) - (a.date || 0)));
-  return out;
-}
-
-// Your latest level for a country, ignored once it is more than 30 days old.
-function latestLevelFor(notes, country, now) {
-  const fresh = notes.filter(n => n.level && n.countries.includes(country) && (!n.date || now - n.date < 30 * 864e5));
-  fresh.sort((a, b) => (b.date || 0) - (a.date || 0));
-  return fresh.length ? { level: fresh[0].level, date: fresh[0].date } : null;
-}
-// NOTES-END
-
-let NOTES = [], notesCountry = null, showAllNotes = false;
-
-async function loadNotes() {
-  try {
-    const r = await fetch("notes.md?t=" + Date.now(), { cache: "no-store" });
-    if (!r.ok) { NOTES = []; return; }
-    const known = new Set();
-    DATA.items.forEach(i => (i.countries || []).concat(i.seas || []).forEach(c => known.add(c)));
-    ((DATA.meta || {}).focus || {}).seas && DATA.meta.focus.seas.forEach(c => known.add(c));
-    Object.values((DATA.meta || {}).source_home || {}).forEach(c => known.add(c));
-    NOTES = cleanNotes(parseNotes(await r.text()), known, Date.now());
-  } catch (e) { NOTES = []; }
-}
-
-function analystLevel(country) { return latestLevelFor(NOTES, country, Date.now()); }
-function levelColorByName(l) { return levelColor({ Low: 10, Guarded: 30, Elevated: 50, High: 70, Severe: 90 }[l] || 0); }
-function mk(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
-
-function renderNotes() {
-  const cty = $("country").value, sea = $("sea").value; notesCountry = cty + "|" + sea;
-  const list = NOTES.filter(n => (!cty || n.countries.includes(cty)) && (!sea || n.countries.includes(sea)));
-  const box = $("nlist"); box.innerHTML = "";
-  $("notes").hidden = !NOTES.length;
-  $("nsum").textContent = "analyst notes" + ((cty || sea) ? " for " + [cty, sea].filter(Boolean).join(", ") : "") + " (" + list.length + ")";
-  if (!list.length) { box.textContent = (cty || sea) ? "no analyst notes for " + [cty, sea].filter(Boolean).join(", ") : ""; return; }
-  (showAllNotes ? list : list.slice(0, 3)).forEach(n => {
-    const card = mk("div", "ncard");
-    card.appendChild(mk("b", "ntitle", (n.pinned ? "★ " : "") + n.title));
-    const meta = mk("div", "nmeta");
-    if (n.date) meta.appendChild(mk("span", "", n.date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })));
-    n.countries.forEach(c => {
-      const t = mk("span", "tag ctag", c);
-      t.onclick = () => { if ([...$("country").options].some(o => o.value === c)) { $("country").value = c; shown = PAGE; render(); } else if ([...$("sea").options].some(o => o.value === c)) { $("sea").value = c; shown = PAGE; render(); } };
-      meta.appendChild(t);
-    });
-    if (n.level) { const b = mk("span", "nlevel", "analyst: " + n.level); b.style.color = levelColorByName(n.level); b.style.borderColor = levelColorByName(n.level); meta.appendChild(b); }
-    if (n.conf) meta.appendChild(mk("span", "", "confidence: " + n.conf));
-    card.appendChild(meta);
-    if (n.paras[0]) card.appendChild(mk("p", "nbody", n.paras[0]));
-    if (n.paras.length > 1) {
-      const d = mk("details", "nmore"); d.appendChild(mk("summary", "", "read more"));
-      n.paras.slice(1).forEach(p => d.appendChild(mk("p", "nbody", p)));
-      card.appendChild(d);
-    }
-    if (n.links.length) {
-      const l = mk("div", "nlinks", "sources: ");
-      n.links.forEach(u => {
-        const a = mk("a", "", ""); a.href = u; a.target = "_blank"; a.rel = "noopener noreferrer";
-        try { a.textContent = new URL(u).hostname.replace(/^www\./, ""); } catch (e) { a.textContent = u; }
-        l.appendChild(a); l.appendChild(document.createTextNode(" "));
-      });
-      card.appendChild(l);
-    }
-    box.appendChild(card);
-  });
-  if (list.length > 3) {
-    const b = mk("button", "linkbtn", showAllNotes ? "show fewer ▴" : "show all " + list.length + " ▾");
-    b.onclick = () => { showAllNotes = !showAllNotes; renderNotes(); };
-    box.appendChild(b);
-  }
-}
-
-function render() {
-  if (notesCountry !== $("country").value + "|" + $("sea").value) renderNotes();
-  const q = $("q").value.toLowerCase(), src = $("source").value, reg = $("region").value;
-  const rows = DATA.items.filter(i =>
-    (!q || i.title.toLowerCase().includes(q)) &&
-    (!$("country").value || (i.countries || []).includes($("country").value)) &&
-    inScope(i) &&
-    (!$("sea").value || (i.seas || []).includes($("sea").value)) &&
-    (!reg || i.region === reg) &&
-    (!src || i.source === src) &&
-    (!activeTheme || (i.themes || []).includes(activeTheme)) &&
-    (!highOnly || i.high));
-  $("count").textContent = rows.length + " result" + (rows.length === 1 ? "" : "s");
-  const list = $("list"); list.innerHTML = "";
-  if (!rows.length) { const e = document.createElement("div"); e.className = "msg"; e.textContent = "no matching items"; list.appendChild(e); $("more").hidden = true; return; }
-  rows.slice(0, shown).forEach(i => {
-    const d = document.createElement("div"); d.className = "item";
-    const a = document.createElement("a"); a.href = i.link; a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = i.title;
-    const m = document.createElement("div"); m.className = "meta";
-    const s = document.createElement("span"); s.textContent = "[" + i.source + "] " + (i.region || "") + " · " + ago(i.ts || i.fetched_at);
-    m.appendChild(s);
-    if (i.high) { const h = document.createElement("span"); h.className = "tag hi"; h.textContent = "HIGH"; m.appendChild(h); }
-    i.matched.slice(0, 3).forEach(k => { const t = document.createElement("span"); t.className = "tag"; t.textContent = k; m.appendChild(t); });
-    (i.countries || []).slice(0, 3).forEach(c => { const t = document.createElement("span"); t.className = "tag ctag"; t.textContent = c;
-      t.onclick = () => { $("country").value = c; shown = PAGE; render(); }; m.appendChild(t); });
-    (i.seas || []).slice(0, 2).forEach(sv => { const t = document.createElement("span"); t.className = "tag ctag stag"; t.textContent = "≈ " + sv;
-      t.onclick = () => { $("sea").value = sv; shown = PAGE; render(); }; m.appendChild(t); });
-    d.append(a, m); list.appendChild(d);
-  });
-  $("more").hidden = rows.length <= shown;
-}
-
-$("q").addEventListener("input", () => { shown = PAGE; render(); });
-$("region").addEventListener("change", () => { shown = PAGE; $("source").value = ""; fillSources(); render(); });
-$("source").addEventListener("change", () => { shown = PAGE; render(); });
-$("country").addEventListener("change", () => { shown = PAGE; render(); });
-$("sea").addEventListener("change", () => { shown = PAGE; render(); });
-["focus", "context", "all"].forEach(k => { $("scope-" + k).addEventListener("click", () => setScope(k)); $("mscope-" + k).addEventListener("click", () => setScope(k)); });
-$("more").addEventListener("click", () => { shown += PAGE; render(); });
-function showTab() {
-  const hh = location.hash, v = hh === "#subscribe" ? "subscribe" : hh === "#map" ? "map" : "monitor";
-  ["monitor", "map", "subscribe"].forEach(k => { $("view-" + k).hidden = k !== v; $("tab-" + k).classList.toggle("on", k === v); });
-  if (v === "map" && typeof openMap === "function") openMap();
-}
-if (/^https:\/\//.test(SUBSCRIBE_URL)) { $("sub-btn").href = SUBSCRIBE_URL; $("sub-btn").hidden = false; $("sub-missing").hidden = true; }
-const TAGLINE = "From the Mediterranean to the Bay of Bengal: open-source geopolitical monitoring of MENA and South Asia.";
-$("tagline").textContent = TAGLINE;
-window.addEventListener("hashchange", showTab); showTab();
-load();
-setInterval(load, 5 * 60 * 1000);
 </script>
-<script src="map.js"></script>
 </body>
 </html>

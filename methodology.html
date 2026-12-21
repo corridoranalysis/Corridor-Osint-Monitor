@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Methodology | Corridor Analysis</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="How Corridor Analysis collects, tags and scores open-source reporting, and what its scores can and cannot tell you.">
+<meta property="og:title" content="Methodology | Corridor Analysis">
+<meta property="og:description" content="How the monitor collects, tags and scores open-source reporting.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306090d'/%3E%3Cpath d='M9 26 L14 6 M18 26 L23 6' stroke='%2322d3ee' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="methodology">
+<a class="skip" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+
+<section class="pagehero">
+  <div class="wrap">
+    <span class="eyebrow">Methodology</span>
+    <h1>How the monitor works</h1>
+    <p class="lead">What we collect, how we tag and score it, and what the scores can and cannot tell you.</p>
+  </div>
+</section>
+
+<section class="sec light">
+  <div class="wrap prose">
+
+    <h2 style="margin-top:0">What this is</h2>
+    <p>Corridor Analysis runs an open-source monitor of the Middle East, North Africa, the Horn of Africa and South Asia, and the seas between them, from the Mediterranean to the Bay of Bengal and the Strait of Malacca. Other regions are tracked as context. The monitor is automated; our own analyst notes are written by hand and labelled as such.</p>
+
+    <h2>Sources</h2>
+    <p>The monitor reads the public RSS and Atom feeds of more than a hundred outlets: international broadcasters, regional and national press, shipping and maritime media, and analysis organisations. Outlets are chosen for their coverage of the focus region, and the list is revised as feeds change. Where a feed cannot be reached, the monitor says so on the live page. It stores headlines, links and basic details, not article text.</p>
+
+    <h2>How stories are selected</h2>
+    <ul>
+      <li>A story is kept when its headline or summary contains one of about 190 indicator phrases in ten themes: armed conflict, weapons, political instability, diplomacy, economic stress, trade and energy, maritime and chokepoints, humanitarian events, cyber and information, and open-source imagery.</li>
+      <li>Matching ignores case and hyphens and allows simple plurals. Single-word indicators are matched in the headline only, to limit noise. Some broad phrases are headline-only for the same reason.</li>
+      <li>Headlines about sport and entertainment are skipped.</li>
+      <li>A subset of phrases, such as coup attempts, martial law, missile tests and internet shutdowns, carry a HIGH-priority flag.</li>
+    </ul>
+
+    <h2>How stories are tagged</h2>
+    <p>Each story is tagged with the countries it names (including common adjectives and a few key places) and with sea areas, such as the Red Sea, the Strait of Hormuz or the Bay of Bengal, including some ports that stand for a sea. A story is “in focus” when it names a focus country or sea area, or when it comes from a regional outlet and names no other country.</p>
+
+    <h2>Activity scores</h2>
+    <p>A score describes how intense recent reporting about a place is. It is calculated like this:</p>
+    <ul>
+      <li>Each story gets a weight from its themes: armed conflict and weapons 3; political, maritime and humanitarian 2; cyber, economic and diplomatic 1.5; trade and energy 1; imagery methods 0.5. A story with several themes counts its highest theme plus 30% of the others.</li>
+      <li>HIGH-priority stories count double.</li>
+      <li>A story’s weight halves every 24 hours, and only the last 72 hours are used.</li>
+      <li>A country’s own media count half when reporting on that country, and only outlets from elsewhere count as independent confirmation: each additional outside outlet adds 15%, up to 75%.</li>
+      <li>The total is turned into a 0 to 100 score that rises quickly at first and flattens out.</li>
+    </ul>
+    <table>
+      <tr><th>Score</th><th>Level</th></tr>
+      <tr><td>0 to 19</td><td>Low</td></tr><tr><td>20 to 39</td><td>Guarded</td></tr><tr><td>40 to 59</td><td>Elevated</td></tr>
+      <tr><td>60 to 79</td><td>High</td></tr><tr><td>80 to 100</td><td>Severe</td></tr>
+    </table>
+    <p>The regional figure is the average of the ten highest country scores. Trend arrows compare a score with the same score 24 hours earlier and appear when the change is at least five points and a day of history is stored.</p>
+
+    <h2>Analyst notes</h2>
+    <p>Our written assessments appear beside the automated picture. Each has a date, our own level, a confidence rating and links to sources, and it can carry an expiry date. A level is shown next to a score for 30 days and then drops away. The automated score and our judgement are kept separate on purpose.</p>
+
+    <h2>The map</h2>
+    <p>Markers sit at the centre of a country or sea area, not at the exact place of an event, because headlines do not carry coordinates. Basemaps come from OpenFreeMap and NASA GIBS satellite imagery (about 250 m per pixel); the optional seamarks layer is from OpenSeaMap.</p>
+
+    <h2>Limits</h2>
+    <ul>
+      <li>Everything automated is a keyword match on headlines and summaries. It can miss events, mislabel stories and repeat the framing of the outlets it reads.</li>
+      <li>Only English-language sources are read, and coverage varies by country.</li>
+      <li>Scores measure attention, not danger. They are not forecasts, and they are not verified assessments of events.</li>
+      <li>Updates run about every half hour, and the schedule can be delayed.</li>
+    </ul>
+
+    <h2>Corrections</h2>
+    <p>If you find an error, a mislabelled story or a source we should add, tell us through the <a href="index.html#briefing">form on the homepage</a> and we will review it.</p>
+
+    <h2>Privacy</h2>
+    <p>This site sets no cookies and runs no analytics. Opening the map loads code and tiles from third-party services (unpkg, OpenFreeMap, NASA GIBS, OpenSeaMap), which receive your IP address like any web request. Email alert subscribers are held by our email provider, and briefing requests go to our form provider; neither list is stored on this site.</p>
+
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+
+<script src="scoring.js"></script>
+<script src="regions.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

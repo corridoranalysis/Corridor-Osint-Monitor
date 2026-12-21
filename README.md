@@ -53,13 +53,33 @@ Edit `notes.md` in the repo (pencil icon on GitHub). Each note has a title, a fe
 The site has a Monitor tab and a Subscribe tab. Email signups go through Buttondown (see `ALERTS.md`).
 
 ## Regional focus
-The site opens in Focus mode: MENA, South Asia and the adjacent seas (Mediterranean, Aegean, Bosphorus, Red Sea, Gulf of Aden, Horn of Africa, Persian Gulf, Hormuz, Arabian Sea, Indian Ocean, Bay of Bengal, Malacca and more). Switch to Global context or Everything with the buttons at the top. Edit `FOCUS_COUNTRIES` and `SEA_DATA` in `fetch.py` to change the scope, and `TAGLINE` in `index.html` for the line under the name.
+The site opens in Focus mode: MENA, South Asia and the adjacent seas (Mediterranean, Aegean, Bosphorus, Red Sea, Gulf of Aden, Horn of Africa, Persian Gulf, Hormuz, Arabian Sea, Indian Ocean, Bay of Bengal, Malacca and more). Switch to Global context or Everything with the buttons at the top. Edit `FOCUS_COUNTRIES` and `SEA_DATA` in `fetch.py` to change the scope, and `TAGLINE` in `monitor.html` for the line under the name.
 
 ## Map tab
-`map.js` powers the Map tab (upload it together with `index.html`). Basemaps: OpenFreeMap vector styles (free, no key) and NASA GIBS satellite imagery; optional OpenSeaMap seamarks. Markers sit at country and sea-area centres, not exact event locations. Coordinates are in `COUNTRY_XY` and `SEA_XY` at the top of `map.js`.
+`map.js` powers the Map tab (upload it together with `monitor.html`). Basemaps: OpenFreeMap vector styles (free, no key) and NASA GIBS satellite imagery; optional OpenSeaMap seamarks. Markers sit at country and sea-area centres, not exact event locations. Coordinates are in `COUNTRY_XY` and `SEA_XY` at the top of `map.js`.
 
 ## Regions and sub-regions
-The monitor covers every region. It opens in Focus mode (MENA, South Asia, the Horn of Africa and the adjacent seas); Global context shows the rest of the world, and Everything shows both. In Focus mode, chips narrow the view to a sub-region (Levant; Gulf, Iraq & Iran; North Africa; Turkey & East Med; Red Sea & Horn; South Asia; Indian Ocean & Malacca). Sub-regions are defined in `SUBREGIONS` in `index.html`.
+The monitor covers every region. It opens in Focus mode (MENA, South Asia, the Horn of Africa and the adjacent seas); Global context shows the rest of the world, and Everything shows both. In Focus mode, chips narrow the view to a sub-region (Levant; Gulf, Iraq & Iran; North Africa; Turkey & East Med; Red Sea & Horn; South Asia; Indian Ocean & Malacca). Sub-regions are defined in `SUBREGIONS` in `regions.js`.
 
 ## Subscribe button
-The header has a Subscribe button that opens the Subscribe tab. The tab's email button turns on when `SUBSCRIBE_URL` in `index.html` is set to your Buttondown page (see `ALERTS.md`).
+The header has a Subscribe button that opens the Subscribe tab. The tab's email button turns on when `SUBSCRIBE_URL` in `monitor.html` is set to your Buttondown page (see `ALERTS.md`).
+
+## Site structure
+| File | What it is |
+|---|---|
+| `index.html` | Homepage: live snapshot, chokepoints, what we do, method, briefing request |
+| `trackers.html` | Live theatre trackers: each card opens the map and feed already filtered |
+| `methodology.html` | How stories are collected, tagged and scored, and the limits |
+| `monitor.html` | The live monitor: feed, map, analyst notes, subscribe tab |
+| `site.css`, `site.js` | Shared design, header, footer and live-data helpers |
+| `scoring.js`, `regions.js` | Scoring and sub-region definitions shared by every page |
+| `map.js` | The interactive map |
+| `fetch.py`, `items.json`, `notes.md` | Data job, its output, and your analyst notes |
+
+## Switching site features on (top of `site.js`)
+- `briefingFormUrl`: paste a free Formspree or Web3Forms endpoint to switch the briefing form on.
+- `contactEmail`: optional public address; if there is no form endpoint the homepage shows an "Email us" button.
+- `social`: full profile URLs for Instagram, LinkedIn or X; empty ones are not shown.
+
+## Deep links into the monitor
+`monitor.html#map&sub=Levant`, `monitor.html#map&layers=seas,chokepoints`, `monitor.html#monitor&country=Yemen`, `monitor.html#monitor&sea=Red%20Sea`.
