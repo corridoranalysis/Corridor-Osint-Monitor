@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T01:18:17+00:00",
+  "updated": "2026-12-22T07:54:21+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -304,8 +304,7 @@
    },
    "Kathmandu Post": {
     "region": "South Asia",
-    "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "ok": true
    },
    "Pajhwok Afghan News": {
     "region": "South Asia",
@@ -323,7 +322,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -575,8 +574,7 @@
    },
    "Barbados Today": {
     "region": "Caribbean",
-    "ok": false,
-    "err": "HTTP 504"
+    "ok": true
    },
    "Haitian Times": {
     "region": "Caribbean",
@@ -805,6 +803,1177 @@
  },
  "items": [
   {
+   "id": "6dfd0eb86ff83f76",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "Madhesh government collapses again as parties renew coalition talks",
+   "link": "https://kathmandupost.com/politics/2026/12/22/madhesh-government-collapses-again-as-parties-renew-coalition-talks",
+   "published": "",
+   "ts": "2026-12-22T07:54:21+00:00",
+   "matched": [
+    "government collapse"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "d6206886c4af7930",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "Microsoft’s Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+   "link": "https://kathmandupost.com/world/2026/12/21/microsoft-s-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences",
+   "published": "",
+   "ts": "2026-12-22T07:54:21+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "5256f067e9616231",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Deadly drone strike in Iraq sparks calls for revenge in Iran",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3378980/deadly-drone-strike-iraq-sparks-calls-revenge-iran",
+   "published": "Tue, 22 Dec 2026 07:52:38 +0000",
+   "ts": "2026-12-22T07:52:38+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "7ebfdf1f2b5dd1a4",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "link": "https://english.aawsat.com/node/5355486",
+   "published": "Tue, 22 Dec 2026 07:33:03 +0000",
+   "ts": "2026-12-22T07:33:03+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "91b0d7bde00df933",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Furore in Japan over Spanish athlete; AI-supercharged cyberattacks: 7 Asia highlights",
+   "link": "https://www.scmp.com/news/asia/article/3378970/furore-japan-over-spanish-athlete-ai-supercharged-cyberattacks-7-asia-highlights",
+   "published": "Tue, 22 Dec 2026 07:30:09 +0000",
+   "ts": "2026-12-22T07:30:09+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Spain",
+    "Japan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "c9ac09f5c33cc1ec",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Jawan killed, another injured in avalanche near LoC in J&K",
+   "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jawan-killed-another-injured-in-avalanche-near-loc-in-jk/article71844093.ece",
+   "published": "Tue, 22 Dec 2026 12:58:30 +0530",
+   "ts": "2026-12-22T07:28:30+00:00",
+   "matched": [
+    "Line of Control"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "3b39cf31739b5408",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Iran hits Kuwaiti air base, Iranians killed in Iraq strike",
+   "link": "https://www.newarab.com/news/iran-hits-kuwaiti-air-base-iranians-killed-iraq-strike",
+   "published": "Tue, 22 Dec 2026 07:24:47 +0000",
+   "ts": "2026-12-22T07:24:47+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Kuwait",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "d0626758622fe6a9",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "153 militants of KCP factions surrender with 122 firearms in Manipur",
+   "link": "https://www.thehindu.com/news/national/manipur/153-militants-of-kcp-factions-surrender-with-122-firearms-in-manipur/article71843959.ece",
+   "published": "Tue, 22 Dec 2026 12:54:44 +0530",
+   "ts": "2026-12-22T07:24:44+00:00",
+   "matched": [
+    "militants"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "90db2c16734ebac9",
+   "region": "Southeast Asia",
+   "source": "The Irrawaddy",
+   "title": "Myanmar Regime Battles ‘Friendly’ Ethnic Force in Southern Shan",
+   "link": "https://www.irrawaddy.com/news/war-against-the-junta/myanmar-regime-battles-friendly-ethnic-force-in-southern-shan.html",
+   "published": "Tue, 22 Dec 2026 07:19:33 +0000",
+   "ts": "2026-12-22T07:19:33+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "ba03c2a5850b356a",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+   "link": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+   "published": "Tue, 22 Dec 2026 12:45:53 +0530",
+   "ts": "2026-12-22T07:15:53+00:00",
+   "matched": [
+    "export controls",
+    "export ban"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "5acfcb63aa094ee9",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+   "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+   "published": "Tue, 22 Dec 2026 07:12:12 GMT",
+   "ts": "2026-12-22T07:12:12+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "500fdd16de46a721",
+   "region": "Global",
+   "source": "DW",
+   "title": "India news: New orders bar foreigners from joining protests",
+   "link": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 22 Dec 2026 07:08:00 GMT",
+   "ts": "2026-12-22T07:08:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "fdb7558e87e40427",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "US lawmakers pass major chip export restrictions aimed at China",
+   "link": "https://www.thejournal.ie/us-chip-export-restrictions-7266562-Dec2026/",
+   "published": "Tue, 22 Dec 2026 07:03:27 +0000",
+   "ts": "2026-12-22T07:03:27+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "fa07b2fbe9db3238",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+   "link": "https://www.hindustantimes.com/world-news/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks-101797922275322.html",
+   "published": "Tue, 22 Dec 2026 12:30:48 +0530",
+   "ts": "2026-12-22T07:00:48+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "42a34b1068c62e38",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "China calls new US chip export restrictions ‘egregious’",
+   "link": "https://www.straitstimes.com/asia/east-asia/china-calls-new-us-chip-export-restrictions-egregious",
+   "published": "Tue, 22 Dec 2026 14:52:00 +0800",
+   "ts": "2026-12-22T06:52:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "1460cc1e7880dc7d",
+   "region": "Europe",
+   "source": "Balkan Insight",
+   "title": "Croatia in 2026: Ripple Effects of War Crimes Still Felt 35 Years Later",
+   "link": "https://balkaninsight.com/2026/12/22/croatia-in-2026-ripple-effects-of-war-crimes-still-felt-35-years-later/btj/",
+   "published": "Tue, 22 Dec 2026 06:49:38 +0000",
+   "ts": "2026-12-22T06:49:38+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Croatia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "4aaa3370f7446f2e",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "China calls new U.S. chip export restrictions ‘egregious’",
+   "link": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
+   "published": "Tue, 22 Dec 2026 12:16:28 +0530",
+   "ts": "2026-12-22T06:46:28+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "f89ee2be24730f5c",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Tanker struck by unknown projectiles off coast of Iraq, UKMTO announces",
+   "link": "https://www.jpost.com/middle-east/article-918959",
+   "published": "Tue, 22 Dec 2026 06:35:58 GMT",
+   "ts": "2026-12-22T06:35:58+00:00",
+   "matched": [
+    "UKMTO"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "13003930762fa1ef",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "32 Ex-Leaders Fault Venezuela’s Pardon",
+   "link": "https://www.riotimesonline.com/venezuela-ex-leaders-fault-pardon-political-prisoners/",
+   "published": "Tue, 22 Dec 2026 06:34:52 +0000",
+   "ts": "2026-12-22T06:34:52+00:00",
+   "matched": [
+    "political prisoners"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "6cb7b2740d6753e1",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Pakistan, UAE Condemn Houthi Attack on Saudi Arabia’s Jazan Port",
+   "link": "https://english.aawsat.com/node/5355471",
+   "published": "Tue, 22 Dec 2026 06:29:57 +0000",
+   "ts": "2026-12-22T06:29:57+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Pakistan",
+    "Yemen",
+    "United Arab Emirates"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "95d15dd293fca01e",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Yemen Urges UN Relief Chief to Act Urgently to End Houthi Siege of Taiz",
+   "link": "https://english.aawsat.com/node/5355469",
+   "published": "Tue, 22 Dec 2026 06:23:18 +0000",
+   "ts": "2026-12-22T06:23:18+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "e6e246a6438ce6af",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition Air Forces Conduct Airstrikes on Houthi Supply Sites, Troop Concentrations in Taiz",
+   "link": "https://english.aawsat.com/node/5355467",
+   "published": "Tue, 22 Dec 2026 06:20:58 +0000",
+   "ts": "2026-12-22T06:20:58+00:00",
+   "matched": [
+    "airstrike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "cb630ca1dcbf92dd",
+   "region": "Southern Africa",
+   "source": "Lusaka Times",
+   "title": "“Why Borrow When We Have Reserves?” Tembo Questions IMF Programme",
+   "link": "https://www.lusakatimes.com/2026/12/22/why-borrow-when-we-have-reserves-tembo-questions-imf-programme/",
+   "published": "Tue, 22 Dec 2026 06:10:41 +0000",
+   "ts": "2026-12-22T06:10:41+00:00",
+   "matched": [
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "428cf53e76f55e58",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "US approves possible sale of ballistic missile warning and satellite communications system to Riyadh",
+   "link": "https://www.dawn.com/news/2052996/us-approves-possible-sale-of-ballistic-missile-warning-and-satellite-communications-system-to-riyadh",
+   "published": "Tue, 22 Dec 2026 11:03:16 +0500",
+   "ts": "2026-12-22T06:03:16+00:00",
+   "matched": [
+    "ballistic missile",
+    "Bab el-Mandeb"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "e43b3f647b2531b1",
+   "region": "Southern Africa",
+   "source": "Club of Mozambique",
+   "title": "Mondlane says he will call more protests in the event of fraud in Mozambique’s 2029 elections",
+   "link": "https://clubofmozambique.com/news/mondlane-says-he-will-call-more-protests-in-the-event-of-fraud-in-mozambiques-2029-elections/",
+   "published": "Tue, 22 Dec 2026 06:01:41 +0000",
+   "ts": "2026-12-22T06:01:41+00:00",
+   "matched": [
+    "election rigging"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Mozambique"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "70dbe5e0163806ea",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say",
+   "link": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+   "published": "Tue, 22 Dec 2026 06:00:16 +0000",
+   "ts": "2026-12-22T06:00:16+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "0d1c4107868df29e",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Data breach fines to depend on scale and precautions taken: privacy chief",
+   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378953/data-breach-fines-depend-scale-and-precautions-taken-privacy-chief",
+   "published": "Tue, 22 Dec 2026 05:54:21 +0000",
+   "ts": "2026-12-22T05:54:21+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "cd09f73388b775be",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Guardian of the Walls 2.0? Former police chief warns of civil war amid violent anti-gov't protests",
+   "link": "https://www.jpost.com/israel-news/article-918953",
+   "published": "Tue, 22 Dec 2026 05:37:41 GMT",
+   "ts": "2026-12-22T05:37:41+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "9eae5e8d87b46758",
+   "region": "Southeast Asia",
+   "source": "Bangkok Post",
+   "title": "Gunmen attack security posts, govt offices across far South",
+   "link": "https://www.bangkokpost.com/thailand/general/3376846/gunmen-attack-security-posts-govt-offices-across-far-south",
+   "published": "Tue, 22 Dec 2026 12:11:00 +0700",
+   "ts": "2026-12-22T05:11:00+00:00",
+   "matched": [
+    "gunmen"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "71b3ea751841515a",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "US approves possible $12 billion defense and satellite tech sale to Saudi Arabia amid Houthi attacks",
+   "link": "https://www.hindustantimes.com/world-news/us-approves-possible-12-billion-defense-and-satellite-tech-sale-to-saudi-arabia-amid-houthi-attacks-101797914452513.html",
+   "published": "Tue, 22 Dec 2026 10:18:47 +0530",
+   "ts": "2026-12-22T04:48:47+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "c6f0e84286cc5961",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "APS martyrs’ parents seek early hearing of case in Federal Constitutional Court",
+   "link": "https://www.dawn.com/news/2052861/aps-martyrs-parents-seek-early-hearing-of-case-in-federal-constitutional-court",
+   "published": "Tue, 22 Dec 2026 09:39:44 +0500",
+   "ts": "2026-12-22T04:39:44+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "d04d085871af471c",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "South Asia’s nuclear risks in the age of artificial intelligence",
+   "link": "https://www.dawn.com/news/2052813/south-asias-nuclear-risks-in-the-age-of-artificial-intelligence",
+   "published": "Tue, 22 Dec 2026 09:30:01 +0500",
+   "ts": "2026-12-22T04:30:01+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "e71c25e3c282ec18",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "‘We became desperate; we needed to scramble’ – BoG Governor on cyberattacks",
+   "link": "https://www.myjoyonline.com/we-became-desperate-we-needed-to-scramble-bog-governor-on-cyberattacks/",
+   "published": "Tue, 22 Dec 2026 04:21:00 +0000",
+   "ts": "2026-12-22T04:21:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Ghana"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "86c21d917138aff3",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "link": "https://www.ariananews.af/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system/",
+   "published": "Tue, 22 Dec 2026 04:17:00 +0000",
+   "ts": "2026-12-22T04:17:00+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "7f58a4c91d22a060",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+   "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 04:15:33 +0000",
+   "ts": "2026-12-22T04:15:33+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "9603c4f26748033c",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "BoG Governor opens up on frantic efforts to contain banking sector cyberattacks",
+   "link": "https://www.myjoyonline.com/bog-governor-opens-up-on-frantic-efforts-to-contain-banking-sector-cyberattacks/",
+   "published": "Tue, 22 Dec 2026 04:06:00 +0000",
+   "ts": "2026-12-22T04:06:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Ghana"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "54e8d54137d1ff94",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Prepared for the pushback?",
+   "link": "https://www.dawn.com/news/2052966/prepared-for-the-pushback",
+   "published": "Tue, 22 Dec 2026 09:05:48 +0500",
+   "ts": "2026-12-22T04:05:48+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "6f78cf94f191f884",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "The U.S. Hit Adversaries With 20,000 Sanctions—but They’re Not Working Anymore",
+   "link": "https://www.hindustantimes.com/world-news/the-u-s-hit-adversaries-with-20-000-sanctions-but-they-re-not-working-anymore-101797911429277.html",
+   "published": "Tue, 22 Dec 2026 09:21:20 +0530",
+   "ts": "2026-12-22T03:51:20+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "878ff4f21bf5e503",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "State of emergency remains an option as police escalate response to gang violence ahead of Christmas",
+   "link": "https://www.breakingbelizenews.com/2026/12/21/state-of-emergency-remains-an-option-as-police-escalate-response-to-gang-violence-ahead-of-christmas/",
+   "published": "Tue, 22 Dec 2026 03:43:48 +0000",
+   "ts": "2026-12-22T03:43:48+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "17240128493c8714",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
+   "link": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
+   "published": "Tue, 22 Dec 2026 04:36:38 +0100",
+   "ts": "2026-12-22T03:36:38+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "1494f13b644004cd",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Drone strike in Iraq kills Kataeb Hezbollah commander, 3 Iranians",
+   "link": "https://www.al-monitor.com/originals/2026/12/drone-strike-iraq-kills-kataeb-hezbollah-commander-3-iranians",
+   "published": "2026-12-21T22:30:20-0500",
+   "ts": "2026-12-22T03:30:20+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "a39b421194adc248",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Australia warns of growing cyberattack threat and increasingly sophisticated tactics",
+   "link": "https://www.france24.com/en/australia/20261222-australia-warns-of-growing-cyberattack-threat-and-increasingly-sophisticated-tactics",
+   "published": "Tue, 22 Dec 2026 03:29:42 GMT",
+   "ts": "2026-12-22T03:29:42+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "bf40ad265f5f7a84",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Report: Suez Route Has Regained Half of East-West Boxship Traffic",
+   "link": "https://maritime-executive.com/article/report-suez-route-has-regained-half-of-east-west-boxship-traffic",
+   "published": "2026-12-21T22:13:44-05:00",
+   "ts": "2026-12-22T03:13:44+00:00",
+   "matched": [
+    "Red Sea shipping"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [
+    "Suez Canal"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "a841b6d71c65cb5e",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Kuwait responds to missile and drone attack as Iran targets US Patriot system",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system",
+   "published": "Tue, 22 Dec 2026 03:13:26 +0000",
+   "ts": "2026-12-22T03:13:26+00:00",
+   "matched": [
+    "drone strike",
+    "missile defence"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Kuwait",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "29b28c799b865f6d",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Govt relies on exports to bail out cane growers",
+   "link": "https://www.dawn.com/news/2052941/govt-relies-on-exports-to-bail-out-cane-growers",
+   "published": "Tue, 22 Dec 2026 07:51:17 +0500",
+   "ts": "2026-12-22T02:51:17+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "4d1aa1943c449792",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Barrick invokes force majeure at Reko Diq",
+   "link": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq",
+   "published": "Tue, 22 Dec 2026 07:51:15 +0500",
+   "ts": "2026-12-22T02:51:15+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "05b9e6b574623c1d",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
+   "link": "https://www.japantimes.co.jp/news/2026/12/22/world/politics/nato-drone-romania-black-sea/",
+   "published": "Tue, 22 Dec 2026 11:44:00 +0900",
+   "ts": "2026-12-22T02:44:00+00:00",
+   "matched": [
+    "Black Sea shipping"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Romania"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "0f7e2195c6bf6d1b",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Australians urged to buy only what they need after wave of cyber attacks",
+   "link": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032",
+   "published": "Tue, 22 Dec 2026 02:42:25 +0000",
+   "ts": "2026-12-22T02:42:25+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "d62f3bfbd3f0c1c7",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(2nd LD) More university student councils oppose chief justice impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261222001952315",
+   "published": "Tue, 22 Dec 2026 11:23:52 +0900",
+   "ts": "2026-12-22T02:23:52+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "668d5254ba8920af",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+   "link": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run",
+   "published": "Tue, 22 Dec 2026 02:00:12 +0000",
+   "ts": "2026-12-22T02:00:12+00:00",
+   "matched": [
+    "carrier strike group"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "fbb53f179975f09b",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+   "link": "https://www.straitstimes.com/asia/australias-albanese-vows-to-protect-supply-chains-amid-wave-of-cyberattacks",
+   "published": "Tue, 22 Dec 2026 09:57:30 +0800",
+   "ts": "2026-12-22T01:57:30+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "cc27d427d812bfc3",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Saudi coalition intercepts Houthi ballistic missile targeting eastern region",
+   "link": "https://tribune.com.pk/story/2646835/saudi-coalition-intercepts-houthi-ballistic-missile-targeting-eastern-region",
+   "published": "Tue, 22 Dec 26 06:22:05 +0500",
+   "ts": "2026-12-22T01:22:05+00:00",
+   "matched": [
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
+   "id": "bfa2aa1453641e4e",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Kansas declares emergency after AI cyberattack disrupts unemployment benefits",
+   "link": "https://www.hindustantimes.com/world-news/us-news/kansas-declares-disaster-emergency-after-ai-cyberattack-disrupts-unemployment-benefits-101797898429100.html",
+   "published": "Tue, 22 Dec 2026 06:45:56 +0530",
+   "ts": "2026-12-22T01:15:56+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
    "id": "e89840c4e9368be7",
    "region": "East Asia",
    "source": "Japan Times",
@@ -825,6 +1994,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "cd27ce6271f7a069",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+   "link": "https://tribune.com.pk/story/2646832/us-approves-possible-sale-to-saudi-of-ballistic-missile-warning-satellite-communications-system",
+   "published": "Tue, 22 Dec 26 06:04:55 +0500",
+   "ts": "2026-12-22T01:04:55+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
   },
   {
    "id": "a7ffaaefab369664",
@@ -1022,6 +2214,31 @@
    "fetched_at": "2026-12-22T01:18:17+00:00"
   },
   {
+   "id": "51e282e710b5315d",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Iran says it targeted Patriot missile defence system at Kuwaiti air base",
+   "link": "https://tribune.com.pk/story/2646831/iran-says-it-targeted-patriot-missile-defence-system-at-kuwaiti-air-base",
+   "published": "Tue, 22 Dec 26 04:58:32 +0500",
+   "ts": "2026-12-21T23:58:32+00:00",
+   "matched": [
+    "airspace violation",
+    "missile defence"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Kuwait",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
+  },
+  {
    "id": "4f7d85ffaf5d137d",
    "region": "South America",
    "source": "Rio Times",
@@ -1196,6 +2413,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "3f4cf438497e13ba",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Top Democrat says a US invasion of Cuba would be an ‘invitation to disaster’",
+   "link": "https://www.myjoyonline.com/top-democrat-says-a-us-invasion-of-cuba-would-be-an-invitation-to-disaster/",
+   "published": "Mon, 21 Dec 2026 22:50:00 +0000",
+   "ts": "2026-12-21T22:50:00+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
   },
   {
    "id": "6996234a367c4d81",
@@ -2295,6 +3535,26 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-21T18:50:34+00:00"
+  },
+  {
+   "id": "f35bb95c93269ca5",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Reko Diq faces issues post terror attack",
+   "link": "https://tribune.com.pk/story/2646742/barrick-declares-force-majeure-on-reko-diq",
+   "published": "Mon, 21 Dec 26 21:18:51 +0500",
+   "ts": "2026-12-21T16:18:51+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
   },
   {
    "id": "254df9e65128396d",
@@ -3834,6 +5094,28 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-21T08:44:40+00:00"
+  },
+  {
+   "id": "64994bcc81b852a4",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Empty shelves in Australia after cyberattacks target retailers, banks",
+   "link": "https://www.cbc.ca/player/play/9.7469869?cmp=rss",
+   "published": "Sun, 20 Dec 2026 22:00:01 EST",
+   "ts": "2026-12-21T03:00:01+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T07:54:21+00:00"
   },
   {
    "id": "794e5273f32a2e2f",
