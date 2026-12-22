@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T18:50:34+00:00",
+  "updated": "2026-12-22T01:18:17+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -323,7 +323,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -575,7 +575,8 @@
    },
    "Barbados Today": {
     "region": "Caribbean",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 504"
    },
    "Haitian Times": {
     "region": "Caribbean",
@@ -804,6 +805,1088 @@
  },
  "items": [
   {
+   "id": "e89840c4e9368be7",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "AI chip curbs passed by U.S. Congress in wake of Nvidia scandal",
+   "link": "https://www.japantimes.co.jp/business/2026/12/22/tech/ai-chip-curbs-congress-nvidia/",
+   "published": "Tue, 22 Dec 2026 10:13:00 +0900",
+   "ts": "2026-12-22T01:13:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "a7ffaaefab369664",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) More university student councils oppose chief justice impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261222001951315",
+   "published": "Tue, 22 Dec 2026 10:02:59 +0900",
+   "ts": "2026-12-22T01:02:59+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "43229a3e8aad1d9c",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Pro-independence parties should face ban after Taiwan reunification: ex-official",
+   "link": "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official",
+   "published": "Tue, 22 Dec 2026 01:00:09 +0000",
+   "ts": "2026-12-22T01:00:09+00:00",
+   "matched": [
+    "Taiwan Strait"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Taiwan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "65aa0fa9ac32a178",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Morning digest: Home Ministry bars foreigners/OCIs from participating in anti-government protests; UN Security Council picks top official Catherine Pollard as interim chief; and more",
+   "link": "https://www.thehindu.com/news/the-hindu-morning-digest-december-22-2026/article71842983.ece",
+   "published": "Tue, 22 Dec 2026 06:25:50 +0530",
+   "ts": "2026-12-22T00:55:50+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "b4bf848933e3057b",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Australia warns hacked data could power next wave of cyberattacks",
+   "link": "https://www.scmp.com/news/asia/australasia/article/3378915/australia-warns-hacked-data-could-power-next-wave-cyberattacks",
+   "published": "Tue, 22 Dec 2026 00:46:28 +0000",
+   "ts": "2026-12-22T00:46:28+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "b303614d1a77ade5",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Romania Says It Has Proof of Russian Attacks on Black Sea Shipping",
+   "link": "https://maritime-executive.com/article/romania-says-it-has-proof-of-russian-attacks-on-black-sea-shipping",
+   "published": "2026-12-21T19:26:10-05:00",
+   "ts": "2026-12-22T00:26:10+00:00",
+   "matched": [
+    "Black Sea shipping"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Romania",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "3f4dc8db3df1c649",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Iran’s IRGC claims strike on US Patriot missile defence system at Kuwait military base",
+   "link": "https://www.hindustantimes.com/world-news/us-news/irans-irgc-claims-strike-on-us-patriot-missile-defence-system-at-kuwait-military-base-101797898364739.html",
+   "published": "Tue, 22 Dec 2026 05:53:49 +0530",
+   "ts": "2026-12-22T00:23:49+00:00",
+   "matched": [
+    "missile defence"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Kuwait",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "d3afdb4c9378a51e",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Anti-government protests may be backfiring as Eisenkot's bloc gains support - poll",
+   "link": "https://www.jpost.com/israel-news/article-918936",
+   "published": "Tue, 22 Dec 2026 00:18:36 GMT",
+   "ts": "2026-12-22T00:18:36+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "98dd101c5fab03c9",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "More university student councils oppose chief justice impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261222001900315",
+   "published": "Tue, 22 Dec 2026 09:00:54 +0900",
+   "ts": "2026-12-22T00:00:54+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "9bb1f133c8dbd1df",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 00:00:00 +0000",
+   "ts": "2026-12-22T00:00:00+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Kuwait",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "4f7d85ffaf5d137d",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Venezuela Votes to Scrap Anti-Sanctions Law",
+   "link": "https://www.riotimesonline.com/venezuela-assembly-repeals-anti-sanctions-law-first-vote/",
+   "published": "Mon, 21 Dec 2026 23:41:23 +0000",
+   "ts": "2026-12-21T23:41:23+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "75462b282163bd94",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iraq condemns drone strike amid suspicion of assassination",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/iraq-condemns-drone-strike-amid-suspicion-of-assassination?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 23:38:01 +0000",
+   "ts": "2026-12-21T23:38:01+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "a02bb273f6e19f1a",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "A rare look at the Iranian island caught in the fight for the Strait of Hormuz",
+   "link": "https://www.pbs.org/newshour/show/a-rare-look-at-the-iranian-island-caught-in-the-fight-for-the-strait-of-hormuz",
+   "published": "Mon, 21 Dec 2026 18:35:59 -0500",
+   "ts": "2026-12-21T23:35:59+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "16546584c16153cd",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
+   "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 23:35:31 +0000",
+   "ts": "2026-12-21T23:35:31+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "12df41adbcd0d659",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Iran Ceasefire Odds Rise to 49% for Jan 15",
+   "link": "https://www.riotimesonline.com/iran-ceasefire-odds-rise-to-49-percent-jan-15/",
+   "published": "Mon, 21 Dec 2026 23:31:29 +0000",
+   "ts": "2026-12-21T23:31:29+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "003f5b0e3910be64",
+   "region": "Australia & NZ",
+   "source": "RNZ National",
+   "title": "Nelson Mayor Nick Smith narrowly avoids vote of no confidence",
+   "link": "https://www.rnz.co.nz/news/political/3311767/nelson-mayor-nick-smith-narrowly-avoids-vote-of-no-confidence",
+   "published": "Tue, 22 Dec 2026 12:17:00 +1300",
+   "ts": "2026-12-21T23:17:00+00:00",
+   "matched": [
+    "no-confidence vote"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "b3221814bf81ddb3",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Australia warns second wave of cyberattacks could be coming",
+   "link": "https://www.straitstimes.com/asia/australianz/australia-warns-second-wave-of-cyberattacks-could-be-coming",
+   "published": "Tue, 22 Dec 2026 06:55:00 +0800",
+   "ts": "2026-12-21T22:55:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "8ae9760aafa5f600",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "published": "Mon, 21 Dec 2026 22:52:24 GMT",
+   "ts": "2026-12-21T22:52:24+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "6996234a367c4d81",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US Congress passes sweeping chip export controls targeting China, pending Trump’s signature",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+   "published": "Mon, 21 Dec 2026 22:41:37 +0000",
+   "ts": "2026-12-21T22:41:37+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "27db375567ff7a1c",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "US lawmakers pass chip export restrictions aimed at China",
+   "link": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
+   "published": "Tue, 22 Dec 2026 06:32:00 +0800",
+   "ts": "2026-12-21T22:32:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "180d0581a2530dc7",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "International News: Cartels targeting social media influencers in Mexico as online fame becomes tool for criminal groups",
+   "link": "https://www.breakingbelizenews.com/2026/12/21/international-news-cartels-targeting-social-media-influencers-in-mexico-as-online-fame-becomes-tool-for-criminal-groups/",
+   "published": "Mon, 21 Dec 2026 22:25:49 +0000",
+   "ts": "2026-12-21T22:25:49+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Mexico"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "d0c560703433dacf",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.myjoyonline.com/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal/",
+   "published": "Mon, 21 Dec 2026 22:25:07 +0000",
+   "ts": "2026-12-21T22:25:07+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "6698ea77447cc31d",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Two tankers explode in Hormuz, Iran says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says",
+   "published": "Mon, 21 Dec 2026 22:24:55 +0000",
+   "ts": "2026-12-21T22:24:55+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "d269e9dd78a8db9c",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "The sand pile central to ending China's rare earths monopoly",
+   "link": "https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768",
+   "published": "Mon, 21 Dec 2026 21:59:37 +0000",
+   "ts": "2026-12-21T21:59:37+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "c531549848aba61f",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
+   "link": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
+   "published": "2026-12-21T16:43:00-05:00",
+   "ts": "2026-12-21T21:43:00+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "41638fe7c095c2cc",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Famine threatens South Sudan as millions face worsening hunger",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:41:29 +0000",
+   "ts": "2026-12-21T21:41:29+00:00",
+   "matched": [
+    "famine"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "South Sudan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "9938d4139f5ab5c6",
+   "region": "Maritime",
+   "source": "MarineLink",
+   "title": "NATO Allies Deploy Anti-Drone Equipment to Romania Amidst Black Sea Attacks",
+   "link": "https://www.marinelink.com/news/nato-allies-deploy-antidrone-equipment-545257",
+   "published": "Mon, 21 Dec 2026 21:40:53 Z",
+   "ts": "2026-12-21T21:40:53+00:00",
+   "matched": [
+    "drone strike",
+    "Black Sea shipping"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Romania"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "f9bd297580ec6254",
+   "region": "Global",
+   "source": "DW",
+   "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+   "link": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Mon, 21 Dec 2026 21:39:00 GMT",
+   "ts": "2026-12-21T21:39:00+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "5cbf19de1ee884c1",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:37:11 +0000",
+   "ts": "2026-12-21T21:37:11+00:00",
+   "matched": [
+    "political prisoners"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "0d8ae6a32798c359",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "International News: Pope Leo welcomes Ukraine Christmas truce and Cuba’s release of 709 prisoners",
+   "link": "https://www.breakingbelizenews.com/2026/12/21/international-news-pope-leo-welcomes-ukraine-christmas-truce-and-cubas-release-of-709-prisoners/",
+   "published": "Mon, 21 Dec 2026 21:29:16 +0000",
+   "ts": "2026-12-21T21:29:16+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "08560a5021f4defd",
+   "region": "Southeast Asia",
+   "source": "Bangkok Post",
+   "title": "Hotels call for state help with cyber-threats",
+   "link": "https://www.bangkokpost.com/business/general/3376579/hotels-call-for-state-help-with-cyberthreats",
+   "published": "Tue, 22 Dec 2026 04:26:00 +0700",
+   "ts": "2026-12-21T21:26:00+00:00",
+   "matched": [
+    "ransomware attack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "7dda6c5c628489d4",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
+   "link": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece",
+   "published": "Tue, 22 Dec 2026 02:45:39 +0530",
+   "ts": "2026-12-21T21:15:39+00:00",
+   "matched": [
+    "water-sharing dispute"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "a3460eff3a62d3ca",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Four people killed in drone attack on Iraq highway",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 21:05:29 +0000",
+   "ts": "2026-12-21T21:05:29+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "10b920fd756190b4",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
+   "link": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation",
+   "published": "Mon, 21 Dec 2026 21:00:59 +0000",
+   "ts": "2026-12-21T21:00:59+00:00",
+   "matched": [
+    "drone strike",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "94e83eb8fafbe831",
+   "region": "Global",
+   "source": "DW",
+   "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+   "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Mon, 21 Dec 2026 20:46:00 GMT",
+   "ts": "2026-12-21T20:46:00+00:00",
+   "matched": [
+    "famine"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "South Sudan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "764763784125a85c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
+   "published": "Mon, 21 Dec 2026 20:39:38 +0000",
+   "ts": "2026-12-21T20:39:38+00:00",
+   "matched": [
+    "Houthi",
+    "Bab el-Mandeb"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Djibouti",
+    "Yemen"
+   ],
+   "seas": [
+    "Gulf of Aden",
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "b4c083b92fcc6769",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike",
+   "link": "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
+   "published": "2026-12-21T15:30:37-0500",
+   "ts": "2026-12-21T20:30:37+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "2ed32aba41dd0096",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+   "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+   "published": "Mon, 21 Dec 2026 20:27:31 +0000",
+   "ts": "2026-12-21T20:27:31+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Spain"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "6d5ac81b5be6dfcf",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
+   "link": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages",
+   "published": "Mon, 21 Dec 2026 15:21:59 -0500",
+   "ts": "2026-12-21T20:21:59+00:00",
+   "matched": [
+    "hostage"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan",
+    "Pakistan",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "300ec82eba3b90ac",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Sudan’s community kitchens struggle to survive as war and soaring food prices deepen hunger crisis",
+   "link": "http://www.africanews.com/2026/12/21/sudans-community-kitchens-struggle-to-survive-as-war-and-soaring-food-prices-deepen-hunger/",
+   "published": "Mon, 21 Dec 2026 20:17:09 +0000",
+   "ts": "2026-12-21T20:17:09+00:00",
+   "matched": [
+    "food price spike"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "8c42678b84aaf263",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
+   "link": "https://www.hindustantimes.com/world-news/us-news/kataeb-hezbollah-commander-3-iranians-killed-in-iraq-drone-strike-sources-101797884054687.html",
+   "published": "Tue, 22 Dec 2026 01:44:14 +0530",
+   "ts": "2026-12-21T20:14:14+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "c7a64f5394e21ed3",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
+   "published": "Mon, 21 Dec 2026 20:09:30 +0000",
+   "ts": "2026-12-21T20:09:30+00:00",
+   "matched": [
+    "ceasefire violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "94df0ada7b7db274",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Zelensky approves new long-range strikes against Russia",
+   "link": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
+   "published": "Mon, 21 Dec 2026 19:43:47 GMT",
+   "ts": "2026-12-21T19:43:47+00:00",
+   "matched": [
+    "missile test",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "dfbdc11e88c83cf4",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Court sees evidence of Greek spyware deal in phone-hack scandal",
+   "link": "https://www.al-monitor.com/originals/2026/12/court-sees-evidence-greek-spyware-deal-phone-hack-scandal",
+   "published": "2026-12-21T14:30:27-0500",
+   "ts": "2026-12-21T19:30:27+00:00",
+   "matched": [
+    "spyware"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Greece"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "062bc5cb251712fc",
+   "region": "Caribbean",
+   "source": "Havana Times",
+   "title": "Amnesty’s Budour Hassan on Genocide in Gaza",
+   "link": "https://havanatimes.org/interviews/amnestys-budour-hassan-on-genocide-in-gaza/",
+   "published": "Mon, 21 Dec 2026 19:14:01 +0000",
+   "ts": "2026-12-21T19:14:01+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "2078cc66a964fb09",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
+   "link": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
+   "published": "Tue, 22 Dec 2026 00:31:54 +0530",
+   "ts": "2026-12-21T19:01:54+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "f65c34e2d94dd1bd",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
+   "link": "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report",
+   "published": "Mon, 21 Dec 2026 18:59:25 +0000",
+   "ts": "2026-12-21T18:59:25+00:00",
+   "matched": [
+    "power struggle",
+    "drone strike",
+    "Houthi",
+    "Bab el-Mandeb"
+   ],
+   "themes": [
+    "Political",
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Djibouti",
+    "Yemen"
+   ],
+   "seas": [
+    "Gulf of Aden",
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "263d505f91d4d24a",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Togo opposition calls nationwide protests over Bolloré corruption case",
+   "link": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
+   "published": "Mon, 21 Dec 2026 18:56:47 +0000",
+   "ts": "2026-12-21T18:56:47+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Togo"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
    "id": "43873424a7e3b649",
    "region": "Analysis",
    "source": "International Crisis Group",
@@ -899,6 +1982,30 @@
    "fetched_at": "2026-12-21T18:50:34+00:00"
   },
   {
+   "id": "b116bbdbcb40dc0c",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Kataib Hezbollah commander, 3 Iranians killed in strike in Iraq",
+   "link": "https://www.newarab.com/news/kataib-hezbollah-commander-3-iranians-killed-strike-iraq",
+   "published": "Mon, 21 Dec 2026 18:29:57 +0000",
+   "ts": "2026-12-21T18:29:57+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
    "id": "0052e8821f28fc9a",
    "region": "South Asia",
    "source": "Dawn",
@@ -921,6 +2028,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-21T18:50:34+00:00"
+  },
+  {
+   "id": "e31fb3658400b4f1",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
+   "link": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
+   "published": "Mon, 21 Dec 2026 18:01:24 +0000",
+   "ts": "2026-12-21T18:01:24+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Libya"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
   },
   {
    "id": "a5d5c0973d19b1a7",
@@ -965,6 +2094,31 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-21T18:50:34+00:00"
+  },
+  {
+   "id": "4980762629d5003b",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Saudi Arabia pushes ahead with Red Sea tourism drive despite Houthi attacks",
+   "link": "https://www.al-monitor.com/originals/2026/12/saudi-arabia-pushes-ahead-red-sea-tourism-drive-despite-houthi-attacks",
+   "published": "2026-12-21T12:51:00-0500",
+   "ts": "2026-12-21T17:51:00+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
   },
   {
    "id": "3001494faacbf5d3",
@@ -1529,6 +2683,28 @@
    "fetched_at": "2026-12-21T18:50:34+00:00"
   },
   {
+   "id": "91df8f8903a6ea00",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Portugal’s largest bank suspends online services after cyberattack",
+   "link": "https://tribune.com.pk/story/2646717/portugals-largest-bank-suspends-online-services-after-cyberattack",
+   "published": "Mon, 21 Dec 26 17:51:36 +0500",
+   "ts": "2026-12-21T12:51:36+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Portugal"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
    "id": "40772ee9263efb86",
    "region": "East Asia",
    "source": "SCMP Asia",
@@ -1686,6 +2862,50 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-21T18:50:34+00:00"
+  },
+  {
+   "id": "d8ec5c5be32024b0",
+   "region": "Global",
+   "source": "UN News",
+   "title": "World News in Brief: Deadly attacks on Zaporizhzhia, drone strikes in Darfur, concern over MERS deaths in China",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169043",
+   "published": "Mon, 21 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-21T12:00:00+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
+  },
+  {
+   "id": "1bcbfb9876590979",
+   "region": "Global",
+   "source": "UN News",
+   "title": "Famine projected in three areas of South Sudan by March",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+   "published": "Mon, 21 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-21T12:00:00+00:00",
+   "matched": [
+    "famine"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "South Sudan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T01:18:17+00:00"
   },
   {
    "id": "d2a9eb6c395a4869",
