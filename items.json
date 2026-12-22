@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T15:46:46+00:00",
+  "updated": "2026-12-22T21:23:32+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -176,8 +176,7 @@
    },
    "France 24": {
     "region": "Global",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "UN News": {
     "region": "Global",
@@ -189,8 +188,7 @@
    },
    "Splash247": {
     "region": "Maritime",
-    "ok": false,
-    "err": "HTTP 415"
+    "ok": true
    },
    "The Maritime Executive": {
     "region": "Maritime",
@@ -227,12 +225,12 @@
    },
    "Arab News": {
     "region": "MENA",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "The New Arab": {
     "region": "MENA",
-    "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "ok": true
    },
    "Al-Monitor": {
     "region": "MENA",
@@ -281,8 +279,7 @@
    },
    "Dawn": {
     "region": "South Asia",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "Express Tribune": {
     "region": "South Asia",
@@ -298,7 +295,8 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -329,7 +327,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -345,8 +343,7 @@
    },
    "Bangkok Post": {
     "region": "Southeast Asia",
-    "ok": false,
-    "err": "HTTP 451"
+    "ok": true
    },
    "Rappler": {
     "region": "Southeast Asia",
@@ -407,7 +404,7 @@
    "NHK World": {
     "region": "East Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "HTTP 404"
    },
    "Eurasianet": {
     "region": "Central Asia",
@@ -518,7 +515,7 @@
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 403"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -573,7 +570,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -601,8 +598,7 @@
    },
    "Colombia Reports": {
     "region": "South America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "InSight Crime": {
     "region": "Latin America",
@@ -807,6 +803,1010 @@
  },
  "items": [
   {
+   "id": "e3a51156203d5565",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Wave of Attacks on Gulf Shipping as Iran Strikes Back at U.S. Interests",
+   "link": "https://maritime-executive.com/article/wave-of-attacks-on-gulf-shipping-as-iran-strikes-back-on-u-s-interests",
+   "published": "2026-12-22T15:50:00-05:00",
+   "ts": "2026-12-22T20:50:00+00:00",
+   "matched": [
+    "drone strike",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz",
+    "Persian Gulf"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "4b0e23eb72eecdc6",
+   "region": "Global",
+   "source": "DW",
+   "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+   "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 22 Dec 2026 20:38:00 GMT",
+   "ts": "2026-12-22T20:38:00+00:00",
+   "matched": [
+    "ceasefire",
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "7b06f3aaa7652cde",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "China’s top diplomat encourages EU to treat Beijing as partner, not rival",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379045/chinas-top-diplomat-encourages-eu-treat-beijing-partner-not-rival",
+   "published": "Tue, 22 Dec 2026 20:37:46 +0000",
+   "ts": "2026-12-22T20:37:46+00:00",
+   "matched": [
+    "freedom of navigation"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "ff7bfc88542b2c04",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Live: Wall Street retreats on Nvidia credit downgrade",
+   "link": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044",
+   "published": "Tue, 22 Dec 2026 20:36:05 +0000",
+   "ts": "2026-12-22T20:36:05+00:00",
+   "matched": [
+    "credit rating downgrade"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "c3230278c1ee1c56",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
+   "link": "https://www.cbc.ca/news/world/yotpo-data-breach-9.7470044?cmp=rss",
+   "published": "Tue, 22 Dec 2026 15:35:00 EST",
+   "ts": "2026-12-22T20:35:00+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "4323faec6b3db8e5",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Iran blames U.S. for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi",
+   "link": "https://www.pbs.org/newshour/world/iran-blames-u-s-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi",
+   "published": "Tue, 22 Dec 2026 15:34:16 -0500",
+   "ts": "2026-12-22T20:34:16+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "aa47067c91a3f673",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Cyberattack downs India Meteorological Department websites for nearly a week",
+   "link": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece",
+   "published": "Wed, 23 Dec 2026 01:46:49 +0530",
+   "ts": "2026-12-22T20:16:49+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "66b2abf1f79ee8a3",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Why did the University of Toronto reject its own report on discrimination against Muslims and Palestinians?",
+   "link": "https://www.middleeasteye.net/news/why-university-toronto-reject-report-discrimination-muslims-palestinians",
+   "published": "Tue, 22 Dec 2026 20:12:30 +0000",
+   "ts": "2026-12-22T20:12:30+00:00",
+   "matched": [
+    "war crimes",
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "31cbafa6d3a4524c",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Drone Strike in Sahara Buffer Zone Reported",
+   "link": "https://www.riotimesonline.com/morocco-sahara-buffer-zone-drone-strike-reported-2026/",
+   "published": "Tue, 22 Dec 2026 20:11:07 +0000",
+   "ts": "2026-12-22T20:11:07+00:00",
+   "matched": [
+    "buffer zone",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Morocco"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "17109d86bf157d61",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Gunmen Attack Traders Near Gao, Mali",
+   "link": "https://www.riotimesonline.com/gunmen-attack-traders-near-gao-mali-2026/",
+   "published": "Tue, 22 Dec 2026 20:07:10 +0000",
+   "ts": "2026-12-22T20:07:10+00:00",
+   "matched": [
+    "gunmen"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Mali"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "4081b8f36204f9d3",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-purchase-ballistic-missile-early-warning-system-amid-houthi",
+   "published": "Tue, 22 Dec 2026 20:04:36 +0000",
+   "ts": "2026-12-22T20:04:36+00:00",
+   "matched": [
+    "drone strike",
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "dbc9daa894462d63",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "What we know about Ukraine's new ballistic missile",
+   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 20:04:03 GMT",
+   "ts": "2026-12-22T20:04:03+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "9221bcf969429340",
+   "region": "Global",
+   "source": "DW",
+   "title": "Ukraine claims first successful use of its own ballistic missile",
+   "link": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 22 Dec 2026 19:58:00 GMT",
+   "ts": "2026-12-22T19:58:00+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "9771965c3b5364c5",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Iran Reports US Attacks on Vessels to IMO as It Seeks to Pressure Blockade",
+   "link": "https://maritime-executive.com/article/iran-reports-us-attacks-on-vessels-to-imo-as-it-seeks-to-pressure-blockade",
+   "published": "2026-12-22T14:43:44-05:00",
+   "ts": "2026-12-22T19:43:44+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "3964f7a3967d8394",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran likely behind ship attacks off Iraq: Maritime experts",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-likely-behind-ship-attacks-iraq-maritime-experts",
+   "published": "Tue, 22 Dec 2026 19:40:29 +0000",
+   "ts": "2026-12-22T19:40:29+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "1964f438f0c97a8a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Saudi Arabia to purchase ballistic missile early warning system amid Houthi attacks",
+   "link": "https://www.middleeasteye.net/news/saudi-arabia-purchase-satellite-ballistic-missile-early-warning-system-amid-houthi-attacks",
+   "published": "Tue, 22 Dec 2026 19:39:00 +0000",
+   "ts": "2026-12-22T19:39:00+00:00",
+   "matched": [
+    "drone strike",
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "6949f0ab153cc500",
+   "region": "Global",
+   "source": "DW",
+   "title": "EU pushes back against new US export controls on AI chips",
+   "link": "https://www.dw.com/en/eu-pushes-back-against-new-us-export-controls-on-ai-chips/a-80277508?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 22 Dec 2026 19:35:00 GMT",
+   "ts": "2026-12-22T19:35:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "b9399e58979970eb",
+   "region": "Europe",
+   "source": "Politico Europe",
+   "title": "Resignation calls hound Mitsotakis as Greek spyware case heats up",
+   "link": "https://www.politico.eu/article/greek-prime-minister-mitsotakis-faces-new-calls-to-resign-as-spyware-case-heats-up/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "published": "Tue, 22 Dec 2026 19:28:06 +0000",
+   "ts": "2026-12-22T19:28:06+00:00",
+   "matched": [
+    "spyware"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Greece"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "b2a37087dcdd83aa",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation",
+   "link": "https://www.dawn.com/news/2053065/trump-announces-sale-of-red-cross-hq-in-washington-to-his-presidential-library-foundation",
+   "published": "Wed, 23 Dec 2026 00:26:34 +0500",
+   "ts": "2026-12-22T19:26:34+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "1dbe7187eaa4c8fa",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Top ICC official says states must act ‘now’ to protect against US sanctions",
+   "link": "https://www.aljazeera.com/news/2026/12/22/top-icc-official-says-states-must-act-now-to-protect-against-us-sanctions?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 19:15:10 +0000",
+   "ts": "2026-12-22T19:15:10+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "ce7506c5ce3c6e7c",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Trump's peace push is giving Putin more reasons to keep fighting",
+   "link": "https://kyivindependent.com/how-trumps-ukraine-peace-push-gave-russia-more-room-to-wage-war/",
+   "published": "Tue, 22 Dec 2026 19:10:16 GMT",
+   "ts": "2026-12-22T19:10:16+00:00",
+   "matched": [
+    "peace deal"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "15b28de55fd574c1",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Ukraine war latest: Zaporizhzhia attacks intensify as Zelensky calls Trump for more air defense",
+   "link": "https://kyivindependent.com/ukraine-war-latest-zaporizhzhia-attacks-intensify-as-zelensky-calls-trump-for-more-air-defense/",
+   "published": "Tue, 22 Dec 2026 19:08:18 GMT",
+   "ts": "2026-12-22T19:08:18+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "7bb2c5f4addaee83",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan rejects India's 'unilateral' legislative changes on delimitation in occupied Kashmir",
+   "link": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir",
+   "published": "Tue, 22 Dec 2026 23:57:06 +0500",
+   "ts": "2026-12-22T18:57:06+00:00",
+   "matched": [
+    "UN Security Council resolution"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "67321db0994ef8c4",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Saudi-Led Coalition Backs Taiz Offensive Against Houthis with Targeted Airstrikes",
+   "link": "https://english.aawsat.com/node/5355756",
+   "published": "Tue, 22 Dec 2026 18:53:35 +0000",
+   "ts": "2026-12-22T18:53:35+00:00",
+   "matched": [
+    "airstrike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "635380f395e98238",
+   "region": "North America",
+   "source": "Global News Canada",
+   "title": "Apple pushes iPhone security fix for ‘extremely sophisticated’ cyberattack",
+   "link": "https://globalnews.ca/news/12202987/iphone-zero-day-cyberattack-patch-ios-27/",
+   "published": "Tue, 22 Dec 2026 18:24:49 +0000",
+   "ts": "2026-12-22T18:24:49+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "3176eced7fda32ac",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian evening drone attack on Kyiv injures 3, residents rescued from building",
+   "link": "https://kyivindependent.com/russian-evening-drone-attack-on-kyiv-injures-3-residents-rescued-from-building/",
+   "published": "Tue, 22 Dec 2026 18:23:29 GMT",
+   "ts": "2026-12-22T18:23:29+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "69b56e7dec2f9170",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Israel has not lifted Gaza aid blockade, says UN, as fifth child dies of hypothermia",
+   "link": "https://www.theguardian.com/world/2026/dec/22/israel-gaza-aid-blockade-un-hypothermia-cold-children",
+   "published": "Tue, 22 Dec 2026 18:01:51 GMT",
+   "ts": "2026-12-22T18:01:51+00:00",
+   "matched": [
+    "aid blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "c07870f4923d5168",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Gaza rejects France's claim that Israeli blockade lifted",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/gaza-rejects-french-fms-claim-israeli-blockade-has-been-lifted",
+   "published": "Tue, 22 Dec 2026 17:37:57 +0000",
+   "ts": "2026-12-22T17:37:57+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "France",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "50c9f1ff97cb289f",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Aerial footage shows Ecuadorian town buried in mud after deadly slides",
+   "link": "https://www.euronews.com/video/2026/12/22/aerial-footage-shows-ecuadorian-town-buried-in-mud-after-deadly-slides",
+   "published": "Tue, 22 Dec 2026 18:30:16 +0100",
+   "ts": "2026-12-22T17:30:16+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Ecuador"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "dfd84b20bf95e9d3",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Houthis and Yemen government trade blame after strike kills 17",
+   "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+   "published": "Tue, 22 Dec 2026 17:11:51 GMT",
+   "ts": "2026-12-22T17:11:51+00:00",
+   "matched": [
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "35281c492e182cb1",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Roads Minister calls for tougher sanctions against concrete spillage on roads",
+   "link": "https://www.myjoyonline.com/roads-minister-calls-for-tougher-sanctions-against-concrete-spillage-on-roads/",
+   "published": "Tue, 22 Dec 2026 17:10:43 +0000",
+   "ts": "2026-12-22T17:10:43+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "3923ab83f01a5d7d",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "UK condemns Houthi attacks in Yemen's Taiz governorate",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-condemns-houthi-attacks-taiz-governorate",
+   "published": "Tue, 22 Dec 2026 17:03:38 +0000",
+   "ts": "2026-12-22T17:03:38+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "b5127c1b72eb834a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Tony Blair and Netanyahu backed the Ellisons’s ambitions to dominate US media, report shows",
+   "link": "https://www.middleeasteye.net/news/tony-blair-and-netanyahu-backed-ellisons-ambitions-dominate-us-media",
+   "published": "Tue, 22 Dec 2026 17:01:18 +0000",
+   "ts": "2026-12-22T17:01:18+00:00",
+   "matched": [
+    "war crimes",
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "eaa063ce458b72fb",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Video Editor (Freelance)",
+   "link": "https://kyivindependent.com/video-editor-freelance-4/",
+   "published": "Tue, 22 Dec 2026 16:39:54 GMT",
+   "ts": "2026-12-22T16:39:54+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "18a89d637e46218e",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Senegal president welcomes $2 billion IMF bailout loan",
+   "link": "http://www.africanews.com/2026/12/22/senegal-president-welcomes-2-billion-imf-bailout-loan/",
+   "published": "Tue, 22 Dec 2026 16:37:54 +0000",
+   "ts": "2026-12-22T16:37:54+00:00",
+   "matched": [
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Senegal"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "8a7c13ef11d1b120",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Iran scientist's killing hints at return to Israeli shadow war",
+   "link": "https://www.newarab.com/news/iran-scientists-killing-hints-return-israeli-shadow-war",
+   "published": "Tue, 22 Dec 2026 16:35:45 +0000",
+   "ts": "2026-12-22T16:35:45+00:00",
+   "matched": [
+    "chemical weapons"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "e4e816593d7f9a55",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+   "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
+   "published": "Tue, 22 Dec 2026 16:35:18 +0000",
+   "ts": "2026-12-22T16:35:18+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "606e2ac2865954ec",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "More than 1,000 pharmacies across Russia affected by suspected cyberattack as major chains remain shut for second day",
+   "link": "https://meduza.io/en/news/2026/12/22/more-than-1-000-pharmacies-across-russia-affected-by-suspected-cyberattack-as-major-chains-remain-shut-for-second-day",
+   "published": "Tue, 22 Dec 2026 19:30:14 +0300",
+   "ts": "2026-12-22T16:30:14+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "90c75fc79f0eeef2",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Germany's Merz slams AfD remigration plans as 'ethnic cleansing'",
+   "link": "https://www.newarab.com/news/germanys-merz-slams-afd-remigration-plans-ethnic-cleansing",
+   "published": "Tue, 22 Dec 2026 16:23:33 +0000",
+   "ts": "2026-12-22T16:23:33+00:00",
+   "matched": [
+    "ethnic cleansing"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Germany"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "a30703bd6327b076",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Reko Diq attack: Asif says Pakistan reserves the right to respond, with both military and diplomatic options available",
+   "link": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available",
+   "published": "Tue, 22 Dec 2026 21:16:58 +0500",
+   "ts": "2026-12-22T16:16:58+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "6f53f2ff406ff0c0",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "All those involved in Reko Diq attack will be 'fully accounted for', vows military’s top brass",
+   "link": "https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass",
+   "published": "Tue, 22 Dec 2026 21:13:34 +0500",
+   "ts": "2026-12-22T16:13:34+00:00",
+   "matched": [
+    "terror attack",
+    "defence pact"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "4e294270f48a3d78",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Zelensky claims first successful strike on Russia using Ukrainian-made missile",
+   "link": "https://www.scmp.com/news/world/europe/article/3379040/zelensky-claims-first-successful-strike-russia-using-ukrainian-made-missile",
+   "published": "Tue, 22 Dec 2026 16:03:45 +0000",
+   "ts": "2026-12-22T16:03:45+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "b92f6d341a9ac54e",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "State Duma Allows Companies to Use Small Arms for Security",
+   "link": "https://www.themoscowtimes.com/2026/12/22/state-duma-allows-companies-to-use-small-arms-for-security-a812599",
+   "published": "Tue, 22 Dec 2026 16:03:32 GMT",
+   "ts": "2026-12-22T16:03:32+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "33d545bbb14ebc16",
+   "region": "Global",
+   "source": "France 24",
+   "title": "‘They want to destroy our memory’: Russia bombs 18th-century ships in Ukraine",
+   "link": "https://www.france24.com/en/europe/20261222-memory-russia-destroys-ships-ukraine-khortytsia-island",
+   "published": "Tue, 22 Dec 2026 15:48:05 GMT",
+   "ts": "2026-12-22T15:48:05+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "158058ef42d50058",
    "region": "South Asia",
    "source": "Kathmandu Post",
@@ -872,6 +1872,32 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-22T15:46:46+00:00"
+  },
+  {
+   "id": "2649f1279b773558",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan, Oman reaffirm commitment to continuing mediation efforts amid regional conflict",
+   "link": "https://www.dawn.com/news/2053003/pakistan-oman-reaffirm-commitment-to-continuing-mediation-efforts-amid-regional-conflict",
+   "published": "Tue, 22 Dec 2026 20:33:34 +0500",
+   "ts": "2026-12-22T15:33:34+00:00",
+   "matched": [
+    "foreign exchange reserves",
+    "Strait of Hormuz",
+    "Bab el-Mandeb"
+   ],
+   "themes": [
+    "Economic",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan",
+    "Oman"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
   },
   {
    "id": "76cfe101f914d6a2",
@@ -988,6 +2014,28 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "eef344f49d0660a7",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Nvidia scandal: US Congress passes bill tightening chip export controls",
+   "link": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls",
+   "published": "Tue, 22 Dec 2026 15:19:38 GMT",
+   "ts": "2026-12-22T15:19:38+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "d716f44dbb2d0c9d",
    "region": "Global",
    "source": "BBC World",
@@ -1058,6 +2106,33 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "8decb5bbd3cbe983",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "New Israel PM Eisenkot in US to befriend Trump and reverse dwindling support",
+   "link": "https://www.dawn.com/news/2053010/new-israel-pm-eisenkot-in-us-to-befriend-trump-and-reverse-dwindling-support",
+   "published": "Tue, 22 Dec 2026 19:53:49 +0500",
+   "ts": "2026-12-22T14:53:49+00:00",
+   "matched": [
+    "regime change",
+    "peace talks",
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Political",
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "56dd18bc6640e12d",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -1109,6 +2184,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-22T15:46:46+00:00"
+  },
+  {
+   "id": "6216374a62f3218c",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle settler outpost",
+   "link": "https://www.dawn.com/news/2053047/israeli-forces-arrest-dozens-in-raid-at-west-bank-refugee-camp-dismantle-settler-outpost",
+   "published": "Tue, 22 Dec 2026 19:35:43 +0500",
+   "ts": "2026-12-22T14:35:43+00:00",
+   "matched": [
+    "troop buildup"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
   },
   {
    "id": "baae54939e147632",
@@ -1479,6 +2577,28 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "97bfdd15ffcebf88",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Increasing data breaches in France",
+   "link": "https://www.france24.com/en/increasing-data-breaches-in-france",
+   "published": "Tue, 22 Dec 2026 13:02:20 GMT",
+   "ts": "2026-12-22T13:02:20+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "84e1eb4552a30823",
    "region": "Southern Africa",
    "source": "The Namibian",
@@ -1772,6 +2892,28 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "0b60a10a7e18442f",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "States must act 'right now' to protect ICC from US sanctions, top court official says",
+   "link": "https://tribune.com.pk/story/2646899/states-must-act-right-now-to-protect-icc-from-us-sanctions-top-court-official-says",
+   "published": "Tue, 22 Dec 26 17:17:08 +0500",
+   "ts": "2026-12-22T12:17:08+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "83f36a7d4024ad2c",
    "region": "Global",
    "source": "Al Jazeera",
@@ -1977,6 +3119,29 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "daff76a330b867a8",
+   "region": "Global",
+   "source": "France 24",
+   "title": "US House approves chip export controls",
+   "link": "https://www.france24.com/en/us-house-approves-chip-export-controls",
+   "published": "Tue, 22 Dec 2026 11:27:20 GMT",
+   "ts": "2026-12-22T11:27:20+00:00",
+   "matched": [
+    "export controls",
+    "export ban"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "402d37d48b815f71",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -2155,6 +3320,29 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "54c7927b47070232",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Israel's blockade forces Gaza families to burn food for fuel",
+   "link": "https://www.newarab.com/news/israels-blockade-forces-gaza-families-burn-food-fuel",
+   "published": "Tue, 22 Dec 2026 10:05:14 +0000",
+   "ts": "2026-12-22T10:05:14+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "7edb5370224fb791",
    "region": "North America",
    "source": "CBC World",
@@ -2244,6 +3432,28 @@
    "fetched_at": "2026-12-22T15:46:46+00:00"
   },
   {
+   "id": "00584a7057f65c72",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Pakistan urges global community's role in Indus Waters Treaty's full implementation",
+   "link": "https://tribune.com.pk/story/2646885/pakistan-urges-global-communitys-role-in-indus-waters-treatys-full-implementation",
+   "published": "Tue, 22 Dec 26 14:06:05 +0500",
+   "ts": "2026-12-22T09:06:05+00:00",
+   "matched": [
+    "water-sharing dispute"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
    "id": "9ff2aa25a4d86e8f",
    "region": "Europe",
    "source": "Kyiv Independent",
@@ -2309,6 +3519,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-22T15:46:46+00:00"
+  },
+  {
+   "id": "055a15f574567555",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "US approves $12bn Saudi missile warning system sale",
+   "link": "https://www.newarab.com/news/us-approves-12bn-saudi-missile-warning-system-sale",
+   "published": "Tue, 22 Dec 2026 08:29:09 +0000",
+   "ts": "2026-12-22T08:29:09+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-22T21:23:32+00:00"
   },
   {
    "id": "a5cb8a04e287e96a",
