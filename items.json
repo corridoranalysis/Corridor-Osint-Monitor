@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T08:40:14+00:00",
+  "updated": "2026-12-23T10:41:34+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -323,7 +323,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -442,7 +442,8 @@
    },
    "Politico Europe": {
     "region": "Europe",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Kyiv Independent": {
     "region": "Europe",
@@ -587,7 +588,8 @@
    },
    "MercoPress": {
     "region": "South America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Rio Times": {
     "region": "South America",
@@ -803,6 +805,512 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "ce5e656e3cb12f0a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iraq orders team to Iran, implying blame for tanker attacks",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-orders-team-iran-implying-blame-tanker-attacks",
+   "published": "Wed, 23 Dec 2026 10:32:15 +0000",
+   "ts": "2026-12-23T10:32:15+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "88910e4f6d700e01",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Drones Hit Russia, Missiles Pummel Ukraine Ahead of Holiday Truce",
+   "link": "https://www.themoscowtimes.com/2026/12/23/drones-hit-russia-missiles-pummel-ukraine-ahead-of-holiday-truce-a812602",
+   "published": "Wed, 23 Dec 2026 10:31:13 GMT",
+   "ts": "2026-12-23T10:31:13+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "668789be9fd2bf97",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+   "link": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+   "published": "Wed, 23 Dec 2026 18:29:15 +0800",
+   "ts": "2026-12-23T10:29:15+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "1c27be735308a14c",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+   "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+   "published": "Wed, 23 Dec 2026 10:23:24 GMT",
+   "ts": "2026-12-23T10:23:24+00:00",
+   "matched": [
+    "export controls",
+    "rare earths",
+    "export ban"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "3ca0443ffa8dc521",
+   "region": "Global",
+   "source": "DW",
+   "title": "Lebanon: Hezbollah supporters block roads, light fires",
+   "link": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 23 Dec 2026 10:02:00 GMT",
+   "ts": "2026-12-23T10:02:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "c5ca70aee5c9ace4",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Brazil finally says sorry to 9 Chinese citizens jailed and tortured in 1964 coup",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379085/brazil-finally-says-sorry-9-chinese-citizens-jailed-and-tortured-1964-coup",
+   "published": "Wed, 23 Dec 2026 10:00:10 +0000",
+   "ts": "2026-12-23T10:00:10+00:00",
+   "matched": [
+    "coup"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "China",
+    "Brazil"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "060f9cfb6a50b319",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(LEAD) University students gather in western Seoul in protest of impeachment of chief justice",
+   "link": "https://en.yna.co.kr/view/AEN20261223009151320",
+   "published": "Wed, 23 Dec 2026 19:00:02 +0900",
+   "ts": "2026-12-23T10:00:02+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "1de2bc606de8570a",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Russian forces attack Ukraine ahead of Christmas ceasefire, killing at least 12 people",
+   "link": "https://www.cbc.ca/news/world/russian-forces-attack-ukraine-ahead-of-ceasefire-9.7472792?cmp=rss",
+   "published": "Wed, 23 Dec 2026 04:53:41 EST",
+   "ts": "2026-12-23T09:53:41+00:00",
+   "matched": [
+    "ceasefire",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "3b56d440dbd7ed96",
+   "region": "Africa",
+   "source": "Africanews",
+   "title": "Senegal: Ousmane Sonko condemns $2 billion IMF bailout loan",
+   "link": "http://www.africanews.com/2026/12/23/senegal-ousmane-sonko-condemns-2-billion-imf-bailout-loan/",
+   "published": "Wed, 23 Dec 2026 09:53:38 +0000",
+   "ts": "2026-12-23T09:53:38+00:00",
+   "matched": [
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Senegal"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "9cc43f25ded116a0",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Iraq to send delegation to Iran over oil tanker attacks",
+   "link": "https://www.newarab.com/news/iraq-send-delegation-iran-over-oil-tanker-attacks",
+   "published": "Wed, 23 Dec 2026 09:49:19 +0000",
+   "ts": "2026-12-23T09:49:19+00:00",
+   "matched": [
+    "drone strike",
+    "tanker attacked"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "56a465f49fa97e81",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "NA speaker summons Islamabad IG after JUI-F claims secretary general Haideri arrested in Islamabad",
+   "link": "https://www.dawn.com/news/2053242/na-speaker-summons-islamabad-ig-after-jui-f-claims-secretary-general-haideri-arrested-in-islamabad",
+   "published": "Wed, 23 Dec 2026 14:46:28 +0500",
+   "ts": "2026-12-23T09:46:28+00:00",
+   "matched": [
+    "defence pact"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "d895307f3aa26fcd",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "China fines Japanese companies over exports of critical mineral for military technology",
+   "link": "https://www.channelnewsasia.com/east-asia/china-fines-japan-companies-gallium-exports-6733886",
+   "published": "Wed, 23 Dec 2026 17:42:48 +0800",
+   "ts": "2026-12-23T09:42:48+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Japan",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "98362b64ffda9224",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+   "link": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+   "published": "Wed, 23 Dec 2026 09:39:50 GMT",
+   "ts": "2026-12-23T09:39:50+00:00",
+   "matched": [
+    "ceasefire",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "ff6c4a3b764b22c1",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Russia Launches Heavy Missile Attack on Ukraine Hours Before Christmas Ceasefire",
+   "link": "https://english.aawsat.com/node/5355925",
+   "published": "Wed, 23 Dec 2026 09:34:50 +0000",
+   "ts": "2026-12-23T09:34:50+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "578c8af61d1e3e6c",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "MiniMax teams up with 4 Chinese chip software firms to boost AI-powered EDA tools",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3379127/minimax-teams-four-chinese-chip-software-firms-boost-ai-powered-eda-tools",
+   "published": "Wed, 23 Dec 2026 09:31:02 +0000",
+   "ts": "2026-12-23T09:31:02+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "cd3757f8bcbaeb18",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Russia strikes Ukraine ahead of truce",
+   "link": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+   "published": "Wed, 23 Dec 2026 09:22:55 GMT",
+   "ts": "2026-12-23T09:22:55+00:00",
+   "matched": [
+    "truce",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "1fdc7ad8284c9572",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 09:22:23 +0000",
+   "ts": "2026-12-23T09:22:23+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "64ddd1851eabe168",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "University students gather in western Seoul in protest of impeachment of chief justice",
+   "link": "https://en.yna.co.kr/view/AEN20261223009100320",
+   "published": "Wed, 23 Dec 2026 18:19:40 +0900",
+   "ts": "2026-12-23T09:19:40+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "d43c7eff0b04a028",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Security forces kill 20 terrorists in intelligence-based operations in Balochistan's Harnai and Kech: ISPR",
+   "link": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr",
+   "published": "Wed, 23 Dec 2026 13:56:22 +0500",
+   "ts": "2026-12-23T08:56:22+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "3fb0886f848413ee",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "Two LNG Tanker Attacks Near Hormuz Jolt European Gas Market",
+   "link": "https://gcaptain.com/two-lng-tanker-attacks-near-hormuz-jolt-european-gas-market/",
+   "published": "Wed, 23 Dec 2026 08:55:01 +0000",
+   "ts": "2026-12-23T08:55:01+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "bc10746026059727",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "China weighs broader rare earth curbs in response to US chip Bill: Sources",
+   "link": "https://www.straitstimes.com/asia/east-asia/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+   "published": "Wed, 23 Dec 2026 16:50:13 +0800",
+   "ts": "2026-12-23T08:50:13+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "0d9e86e3e92aa92b",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "Drone attack linked to Russian military intelligence may have caused explosions at Serbian defense plant, NYT reports",
+   "link": "https://meduza.io/en/news/2026/12/23/drone-attack-linked-to-russian-military-intelligence-may-have-caused-explosions-at-serbian-defense-plant-nyt-reports",
+   "published": "Wed, 23 Dec 2026 11:48:07 +0300",
+   "ts": "2026-12-23T08:48:07+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Serbia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
   {
    "id": "fcb5d9546c4b2881",
    "region": "North Asia",
@@ -1048,6 +1556,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-23T08:40:14+00:00"
+  },
+  {
+   "id": "e76bc126909ab660",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Footage shows Ukrainian drone strike on bridge in Russian-occupied Kherson",
+   "link": "https://www.euronews.com/video/2026/12/23/footage-shows-ukrainian-drone-strike-on-bridge-in-russian-occupied-kherson",
+   "published": "Wed, 23 Dec 2026 08:50:34 +0100",
+   "ts": "2026-12-23T07:50:34+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T10:41:34+00:00"
   },
   {
    "id": "c511a092aed534bd",
