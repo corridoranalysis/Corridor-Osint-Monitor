@@ -2,14 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Corridor Analysis | Open-source geopolitical monitoring of MENA and South Asia</title>
+<title>Corridor Analysis | Open-source monitoring from the Mediterranean to the Bay of Bengal</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Corridor Analysis monitors political, security and maritime developments across the Middle East, North Africa, South Asia and the seas between them, from open sources.">
+<meta name="description" content="Corridor Analysis follows political, security and maritime developments across the Middle East, North Africa, South Asia and the waters between them, using open sources.">
 <meta property="og:title" content="Corridor Analysis">
-<meta property="og:description" content="Open-source geopolitical monitoring from the Mediterranean to the Bay of Bengal.">
+<meta property="og:description" content="One corridor, from the Mediterranean to the Bay of Bengal. Open-source regional monitoring.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306090d'/%3E%3Cpath d='M9 26 L14 6 M18 26 L23 6' stroke='%2322d3ee' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312262f'/%3E%3Cpath d='M10 27 L14 5 M19 27 L23 5' stroke='%23d4452b' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="site.css">
 </head>
 <body data-page="index">
@@ -17,106 +17,86 @@
 <div id="site-header"></div>
 <main id="main">
 
-<section class="sec hero">
+<section class="hero">
   <div class="wrap">
-    <span class="live"><i></i> Live &nbsp;·&nbsp; <span id="live-updated">loading…</span></span>
-    <h1>The Mediterranean to the Bay of Bengal, in one live picture.</h1>
-    <p class="lead">Corridor Analysis monitors political, security and maritime developments across the Middle East, North Africa, South Asia and the seas between them, from open sources, updated through the day.</p>
-    <div class="btnrow">
-      <a class="btn primary" href="monitor.html#map">Open the live map</a>
-      <a class="btn ghost" href="trackers.html">Browse trackers</a>
+    <div class="herogrid">
+      <div>
+        <p class="kicker">Open-source regional monitoring</p>
+        <h1>One corridor, from the Mediterranean to the Bay of Bengal.</h1>
+        <p class="lede">Corridor Analysis follows political, security and maritime developments across the Middle East, North Africa, South Asia and the waters between them, using open sources and updating through the day.</p>
+        <div class="actions"><a class="btn solid" href="atlas.html">Open the Atlas &rarr;</a><a class="textlink" href="#how">How it works</a></div>
+      </div>
+      <aside class="now" aria-live="polite">
+        <div class="nowhead"><span class="live"></span> On the corridor now <span id="live-updated" style="margin-left:auto; font-weight:400; letter-spacing:0; text-transform:none; color:var(--mute)"></span></div>
+        <div class="nowrow"><span>HIGH-priority stories, last 24 h</span><b id="st-high">&ndash;</b></div>
+        <div class="nowrow"><span>Countries with activity</span><b id="st-countries">&ndash;</b></div>
+        <div class="nowrow"><span>Sea areas with activity</span><b id="st-seas">&ndash;</b></div>
+        <div class="nowrow"><span>Sources reachable</span><b id="st-sources">&ndash;</b></div>
+      </aside>
     </div>
-    <div class="stats4" aria-live="polite">
-      <div class="stat"><b id="st-high">–</b><span>HIGH-priority stories, last 24 h</span></div>
-      <div class="stat"><b id="st-countries">–</b><span>countries with activity</span></div>
-      <div class="stat"><b id="st-seas">–</b><span>sea areas with activity</span></div>
-      <div class="stat"><b id="st-sources">–</b><span>sources reachable</span></div>
-    </div>
-    <p class="fine" id="live-note"></p>
-  </div>
-</section>
-
-<section class="sec light" id="live-picture">
-  <div class="wrap">
-    <span class="eyebrow">Live picture</span>
-    <h2>Where reporting is most intense right now</h2>
-    <p class="lead">Scores combine how much is being reported, how severe it is and how many outside outlets confirm it. They describe attention, not outcomes, and are not forecasts.</p>
-    <div class="grid2" style="margin-top:34px">
-      <div class="panel"><h3>Countries</h3><div id="top-countries"><p class="empty">Loading…</p></div></div>
-      <div class="panel"><h3>Seas and chokepoints</h3><div id="top-seas"><p class="empty">Loading…</p></div></div>
-    </div>
-    <div class="btnrow"><a class="btn primary" href="monitor.html#map">Explore on the map</a><a class="btn ghost" href="methodology.html">How scores work</a></div>
-  </div>
-</section>
-
-<section class="sec dark" id="chokepoints">
-  <div class="wrap">
-    <span class="eyebrow">Corridors</span>
-    <h2>Strategic chokepoints we monitor</h2>
-    <p class="lead">Narrow waters where shipping, energy and security meet. Each one is tracked on the live map with the latest reporting.</p>
-    <div class="chokes" id="chokes"></div>
-  </div>
-</section>
-
-<section class="sec light" id="what-we-do">
-  <div class="wrap">
-    <span class="eyebrow">What we do</span>
-    <h2>Monitoring that starts with the region, not the headline</h2>
-    <div class="grid3" style="margin-top:34px">
-      <div class="card"><div class="num">01</div><h3>Regional monitoring</h3><p>More than a hundred public sources, tagged by country, sea area and theme, with the focus on MENA and South Asia.</p></div>
-      <div class="card"><div class="num">02</div><h3>Maritime and corridor watch</h3><p>Sea areas and chokepoints on a live map, from the Mediterranean to the Strait of Malacca.</p></div>
-      <div class="card"><div class="num">03</div><h3>Analyst notes</h3><p>Our own assessments sit beside the automated picture, each with a confidence level and its sources.</p></div>
-      <div class="card"><div class="num">04</div><h3>Email alerts</h3><p>A short email when new HIGH-priority stories appear, with the country and a link to the original report.</p></div>
-      <div class="card"><div class="num">05</div><h3>Custom trackers</h3><p>A tracker for a specific country, corridor or question, built on the same engine. Request one below.</p></div>
-      <div class="card"><div class="num">06</div><h3>Briefings on request</h3><p>A written briefing on the topic you need covered, delivered by email.</p></div>
+    <div class="corridor">
+      <div class="cap">
+        <span>The sea route, west to east. Node colour shows how intense recent reporting is.</span>
+        <span class="legend"><span style="--c:var(--paper2)">Quiet</span><span style="--c:var(--lvl-low)">Low</span><span style="--c:var(--lvl-guarded)">Guarded</span><span style="--c:var(--lvl-elevated)">Elevated</span><span style="--c:var(--lvl-high)">High</span><span style="--c:var(--lvl-severe)">Severe</span></span>
+      </div>
+      <div id="corridor-svg"></div>
+      <ul class="clist" id="corridor-list"></ul>
     </div>
   </div>
 </section>
 
-<section class="sec dark" id="method">
+<section class="sec" id="today">
   <div class="wrap">
-    <span class="eyebrow">Method</span>
-    <h2>From open sources to a structured picture</h2>
-    <div class="grid3" style="margin-top:34px">
-      <div class="step"><div class="n">COLLECT</div><h3>Public reporting</h3><p>News outlets, regional press, shipping media and analysis, read through their public feeds every half hour or so.</p></div>
-      <div class="step"><div class="n">STRUCTURE</div><h3>Themes, places, seas</h3><p>Stories are matched to a list of security, political, economic and maritime indicators, then tagged by country and sea area.</p></div>
-      <div class="step"><div class="n">ASSESS</div><h3>Score, then judge</h3><p>An activity score ranks what is intense right now. Analyst notes add the judgement a score cannot.</p></div>
+    <div class="sechead"><span class="secno">01</span><span class="seclabel">Today on the corridor</span></div>
+    <div class="cols3">
+      <div class="col"><h3>Most active countries</h3><div id="top-countries"><p class="empty">Loading&hellip;</p></div></div>
+      <div class="col"><h3>Newest HIGH-priority stories</h3><div id="top-stories"><p class="empty">Loading&hellip;</p></div></div>
+      <div class="col"><h3>Latest field note</h3><div id="field-note"><p class="empty">Loading&hellip;</p></div></div>
     </div>
-    <div class="btnrow"><a class="btn ghost" href="methodology.html">Read the full methodology</a></div>
+    <p class="fine">Scores measure how much is being reported and how severe it is. They describe attention, not outcomes, and are not forecasts.</p>
   </div>
 </section>
 
-<section class="sec light" id="ecosystem">
+<section class="sec tint" id="atlas">
   <div class="wrap">
-    <span class="eyebrow">Ecosystem</span>
-    <h2>One platform, several ways in</h2>
-    <div class="grid3" style="margin-top:34px">
-      <div class="card"><span class="tagline">Live</span><h3>Live monitor</h3><p>The feed, scores and interactive map, filtered by region.</p><div class="btnrow"><a class="btn ghost small" href="monitor.html">Open monitor</a></div></div>
-      <div class="card"><span class="tagline">Live</span><h3>Alerts by email</h3><p>Get HIGH-priority stories as they appear.</p><div class="btnrow"><a class="btn ghost small" href="monitor.html#subscribe">Subscribe</a></div></div>
-      <div class="card"><span class="tagline soon">Soon</span><h3>Reports</h3><p>Longer written assessments, published here.</p></div>
-      <div class="card" id="social-card" hidden><span class="tagline">Follow</span><h3>On social media</h3><p>Updates and visual analysis.</p><div class="btnrow" id="social-links"></div></div>
-    </div>
+    <div class="sechead"><span class="secno">02</span><span class="seclabel">The Atlas</span></div>
+    <h2>Eight plates, one live map</h2>
+    <p class="lede" style="margin-top:0">Each plate opens the Atlas already zoomed and filtered to one part of the region, with the latest reporting and scores.</p>
+    <div class="plates" id="plates"></div>
   </div>
 </section>
 
-<section class="sec dark" id="briefing">
+<section class="sec ink" id="how">
   <div class="wrap">
-    <span class="eyebrow">Briefings</span>
-    <h2>Request a briefing</h2>
-    <p class="lead">Tell us the country, corridor or question you need covered. We reply by email.</p>
-    <form id="brief-form" class="form" novalidate style="margin-top:30px">
+    <div class="sechead"><span class="secno">03</span><span class="seclabel">How it works</span></div>
+    <h2>Gather, tag, judge</h2>
+    <div class="cols3">
+      <div class="step"><div class="n">1</div><h3>Gather</h3><p>Public reporting from more than a hundred outlets: international broadcasters, regional press, shipping media and think tanks.</p></div>
+      <div class="step"><div class="n">2</div><h3>Tag</h3><p>Stories are matched to security, political, economic and maritime indicators, then placed on a country or a sea area.</p></div>
+      <div class="step"><div class="n">3</div><h3>Judge</h3><p>A score ranks what is intense right now. Our field notes add the judgement a score cannot give.</p></div>
+    </div>
+    <div class="actions"><a class="btn" style="color:var(--paper); border-color:var(--paper)" href="methodology.html">Read the method</a></div>
+  </div>
+</section>
+
+<section class="sec" id="desk">
+  <div class="wrap">
+    <div class="sechead"><span class="secno">04</span><span class="seclabel">Ask the desk</span></div>
+    <h2>Questions, corrections, or a corridor you want watched</h2>
+    <p class="lede" style="margin-top:0">Write to the desk and we will reply by email. Briefing requests are welcome.</p>
+    <form id="desk-form" class="form" novalidate>
       <div class="row2">
         <label>Name<input name="name" autocomplete="name" required></label>
         <label>Organisation<input name="organisation" autocomplete="organization"></label>
       </div>
       <label>Email<input type="email" name="email" autocomplete="email" required></label>
-      <label>What should we cover?<textarea name="message" rows="4" required></textarea></label>
+      <label>Your message<textarea name="message" rows="4" required></textarea></label>
       <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <div><button class="btn primary" type="submit">Send request</button></div>
-      <p class="fine" id="brief-status" role="status"></p>
+      <div><button class="btn solid" type="submit">Send to the desk</button></div>
+      <p class="fine" id="desk-status" role="status"></p>
       <p class="fine">Your details go to our form provider and are used only to reply to you.</p>
     </form>
-    <p class="fine" id="brief-note"></p>
+    <p class="fine" id="desk-note"></p>
   </div>
 </section>
 
@@ -125,15 +105,82 @@
 
 <script src="scoring.js"></script>
 <script src="regions.js"></script>
+<script src="notes.js"></script>
 <script src="site.js"></script>
 <script>
+const PLATES = [
+  { key: "Levant", desc: "Israel, Palestine, Lebanon, Syria and Jordan, with the eastern Mediterranean." },
+  { key: "Gulf, Iraq & Iran", desc: "The Gulf states, Iraq and Iran, with the Persian Gulf, Hormuz and the Gulf of Oman." },
+  { key: "Red Sea & Horn", desc: "Yemen, Sudan, Eritrea, Ethiopia, Djibouti and Somalia, with Bab el-Mandeb and the Gulf of Aden." },
+  { key: "South Asia", desc: "Pakistan, India, Afghanistan, Bangladesh, Nepal, Sri Lanka, Bhutan and the Maldives." },
+  { key: "Turkey & East Med", desc: "Turkey, Greece and Cyprus, the Aegean and the Bosphorus." },
+  { key: "North Africa", desc: "Morocco to Egypt, the Suez Canal and the southern Mediterranean." },
+  { key: "Indian Ocean & Malacca", desc: "The northern Indian Ocean, the Andaman Sea and the Strait of Malacca." },
+  { key: "seas", title: "Chokepoints and sea lanes", desc: "Suez, the Bosphorus, Bab el-Mandeb, Hormuz, Palk and Malacca on one map.", href: atlasHref({ layers: "seas,choke" }) },
+];
+
+function renderPlates(data, now) {
+  const box = document.getElementById("plates"); box.innerHTML = "";
+  PLATES.forEach((p, i) => {
+    const a = el("a", "plate"); a.href = p.href || atlasHref({ sub: p.key });
+    const loc = el("div", "loc");
+    loc.appendChild(p.key === "seas" ? locatorSvg(null, CHOKEPOINTS.map(n => SEA_XY[n])) : locatorSvg(SUBREGIONS[p.key].bounds));
+    const pb = el("div", "pb");
+    pb.appendChild(el("span", "pno", "PLATE " + String(i + 1).padStart(2, "0")));
+    pb.appendChild(el("h3", "", p.title || p.key)); pb.appendChild(el("p", "", p.desc));
+    const pl = el("div", "pl");
+    if (data) { const st = plateStats(data, p.key, now); if (st.place) { pl.appendChild(el("span", "", st.place)); pl.appendChild(pill(st.score)); } else pl.appendChild(el("span", "", "quiet")); }
+    pb.appendChild(pl); a.append(loc, pb); box.appendChild(a);
+  });
+}
+
+function renderTop(box, by, field, n) {
+  box.innerHTML = "";
+  const rows = topEntries(by, n);
+  if (!rows.length) { box.appendChild(el("p", "empty", "No scored stories in the last 72 hours.")); return; }
+  rows.forEach(([name, o]) => {
+    const a = el("a", "lrow"); a.href = atlasHref({ [field]: name });
+    a.appendChild(el("span", "lname", name));
+    const bar = el("span", "lbar"), fill = el("i"); fill.style.width = o.score + "%"; fill.style.background = levelColor(o.score); bar.appendChild(fill);
+    a.append(bar, pill(o.score)); box.appendChild(a);
+  });
+}
+
+function renderStories(box, items, now) {
+  box.innerHTML = "";
+  const rows = items.filter(i => i.high && now - new Date(i.ts || i.fetched_at) <= 864e5)
+    .sort((a, b) => (b.ts || "").localeCompare(a.ts || "")).slice(0, 5);
+  if (!rows.length) { box.appendChild(el("p", "empty", "No HIGH-priority stories in the last 24 hours.")); return; }
+  rows.forEach(i => {
+    const a = el("a", "story"); if (/^https?:\/\//.test(i.link)) { a.href = i.link; a.target = "_blank"; a.rel = "noopener noreferrer"; }
+    a.appendChild(el("b", "", i.title));
+    a.appendChild(el("span", "", i.source + " · " + ago(i.ts || i.fetched_at) + ((i.countries || []).length ? " · " + i.countries.slice(0, 2).join(", ") : "")));
+    box.appendChild(a);
+  });
+}
+
+function renderNote(box, notes) {
+  box.innerHTML = "";
+  if (!notes.length) { box.appendChild(el("p", "empty", "No field notes published yet.")); return; }
+  const n = notes[0], card = el("div", "note");
+  card.appendChild(el("h4", "", n.title));
+  if (n.paras[0]) card.appendChild(el("p", "", n.paras[0]));
+  const meta = el("div", "meta");
+  if (n.date) meta.appendChild(el("span", "", n.date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })));
+  if (n.level) { const p = el("span", "pill", "our view: " + n.level); p.style.setProperty("--c", levelColorByName(n.level)); meta.appendChild(p); }
+  if (n.conf) meta.appendChild(el("span", "", "confidence " + n.conf));
+  card.appendChild(meta);
+  const more = el("a", "textlink", "All field notes"); more.href = atlasHref({ tab: "notes" }); more.style.display = "inline-block"; more.style.marginTop = "12px";
+  box.append(card, more);
+}
+
 function setupForm() {
-  const form = document.getElementById("brief-form"), note = document.getElementById("brief-note"), status = document.getElementById("brief-status");
+  const form = document.getElementById("desk-form"), note = document.getElementById("desk-note"), status = document.getElementById("desk-status");
   if (!SITE.briefingFormUrl) {
     form.hidden = true;
     if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(SITE.contactEmail)) {
-      const a = el("a", "btn primary", "Email us"); a.href = "mailto:" + SITE.contactEmail + "?subject=" + encodeURIComponent("Briefing request"); note.replaceWith(a);
-    } else note.textContent = "Briefing requests open soon.";
+      const a = el("a", "btn solid", "Email the desk"); a.href = "mailto:" + SITE.contactEmail; note.replaceWith(a);
+    } else note.textContent = "The desk opens soon.";
     return;
   }
   form.addEventListener("submit", async e => {
@@ -149,53 +196,27 @@ function setupForm() {
   });
 }
 
-function setupSocial() {
-  const links = [["Instagram", SITE.social.instagram], ["LinkedIn", SITE.social.linkedin], ["X", SITE.social.x]].filter(s => /^https:\/\//.test(s[1]));
-  if (!links.length) return;
-  document.getElementById("social-card").hidden = false;
-  links.forEach(([t, h]) => { const a = el("a", "btn ghost small", t); a.href = h; a.target = "_blank"; a.rel = "noopener noreferrer"; document.getElementById("social-links").appendChild(a); });
-}
-
-function renderTop(box, by, field, n) {
-  box.innerHTML = "";
-  const rows = topEntries(by, n);
-  if (!rows.length) { box.appendChild(el("p", "empty", "No scored stories in the last 72 hours.")); return; }
-  rows.forEach(([name, o]) => {
-    const a = el("a", "lrow"); a.href = hrefMonitor("monitor", { [field]: name });
-    a.appendChild(el("span", "lname", name));
-    const bar = el("span", "lbar"), fill = el("i"); fill.style.width = o.score + "%"; fill.style.background = levelColor(o.score); bar.appendChild(fill);
-    a.append(bar, pill(o.score)); box.appendChild(a);
-  });
-}
-
-function renderChokepoints(snap, now) {
-  const box = document.getElementById("chokes"); box.innerHTML = "";
-  Object.keys(CHOKE_INFO).forEach((name, i) => {
-    const row = el("a", "choke"); row.href = "monitor.html#map&layers=seas,chokepoints"; row.style.textDecoration = "none"; row.style.color = "inherit";
-    const o = snap ? snap.ss.by[name] : null;
-    const n24 = snap ? snap.items.filter(s => (s.seas || []).includes(name) && now - new Date(s.ts || s.fetched_at) <= 864e5).length : 0;
-    row.append(el("span", "n", String(i + 1).padStart(2, "0")), el("strong", "", name), el("span", "d", CHOKE_INFO[name]));
-    const r = el("span", "r");
-    if (o) { r.appendChild(pill(o.score)); r.appendChild(el("div", "", n24 + " stories, 24 h")); } else r.textContent = snap ? "Quiet" : "";
-    row.appendChild(r); box.appendChild(row);
-  });
-}
-
 async function initPage() {
-  setupForm(); setupSocial();
+  setupForm();
   const now = Date.now(), data = await loadData();
-  renderChokepoints(null, now);
-  if (!data) { document.getElementById("live-updated").textContent = "data unavailable"; document.getElementById("live-note").textContent = "Live data could not be loaded right now."; return; }
+  const corridorHost = document.getElementById("corridor-svg"), corridorList = document.getElementById("corridor-list");
+  if (!data) {
+    buildCorridor(corridorHost, corridorList, null, now); renderPlates(null, now);
+    document.getElementById("live-updated").textContent = "data unavailable";
+    ["top-countries", "top-stories"].forEach(id => { document.getElementById(id).innerHTML = ""; document.getElementById(id).appendChild(el("p", "empty", "Live data could not be loaded right now.")); });
+    return;
+  }
   const snap = focusSnapshot(data, now);
-  document.getElementById("live-updated").textContent = snap.updated ? "updated " + ago(snap.updated) : "live";
+  document.getElementById("live-updated").textContent = snap.updated ? "updated " + ago(snap.updated) : "";
   document.getElementById("st-high").textContent = snap.high24;
   document.getElementById("st-countries").textContent = Object.keys(snap.cs.by).length;
   document.getElementById("st-seas").textContent = Object.keys(snap.ss.by).length;
-  document.getElementById("st-sources").textContent = snap.total ? snap.ok + " / " + snap.total : "–";
-  document.getElementById("live-note").textContent = "Focus area: MENA, South Asia, the Horn of Africa and adjacent seas. Counts use the last 72 hours of stored stories.";
+  document.getElementById("st-sources").textContent = snap.total ? snap.ok + "/" + snap.total : "–";
+  buildCorridor(corridorHost, corridorList, snap, now);
   renderTop(document.getElementById("top-countries"), snap.cs.by, "country", 5);
-  renderTop(document.getElementById("top-seas"), snap.ss.by, "sea", 5);
-  renderChokepoints(snap, now);
+  renderStories(document.getElementById("top-stories"), snap.items, now);
+  renderPlates(data, now);
+  renderNote(document.getElementById("field-note"), await loadNoteList(data));
 }
 </script>
 </body>

@@ -870,7 +870,7 @@ ALERT_COUNTRIES = []     # e.g. ["Pakistan", "India"]; empty = alert on every HI
 ALERT_MAX_AGE_H = 6      # ignore stories published longer ago than this
 ALERT_MAX_PER_RUN = 15   # stories listed in one email
 TELEGRAM_MAX = 8         # separate Telegram messages per run
-DASHBOARD_URL = "https://corridoranalysis.github.io/Corridor-Osint-Monitor/monitor.html"
+DASHBOARD_URL = "https://corridoranalysis.github.io/Corridor-Osint-Monitor/atlas.html"
 
 
 def email_configured():

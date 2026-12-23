@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Atlas | Corridor Analysis</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A live map of political, security and maritime reporting across MENA, South Asia and the seas between them.">
+<meta property="og:title" content="The Atlas | Corridor Analysis">
+<meta property="og:description" content="A live map-first monitor from the Mediterranean to the Bay of Bengal.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312262f'/%3E%3Cpath d='M10 27 L14 5 M19 27 L23 5' stroke='%23d4452b' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="atlas.css">
+</head>
+<body class="atlas">
+<a class="skip" href="#side">Skip to the panel</a>
+<header class="ahdr">
+  <a class="brand" href="index.html" aria-label="Corridor Analysis home"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M9 28 L14 4 M19 28 L24 4" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M11 18 H22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".6"/></svg><span class="bname">Corridor <i>Analysis</i></span></a>
+  <nav class="anav" aria-label="Main"><a href="index.html">Home</a><a class="on" href="atlas.html">Atlas</a><a href="methodology.html">Method</a></nav>
+  <div class="actrl">
+    <div class="seg" id="scope" role="group" aria-label="Region scope"><button data-v="focus" class="on" title="MENA, South Asia, the Horn of Africa and adjacent seas">Focus</button><button data-v="context" title="The rest of the world">Context</button><button data-v="all">All</button></div>
+    <select id="win" aria-label="Time window"><option value="6">6 h</option><option value="24">24 h</option><option value="72" selected>72 h</option></select>
+    <button class="btn solid small" id="subbtn">Subscribe</button>
+  </div>
+</header>
+
+<div class="app">
+  <aside class="side" id="side" tabindex="-1">
+    <div class="tabs" role="tablist" aria-label="Panels">
+      <button role="tab" data-tab="overview" class="on">Overview</button>
+      <button role="tab" data-tab="feed">Feed</button>
+      <button role="tab" data-tab="notes">Field notes</button>
+    </div>
+
+    <div class="panel" id="p-overview">
+      <div class="chips" id="subchips" aria-label="Sub-regions"></div>
+      <div class="kpis" id="kpis"></div>
+      <div class="sel" id="sel" hidden></div>
+      <h3 class="sh">Newest HIGH-priority <small id="brief-n"></small></h3>
+      <div id="brief"></div>
+      <h3 class="sh">Countries <small>activity, trend</small></h3>
+      <div id="rank-c"></div>
+      <h3 class="sh">Seas and chokepoints <small>activity, trend</small></h3>
+      <div id="rank-s"></div>
+    </div>
+
+    <div class="panel" id="p-feed" hidden>
+      <div class="ftools">
+        <input id="q" type="search" placeholder="Search headlines" aria-label="Search headlines">
+        <label class="chk"><input type="checkbox" id="fhigh"> HIGH only</label>
+      </div>
+      <div class="fsel">
+        <select id="fcountry" aria-label="Country"></select><select id="fsea" aria-label="Sea area"></select>
+        <select id="ftheme" aria-label="Theme"></select><select id="fsource" aria-label="Source"></select>
+      </div>
+      <div class="fcount" id="fcount"></div>
+      <div id="feed"></div>
+      <button class="btn small" id="fmore" hidden>Show more</button>
+    </div>
+
+    <div class="panel" id="p-notes" hidden><div id="notes"></div></div>
+
+    <footer class="sidefoot">
+      <div id="checked" class="fine" hidden></div>
+      <details id="health" hidden><summary id="hsum"></summary><div id="hlist"></div></details>
+      <p class="fine">Automatic keyword matches from public sources; not verified. Scores measure reporting intensity, not forecasts. <a href="methodology.html">Method</a></p>
+    </footer>
+  </aside>
+
+  <section class="mapcol" aria-label="Map">
+    <div id="map" class="map"></div>
+    <div class="mapui tl"><input id="msearch" list="mlist" placeholder="Find a country or sea&hellip;" aria-label="Find a place on the map"><datalist id="mlist"></datalist></div>
+    <div class="mapui tr">
+      <details class="layers"><summary>Layers &amp; style</summary>
+        <div class="lpop">
+          <div class="lab">Basemap</div>
+          <div class="seg" id="base" role="group" aria-label="Basemap"><button data-v="light" class="on">Light</button><button data-v="dark">Dark</button><button data-v="streets">Streets</button><button data-v="sat">Satellite</button></div>
+          <div class="lab">Show</div>
+          <label><input type="checkbox" data-l="countries" checked> Countries</label>
+          <label><input type="checkbox" data-l="seas" checked> Sea areas</label>
+          <label><input type="checkbox" data-l="choke" checked> Quiet chokepoints</label>
+          <label><input type="checkbox" data-l="high"> HIGH-priority only</label>
+          <label><input type="checkbox" data-l="seamarks"> Seamarks (OpenSeaMap)</label>
+        </div>
+      </details>
+    </div>
+    <div class="maplegend" id="maplegend">
+      <span style="--c:var(--lvl-low)">Low</span><span style="--c:var(--lvl-guarded)">Guarded</span><span style="--c:var(--lvl-elevated)">Elevated</span><span style="--c:var(--lvl-high)">High</span><span style="--c:var(--lvl-severe)">Severe</span>
+      <span class="lgsea">ring = sea</span>
+      <em>Markers sit at the centre of a place, not at an event.</em>
+    </div>
+    <div class="mapmsg" id="mapmsg" hidden></div>
+  </section>
+</div>
+
+<dialog id="subdlg" aria-labelledby="subtitle">
+  <form method="dialog"><button class="x" aria-label="Close">&times;</button></form>
+  <h2 id="subtitle">Alerts by email</h2>
+  <p>A short email when new <b>HIGH-priority</b> stories appear: coups, martial law, missile tests, internet shutdowns and similar events, each with its country and a link to the original report.</p>
+  <p id="subaction"></p>
+  <ul class="fine">
+    <li>At most one email every 6 hours, and only when something new appears.</li>
+    <li>Every email has an unsubscribe link. Your address is held by the email provider, not on this site.</li>
+    <li>Alerts are automatic keyword matches from public sources. They are not verified and are not advice.</li>
+  </ul>
+</dialog>
+
+<script src="scoring.js"></script>
+<script src="regions.js"></script>
+<script src="notes.js"></script>
+<script src="site.js"></script>
+<script src="atlas.js"></script>
+</body>
+</html>

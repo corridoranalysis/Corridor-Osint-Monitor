@@ -47,7 +47,7 @@ Visitors subscribe from the **Subscribe** tab of the site (link: your-site/#subs
 2. In Buttondown's settings, find the API section and create an API key. Copy it.
 3. GitHub: Settings -> Secrets and variables -> Actions -> New repository secret: `BUTTONDOWN_API_KEY` = the key.
 4. Make sure `.github/workflows/update.yml` has the line `BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}` under `env:`.
-5. In `monitor.html` set `const SUBSCRIBE_URL = "https://buttondown.com/yourname";` (your public signup page).
+5. In `site.js` set `subscribeUrl: "https://buttondown.com/yourname",` (your public signup page).
 6. Test: Actions -> Update feed -> Run workflow with the test box ticked. The step prints `Buttondown test: draft created`.
    This only creates a DRAFT in Buttondown (Emails -> Drafts). Delete it. Nothing is sent to anyone.
 How sending works: new HIGH stories are queued and sent as ONE email at most every 6 hours (`SUBSCRIBER_MIN_INTERVAL_H` in `fetch.py`).

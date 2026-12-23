@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Methodology | Corridor Analysis</title>
+<title>Method | Corridor Analysis</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="How Corridor Analysis collects, tags and scores open-source reporting, and what its scores can and cannot tell you.">
-<meta property="og:title" content="Methodology | Corridor Analysis">
+<meta property="og:title" content="Method | Corridor Analysis">
 <meta property="og:description" content="How the monitor collects, tags and scores open-source reporting.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306090d'/%3E%3Cpath d='M9 26 L14 6 M18 26 L23 6' stroke='%2322d3ee' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2312262f'/%3E%3Cpath d='M9 26 L14 6 M18 26 L23 6' stroke='%23d4452b' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="site.css">
 </head>
 <body data-page="methodology">
@@ -18,17 +18,17 @@
 
 <section class="pagehero">
   <div class="wrap">
-    <span class="eyebrow">Methodology</span>
+    <p class="kicker">Method</p>
     <h1>How the monitor works</h1>
-    <p class="lead">What we collect, how we tag and score it, and what the scores can and cannot tell you.</p>
+    <p class="lede">What we collect, how we tag and score it, and what the scores can and cannot tell you.</p>
   </div>
 </section>
 
-<section class="sec light">
-  <div class="wrap prose">
+<section class="sec">
+  <div class="wrap"><div class="prose">
 
-    <h2 style="margin-top:0">What this is</h2>
-    <p>Corridor Analysis runs an open-source monitor of the Middle East, North Africa, the Horn of Africa and South Asia, and the seas between them, from the Mediterranean to the Bay of Bengal and the Strait of Malacca. Other regions are tracked as context. The monitor is automated; our own analyst notes are written by hand and labelled as such.</p>
+    <h2>What this is</h2>
+    <p>Corridor Analysis runs an open-source monitor of the Middle East, North Africa, the Horn of Africa and South Asia, and the seas between them, from the Mediterranean to the Bay of Bengal and the Strait of Malacca. Other regions are tracked as context. The monitor is automated; our own field notes are written by hand and labelled as such.</p>
 
     <h2>Sources</h2>
     <p>The monitor reads the public RSS and Atom feeds of more than a hundred outlets: international broadcasters, regional and national press, shipping and maritime media, and analysis organisations. Outlets are chosen for their coverage of the focus region, and the list is revised as feeds change. Where a feed cannot be reached, the monitor says so on the live page. It stores headlines, links and basic details, not article text.</p>
@@ -60,8 +60,8 @@
     </table>
     <p>The regional figure is the average of the ten highest country scores. Trend arrows compare a score with the same score 24 hours earlier and appear when the change is at least five points and a day of history is stored.</p>
 
-    <h2>Analyst notes</h2>
-    <p>Our written assessments appear beside the automated picture. Each has a date, our own level, a confidence rating and links to sources, and it can carry an expiry date. A level is shown next to a score for 30 days and then drops away. The automated score and our judgement are kept separate on purpose.</p>
+    <h2>Field notes</h2>
+    <p>Our written field notes appear beside the automated picture in the Atlas. Each has a date, our own level, a confidence rating and links to sources, and it can carry an expiry date. A level is shown next to a score for 30 days and then drops away. The automated score and our judgement are kept separate on purpose.</p>
 
     <h2>The map</h2>
     <p>Markers sit at the centre of a country or sea area, not at the exact place of an event, because headlines do not carry coordinates. Basemaps come from OpenFreeMap and NASA GIBS satellite imagery (about 250 m per pixel); the optional seamarks layer is from OpenSeaMap.</p>
@@ -75,12 +75,12 @@
     </ul>
 
     <h2>Corrections</h2>
-    <p>If you find an error, a mislabelled story or a source we should add, tell us through the <a href="index.html#briefing">form on the homepage</a> and we will review it.</p>
+    <p>If you find an error, a mislabelled story or a source we should add, tell us through the <a href="index.html#desk">desk form on the homepage</a> and we will review it.</p>
 
     <h2>Privacy</h2>
     <p>This site sets no cookies and runs no analytics. Opening the map loads code and tiles from third-party services (unpkg, OpenFreeMap, NASA GIBS, OpenSeaMap), which receive your IP address like any web request. Email alert subscribers are held by our email provider, and briefing requests go to our form provider; neither list is stored on this site.</p>
 
-  </div>
+  </div></div>
 </section>
 
 </main>
@@ -88,6 +88,7 @@
 
 <script src="scoring.js"></script>
 <script src="regions.js"></script>
+<script src="notes.js"></script>
 <script src="site.js"></script>
 </body>
 </html>

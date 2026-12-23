@@ -41,45 +41,32 @@ saves matches to `items.json`, and GitHub Pages serves `index.html`.
 - Each story is tagged with the countries it mentions. The site has a country filter and a country threat panel (scored in your browser from the last 72 hours of stories).
 - Email (and optional Telegram) alerts for HIGH stories: see `ALERTS.md`.
 
-## Reading the threat panel
-- Bars are coloured by level (green Low, yellow Guarded, orange Elevated, red High, pink-red Severe). Arrows compare with 24 hours ago.
-- A country's own media count half and do not count as independent confirmation (`SOURCE_HOME` in `fetch.py`).
-- Sources that failed in the last run are listed on the site with the reason (HTTP 403, timeout, not a valid feed...).
+## Corridor Analysis site
 
-## Your own analyst notes
-Edit `notes.md` in the repo (pencil icon on GitHub). Each note has a title, a few fields (date, countries, your level, confidence, links) and your text. Notes appear on the site within a couple of minutes, filter by country, and show your own level next to the automated score. See the instructions at the top of `notes.md`.
-
-## Subscribe tab
-The site has a Monitor tab and a Subscribe tab. Email signups go through Buttondown (see `ALERTS.md`).
-
-## Regional focus
-The site opens in Focus mode: MENA, South Asia and the adjacent seas (Mediterranean, Aegean, Bosphorus, Red Sea, Gulf of Aden, Horn of Africa, Persian Gulf, Hormuz, Arabian Sea, Indian Ocean, Bay of Bengal, Malacca and more). Switch to Global context or Everything with the buttons at the top. Edit `FOCUS_COUNTRIES` and `SEA_DATA` in `fetch.py` to change the scope, and `TAGLINE` in `monitor.html` for the line under the name.
-
-## Map tab
-`map.js` powers the Map tab (upload it together with `monitor.html`). Basemaps: OpenFreeMap vector styles (free, no key) and NASA GIBS satellite imagery; optional OpenSeaMap seamarks. Markers sit at country and sea-area centres, not exact event locations. Coordinates are in `COUNTRY_XY` and `SEA_XY` at the top of `map.js`.
-
-## Regions and sub-regions
-The monitor covers every region. It opens in Focus mode (MENA, South Asia, the Horn of Africa and the adjacent seas); Global context shows the rest of the world, and Everything shows both. In Focus mode, chips narrow the view to a sub-region (Levant; Gulf, Iraq & Iran; North Africa; Turkey & East Med; Red Sea & Horn; South Asia; Indian Ocean & Malacca). Sub-regions are defined in `SUBREGIONS` in `regions.js`.
-
-## Subscribe button
-The header has a Subscribe button that opens the Subscribe tab. The tab's email button turns on when `SUBSCRIBE_URL` in `monitor.html` is set to your Buttondown page (see `ALERTS.md`).
-
-## Site structure
 | File | What it is |
 |---|---|
-| `index.html` | Homepage: live snapshot, chokepoints, what we do, method, briefing request |
-| `trackers.html` | Live theatre trackers: each card opens the map and feed already filtered |
+| `index.html` | Homepage: live corridor route, today's picture, the eight atlas plates, method, "Ask the desk" |
+| `atlas.html`, `atlas.css`, `atlas.js` | The Atlas: map-first monitor with overview, feed, field notes and subscribe dialog |
 | `methodology.html` | How stories are collected, tagged and scored, and the limits |
-| `monitor.html` | The live monitor: feed, map, analyst notes, subscribe tab |
-| `site.css`, `site.js` | Shared design, header, footer and live-data helpers |
-| `scoring.js`, `regions.js` | Scoring and sub-region definitions shared by every page |
-| `map.js` | The interactive map |
-| `fetch.py`, `items.json`, `notes.md` | Data job, its output, and your analyst notes |
+| `site.css`, `site.js` | Shared design, header, footer, corridor diagram and data helpers |
+| `scoring.js`, `regions.js`, `notes.js` | Scoring, sub-regions and map coordinates, and field-note parsing |
+| `fetch.py`, `items.json`, `notes.md` | The data job, its output, and your field notes |
+| `monitor.html`, `trackers.html` | Redirects, so old links still work |
 
-## Switching site features on (top of `site.js`)
-- `briefingFormUrl`: paste a free Formspree or Web3Forms endpoint to switch the briefing form on.
-- `contactEmail`: optional public address; if there is no form endpoint the homepage shows an "Email us" button.
+## Switching features on (top of `site.js`)
+- `subscribeUrl`: your Buttondown page. The header Subscribe button then goes straight to it, and the Atlas dialog shows the signup button.
+- `briefingFormUrl`: a free Formspree or Web3Forms endpoint; switches the "Ask the desk" form on.
+- `contactEmail`: optional public address; if there is no form endpoint the homepage shows an "Email the desk" button.
 - `social`: full profile URLs for Instagram, LinkedIn or X; empty ones are not shown.
 
-## Deep links into the monitor
-`monitor.html#map&sub=Levant`, `monitor.html#map&layers=seas,chokepoints`, `monitor.html#monitor&country=Yemen`, `monitor.html#monitor&sea=Red%20Sea`.
+## Atlas deep links
+`atlas.html#sub=Levant`, `#country=Yemen`, `#sea=Red%20Sea`, `#tab=feed`, `#tab=notes`, `#layers=seas,choke`, `#subscribe=1`, `#scope=context`. The older `#map&sub=...` form still works.
+
+## Focus area and sub-regions
+The Atlas opens in Focus mode (MENA, South Asia, the Horn of Africa and the adjacent seas). Context shows the rest of the world and All shows both. Chips narrow Focus to a sub-region (Levant; Gulf, Iraq & Iran; North Africa; Turkey & East Med; Red Sea & Horn; South Asia; Indian Ocean & Malacca). Edit `SUBREGIONS` in `regions.js`; the focus countries and seas live in `fetch.py` (`FOCUS_COUNTRIES`, `SEA_DATA`).
+
+## Field notes
+Edit `notes.md` (pencil icon on GitHub). Each note has a title, a few fields (date, countries or sea areas, your level, confidence, links) and your text. Notes appear in the Atlas and on the homepage within a couple of minutes. See the instructions at the top of `notes.md`.
+
+## Reading the scores
+Bars and pills are coloured by level (green Low, yellow Guarded, orange Elevated, red High, magenta Severe). Arrows compare with 24 hours ago. A country's own media count half and do not count as independent confirmation (`SOURCE_HOME` in `fetch.py`). Sources that failed in the last run are listed in the Atlas with the reason.
