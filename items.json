@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22T21:23:32+00:00",
+  "updated": "2026-12-23T01:41:20+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -551,7 +551,8 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -570,7 +571,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -803,6 +804,500 @@
  },
  "items": [
   {
+   "id": "3a123389be1d2c37",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "FM Lim expresses hope to strengthen ties with Ukraine amid diplomatic row",
+   "link": "https://en.yna.co.kr/view/AEN20261223002200315",
+   "published": "Wed, 23 Dec 2026 10:18:27 +0900",
+   "ts": "2026-12-23T01:18:27+00:00",
+   "matched": [
+    "diplomatic row"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "149d020b60e8dac0",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "CNA Now: US tech stocks down as Bill on chip export restrictions passes, plus other news as it happens",
+   "link": "https://www.channelnewsasia.com/singapore/cna-now-dec-23-live-blog-6731266",
+   "published": "Wed, 23 Dec 2026 09:05:00 +0800",
+   "ts": "2026-12-23T01:05:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "caa0180a5bbf25ff",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Weather hampers search for plane that disappeared from flight tracker",
+   "link": "https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826",
+   "published": "Wed, 23 Dec 2026 00:41:02 +0000",
+   "ts": "2026-12-23T00:41:02+00:00",
+   "matched": [
+    "flight tracking"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "fa7d61a5810aaec4",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "UN refugee agency issues urgent Yemen appeal",
+   "link": "https://www.newarab.com/news/un-refugee-agency-issues-urgent-yemen-appeal",
+   "published": "Wed, 23 Dec 2026 00:20:16 +0000",
+   "ts": "2026-12-23T00:20:16+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "dc75a281135a5fa2",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 00:18:25 +0000",
+   "ts": "2026-12-23T00:18:25+00:00",
+   "matched": [
+    "ceasefire",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "a255cd9328e2638d",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "International Fencing Federation moves tournaments out of EU over Russia sanctions",
+   "link": "https://kyivindependent.com/international-fencing-federation-moves-tournaments-out-of-eu-over-russia-sanctions/",
+   "published": "Wed, 23 Dec 2026 00:11:00 GMT",
+   "ts": "2026-12-23T00:11:00+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "dac93c5074d5ae2d",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "More university student councils formally condemn chief justice impeachment",
+   "link": "https://en.yna.co.kr/view/AEN20261223001300315",
+   "published": "Wed, 23 Dec 2026 09:07:33 +0900",
+   "ts": "2026-12-23T00:07:33+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "4ad345c0a16fc61f",
+   "region": "Pacific",
+   "source": "Islands Business",
+   "title": "Saipan declares emergency over landfill fire",
+   "link": "https://islandsbusiness.com/news-break/saipan-declares-emergency-over-landfill-fire/",
+   "published": "Wed, 23 Dec 2026 00:01:01 +0000",
+   "ts": "2026-12-23T00:01:01+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "20d01aa020d879dc",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "North Korea’s Kim dims nuclear freeze hopes after Trump floats 2027 talks",
+   "link": "https://www.scmp.com/week-asia/politics/article/3379005/north-koreas-kim-dims-nuclear-freeze-hopes-after-trump-floats-2027-talks",
+   "published": "Wed, 23 Dec 2026 00:00:07 +0000",
+   "ts": "2026-12-23T00:00:07+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "North Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "f52ee4629fa5e050",
+   "region": "Australia & NZ",
+   "source": "RNZ National",
+   "title": "Rural insurer FMG hit by cyber attack",
+   "link": "https://www.rnz.co.nz/news/business/3318894/rural-insurer-fmg-hit-by-cyber-attack",
+   "published": "Wed, 23 Dec 2026 12:23:51 +1300",
+   "ts": "2026-12-22T23:23:51+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "05e83060f37f0671",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
+   "link": "https://www.thehindu.com/news/international/russian-forces-attack-kyiv-with-ballistic-missiles-hit-infrastructure-and-homes/article71846843.ece",
+   "published": "Wed, 23 Dec 2026 04:48:12 +0530",
+   "ts": "2026-12-22T23:18:12+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "8fa88fed0611a0be",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Trump is caught between China and Congress on chip control bill",
+   "link": "https://www.cbc.ca/news/world/congress-chip-export-controls-bill-trump-china-9.7472479?cmp=rss",
+   "published": "Tue, 22 Dec 2026 18:12:40 EST",
+   "ts": "2026-12-22T23:12:40+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "786dbaf8082ed57d",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "US warplane disables Panama-flagged commercial ship in Gulf of Oman over alleged Iran blockade breach",
+   "link": "https://www.hindustantimes.com/world-news/us-news/us-warplane-disables-panama-flagged-commercial-ship-in-gulf-of-oman-over-alleged-iran-blockade-breach-101797976461635.html",
+   "published": "Wed, 23 Dec 2026 04:37:05 +0530",
+   "ts": "2026-12-22T23:07:05+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Panama",
+    "Iran",
+    "Oman"
+   ],
+   "seas": [
+    "Gulf of Oman"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "56bc03b43aac0432",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "North Korea's Kim calls for further expansion of nuclear forces in 2027",
+   "link": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
+   "published": "Tue, 22 Dec 2026 17:45:46 -0500",
+   "ts": "2026-12-22T22:45:46+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "North Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "a05f4274eeac9960",
+   "region": "Australia & NZ",
+   "source": "RNZ National",
+   "title": "Radiology group, aged care hit by cyber attacks",
+   "link": "https://www.rnz.co.nz/news/crime-and-justice/3318287/radiology-group-aged-care-hit-by-cyber-attacks",
+   "published": "Wed, 23 Dec 2026 11:40:04 +1300",
+   "ts": "2026-12-22T22:40:04+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "fb9b5bfffc79d03d",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
+   "link": "https://www.euronews.com/2026/12/22/russia-launches-strikes-on-kyiv-and-zaporizhzhia-ahead-of-holiday-truces",
+   "published": "Tue, 22 Dec 2026 23:24:19 +0100",
+   "ts": "2026-12-22T22:24:19+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "a562778304ca7c48",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "UN reports ‘clear progress’ on Hormuz mechanism after Tehran talks",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks",
+   "published": "Tue, 22 Dec 2026 22:12:46 +0000",
+   "ts": "2026-12-22T22:12:46+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "cb03e3445be918e9",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Hong Kong sees 45m cyberattack attempts in 30 days. How are Asian firms faring in AI era?",
+   "link": "https://www.scmp.com/tech/tech-trends/article/3378983/hong-kong-hit-45m-times-30-days-how-are-asian-firms-handling-ai-era-cyberattacks",
+   "published": "Tue, 22 Dec 2026 22:00:13 +0000",
+   "ts": "2026-12-22T22:00:13+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "d21192db15819242",
+   "region": "Global",
+   "source": "DW",
+   "title": "Russia strikes Kyiv ahead of Christmas ceasefire — mayor",
+   "link": "https://www.dw.com/en/russia-strikes-kyiv-ahead-of-christmas-ceasefire-mayor/a-80282545?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Tue, 22 Dec 2026 21:59:00 GMT",
+   "ts": "2026-12-22T21:59:00+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "e5e5f150be0c8693",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Nigeria partially shuts Niger border over refugee influx",
+   "link": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
+   "published": "Tue, 22 Dec 2026 21:45:24 GMT",
+   "ts": "2026-12-22T21:45:24+00:00",
+   "matched": [
+    "refugee influx"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Nigeria",
+    "Niger"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "7aab35dfd203dc8b",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "U.S. Forces Disable Panama-Flagged Ship in Eighth Blockade Enforcement Strike Since July",
+   "link": "https://gcaptain.com/u-s-forces-disable-panama-flagged-ship-in-eighth-blockade-enforcement-strike-since-july/",
+   "published": "Tue, 22 Dec 2026 21:26:10 +0000",
+   "ts": "2026-12-22T21:26:10+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Panama"
+   ],
+   "seas": [
+    "Gulf of Oman"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
+   "id": "6e27c773e24a5b3f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian attack on Kyiv kills 1, injures 14, triggers blackouts ahead of Christmas truce",
+   "link": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+   "published": "Tue, 22 Dec 2026 21:20:00 GMT",
+   "ts": "2026-12-22T21:20:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
    "id": "e3a51156203d5565",
    "region": "Maritime",
    "source": "The Maritime Executive",
@@ -943,6 +1438,28 @@
    "fetched_at": "2026-12-22T21:23:32+00:00"
   },
   {
+   "id": "9657de8395732412",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "EU Expands Shadow Fleet Crackdown With Russian Tanker Insurance Restrictions",
+   "link": "https://gcaptain.com/eu-expands-shadow-fleet-crackdown-with-russian-tanker-insurance-restrictions/",
+   "published": "Tue, 22 Dec 2026 20:19:08 +0000",
+   "ts": "2026-12-22T20:19:08+00:00",
+   "matched": [
+    "dark fleet"
+   ],
+   "themes": [
+    "Imagery & OSINT methods"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
+  },
+  {
    "id": "aa47067c91a3f673",
    "region": "South Asia",
    "source": "The Hindu",
@@ -1010,6 +1527,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-22T21:23:32+00:00"
+  },
+  {
+   "id": "e2d03edb4b461a73",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "Supertanker Rates Likely to Stay Elevated After Soaring in 2026",
+   "link": "https://gcaptain.com/supertanker-rates-likely-to-stay-elevated-after-soaring-in-2026/",
+   "published": "Tue, 22 Dec 2026 20:09:49 +0000",
+   "ts": "2026-12-22T20:09:49+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-23T01:41:20+00:00"
   },
   {
    "id": "17109d86bf157d61",
