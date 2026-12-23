@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T10:41:34+00:00",
+  "updated": "2026-12-23T16:28:59+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -588,8 +588,7 @@
    },
    "MercoPress": {
     "region": "South America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Rio Times": {
     "region": "South America",
@@ -806,6 +805,776 @@
  },
  "items": [
   {
+   "id": "6cc9e7784d5b245f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Christmas ceasefire to begin at 11:01 p.m. Kyiv time as Russia's mass attack continues",
+   "link": "https://kyivindependent.com/christmas-ceasefire-to-begin-at-11-01-p-m-kyiv-time-as-russias-mass-attack-continues/",
+   "published": "Wed, 23 Dec 2026 16:20:36 GMT",
+   "ts": "2026-12-23T16:20:36+00:00",
+   "matched": [
+    "ceasefire",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "e4ccba57e00936b1",
+   "region": "North Asia",
+   "source": "The Moscow Times",
+   "title": "Moscow's ‘Eiffel Tower’ Faces Uncertain Future as Restoration Plan Divides Experts",
+   "link": "https://www.themoscowtimes.com/2026/12/23/moscows-eiffel-tower-faces-uncertain-future-as-restoration-plan-divides-experts-a812607",
+   "published": "Wed, 23 Dec 2026 16:17:57 GMT",
+   "ts": "2026-12-23T16:17:57+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "e23cdc1f55c37123",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Suspected quadcopter attack kills two children in KP’s Hassan Khel subdivision",
+   "link": "https://www.dawn.com/news/2053275/suspected-quadcopter-attack-kills-two-children-in-kps-hassan-khel-subdivision",
+   "published": "Wed, 23 Dec 2026 21:14:03 +0500",
+   "ts": "2026-12-23T16:14:03+00:00",
+   "matched": [
+    "terror attack",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "e851a20343d5157e",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "PM Shehbaz calls for seamless synergy among 'all elements of national power' to combat terrorism",
+   "link": "https://www.dawn.com/news/2053272/pm-shehbaz-calls-for-seamless-synergy-among-all-elements-of-national-power-to-combat-terrorism",
+   "published": "Wed, 23 Dec 2026 21:04:12 +0500",
+   "ts": "2026-12-23T16:04:12+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "19216a15364d2ff2",
+   "region": "Global",
+   "source": "DW",
+   "title": "Myanmar military announces Christmas ceasefire",
+   "link": "https://www.dw.com/en/myanmar-military-announces-christmas-ceasefire/a-80288164?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 23 Dec 2026 15:46:00 GMT",
+   "ts": "2026-12-23T15:46:00+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "27c935df4b7e892e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli ambassador denies Gaza blockade ever existed in rebuke to French foreign minister",
+   "link": "https://www.middleeasteye.net/news/israeli-ambassador-denies-gaza-blockade-ever-existed-rebuke-french-foreign-minister",
+   "published": "Wed, 23 Dec 2026 15:39:40 +0000",
+   "ts": "2026-12-23T15:39:40+00:00",
+   "matched": [
+    "war crimes",
+    "naval blockade",
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "France",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "81e9352efb92f0a7",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "‘Mom, I’m hungry’: War displaces families in Yemen’s Taiz as blockade worsens suffering",
+   "link": "https://www.dawn.com/news/2053254/mom-im-hungry-war-displaces-families-in-yemens-taiz-as-blockade-worsens-suffering",
+   "published": "Wed, 23 Dec 2026 20:10:12 +0500",
+   "ts": "2026-12-23T15:10:12+00:00",
+   "matched": [
+    "blockade",
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Trade, energy & supply chain",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "136d3fb2f2cc9651",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Ukrainians shelter in Kyiv’s metro station before Christmas ceasefire",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 15:03:08 +0000",
+   "ts": "2026-12-23T15:03:08+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "57b3c51d1b306832",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(3rd LD) More than 8,000 university students march to Assembly in protest against impeachment of chief justice",
+   "link": "https://en.yna.co.kr/view/AEN20261223009153320",
+   "published": "Wed, 23 Dec 2026 23:24:22 +0900",
+   "ts": "2026-12-23T14:24:22+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "d9a18b2c3606ec8f",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Russian strikes kill at least 19 in Ukraine, hours before Christmas ceasefire",
+   "link": "https://www.abc.net.au/news/2026-12-24/ukraine-russia-ceasefire-strikes/107533644",
+   "published": "Wed, 23 Dec 2026 14:09:49 +0000",
+   "ts": "2026-12-23T14:09:49+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "d24bc9cef0d3a3d9",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened",
+   "link": "https://www.theguardian.com/technology/2026/dec/24/data-deletion-cyber-breach-protection-australia",
+   "published": "Wed, 23 Dec 2026 14:00:36 GMT",
+   "ts": "2026-12-23T14:00:36+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "89d34b70697807ad",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "China warns of countermeasures if U.S. proceeds with AI export controls",
+   "link": "https://www.pbs.org/newshour/world/china-warns-of-countermeasures-if-u-s-proceeds-with-ai-export-controls",
+   "published": "Wed, 23 Dec 2026 09:00:15 -0500",
+   "ts": "2026-12-23T14:00:15+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "5632dad5dd7306eb",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "‘New Cold War’ in AI? How US chip bill could threaten trade truce, prompt Chinese response",
+   "link": "https://www.scmp.com/economy/china-economy/article/3379143/new-cold-war-ai-how-us-chip-bill-could-threaten-trade-truce-prompt-chinese-response",
+   "published": "Wed, 23 Dec 2026 14:00:06 +0000",
+   "ts": "2026-12-23T14:00:06+00:00",
+   "matched": [
+    "truce",
+    "export controls"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "e8ba92d1ffe8bda7",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Israel's military needs ultra-Orthodox draftees, IDF chief Zamir warns government",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919144",
+   "published": "Wed, 23 Dec 2026 13:19:33 GMT",
+   "ts": "2026-12-23T13:19:33+00:00",
+   "matched": [
+    "chemical weapons"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "fdc1fcd51614029a",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "As cyberattacks rise in Canada, government tells bank consumers to hold cash",
+   "link": "https://www.scmp.com/news/world/united-states-canada/article/3379165/cyberattacks-rise-canada-government-tells-bank-consumers-hold-cash",
+   "published": "Wed, 23 Dec 2026 13:19:28 +0000",
+   "ts": "2026-12-23T13:19:28+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "fdbc6ea102b9b811",
+   "region": "Southern Africa",
+   "source": "Club of Mozambique",
+   "title": "Mozambique: Pemba residents call for ban on fireworks due to insecurity",
+   "link": "https://clubofmozambique.com/news/mozambique-pemba-residents-call-for-ban-on-fireworks-due-to-insecurity/",
+   "published": "Wed, 23 Dec 2026 13:07:34 +0000",
+   "ts": "2026-12-23T13:07:34+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Mozambique"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "1a3bfabccb7f37c0",
+   "region": "Sub-Saharan Africa",
+   "source": "Capital FM Kenya",
+   "title": "Muturi asks ICC to establish field office in Kenya ahead of planned January protests",
+   "link": "https://capitalfm.africa/muturi-asks-icc-to-establish-field-office-in-kenya-ahead-of-planned-january-protests/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "published": "Wed, 23 Dec 2026 12:58:15 +0000",
+   "ts": "2026-12-23T12:58:15+00:00",
+   "matched": [
+    "ICC arrest warrant"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Kenya"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "fba22be1947235f3",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Pakistani airstrike in Afghanistan kills 12, Taliban says, amid mine attack tensions",
+   "link": "https://www.al-monitor.com/originals/2026/12/pakistani-airstrike-afghanistan-kills-12-taliban-says-amid-mine-attack-tensions",
+   "published": "2026-12-23T07:46:35-0500",
+   "ts": "2026-12-23T12:46:35+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "8052393f62cb0d86",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Hezbollah steps up anti-government protests in Lebanon",
+   "link": "https://www.al-monitor.com/originals/2026/12/hezbollah-steps-anti-government-protests-lebanon",
+   "published": "2026-12-23T07:46:35-0500",
+   "ts": "2026-12-23T12:46:35+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "c5a2b13fdb5556b6",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Trump and Eisenkot shook hands for 35 seconds, but what did Israel walk away with? - analysis",
+   "link": "https://www.jpost.com/israel-news/article-919138",
+   "published": "Wed, 23 Dec 2026 12:21:51 GMT",
+   "ts": "2026-12-23T12:21:51+00:00",
+   "matched": [
+    "chemical weapons"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "a1093608fcb1c73f",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Eisenkot's first gift to Trump: An olive tree sculpture made from the rubble of Gaza's Jabalia",
+   "link": "https://www.middleeasteye.net/news/eisenkots-first-gift-trump-olive-sculpture-made-rubble-gazas-jabalia",
+   "published": "Wed, 23 Dec 2026 12:20:11 +0000",
+   "ts": "2026-12-23T12:20:11+00:00",
+   "matched": [
+    "ethnic cleansing"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "7c31abd24bdf327e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Syrian families turn to Argentina in their search for the disappeared",
+   "link": "https://www.middleeasteye.net/news/syrian-families-turn-argentina-their-search-disappeared",
+   "published": "Wed, 23 Dec 2026 12:16:16 +0000",
+   "ts": "2026-12-23T12:16:16+00:00",
+   "matched": [
+    "peace talks",
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Argentina",
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "7d3079a1c28e4e3b",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Agbodza pushes for tougher sanctions against concrete firms over road spillage",
+   "link": "https://www.myjoyonline.com/agbodza-pushes-for-tougher-sanctions-against-concrete-firms-over-road-spillage/",
+   "published": "Wed, 23 Dec 2026 12:15:58 +0000",
+   "ts": "2026-12-23T12:15:58+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "cc0e73531ca5b723",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Afghanistan says 12 civilians killed in Pakistani airstrikes as Islamabad reports 19 militants dead",
+   "link": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit",
+   "published": "Wed, 23 Dec 2026 13:11:39 +0100",
+   "ts": "2026-12-23T12:11:39+00:00",
+   "matched": [
+    "airstrike",
+    "militants",
+    "civilian casualties"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan",
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "8800b69a3385b9b0",
+   "region": "Global",
+   "source": "DW",
+   "title": "Can the US and China preserve their brittle truce in 2027?",
+   "link": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Wed, 23 Dec 2026 12:09:00 GMT",
+   "ts": "2026-12-23T12:09:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "12ce1957409e13f6",
+   "region": "Global",
+   "source": "UN News",
+   "title": "Iran: Repression intensifies a year after protest crackdown",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169062",
+   "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-23T12:00:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "55b59079707d557a",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "How Israel's genocide has changed Christmas in Gaza",
+   "link": "https://www.newarab.com/features/how-israels-genocide-has-changed-christmas-gaza",
+   "published": "Wed, 23 Dec 2026 11:54:16 +0000",
+   "ts": "2026-12-23T11:54:16+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "00a919466631f352",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(2nd LD) Nearly 5,000 university students march to Assembly in protest against impeachment of chief justice",
+   "link": "https://en.yna.co.kr/view/AEN20261223009152320",
+   "published": "Wed, 23 Dec 2026 20:51:29 +0900",
+   "ts": "2026-12-23T11:51:29+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "53283378f8473e10",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian attacks kill at least 15, injure 66 across Ukraine as mass attack continues ahead of Christmas ceasefire",
+   "link": "https://kyivindependent.com/russian-attacks-kill-at-least-15-injure-66-across-ukraine-as-mass-attack-continues-ahead-of-christmas-ceasefire/",
+   "published": "Wed, 23 Dec 2026 11:33:24 GMT",
+   "ts": "2026-12-23T11:33:24+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "238ef62aa9fc9779",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israel is committing genocide in the West Bank too",
+   "link": "https://www.middleeasteye.net/opinion/israel-genocide-west-bank-palestinians-settlers-hebron-jenin-intent",
+   "published": "Wed, 23 Dec 2026 11:24:21 +0000",
+   "ts": "2026-12-23T11:24:21+00:00",
+   "matched": [
+    "war crimes",
+    "genocide"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "e591cdcc4339ff10",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Nvidia chips found in Iranian drones attacking US forces: report",
+   "link": "https://www.newarab.com/news/nvidia-chips-found-iranian-drones-attacking-us-forces-report",
+   "published": "Wed, 23 Dec 2026 10:55:37 +0000",
+   "ts": "2026-12-23T10:55:37+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "d8e5045a68f747fb",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
+   "link": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
+   "published": "Wed, 23 Dec 2026 11:50:36 +0100",
+   "ts": "2026-12-23T10:50:36+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "d28f073c4add50f9",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Hezbollah roadblocks force travellers to walk to Beirut airport",
+   "link": "https://www.newarab.com/news/hezbollah-roadblocks-force-travellers-walk-beirut-airport",
+   "published": "Wed, 23 Dec 2026 10:47:32 +0000",
+   "ts": "2026-12-23T10:47:32+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "5528ce915d67ad71",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Trump issues stark warning to Cuba amid invasion fears, says 'we'd probably do something' if Havana has weapons",
+   "link": "https://www.hindustantimes.com/world-news/us-news/trump-issues-stark-warning-to-cuba-amid-invasion-fears-says-wed-probably-do-something-if-havana-has-weapons-101798020368439.html",
+   "published": "Wed, 23 Dec 2026 16:05:20 +0530",
+   "ts": "2026-12-23T10:35:20+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
    "id": "ce5e656e3cb12f0a",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -873,6 +1642,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-23T10:41:34+00:00"
+  },
+  {
+   "id": "af59a9cf8196c537",
+   "region": "Southeast Asia",
+   "source": "The Irrawaddy",
+   "title": "Regime-Aligned DKBA Chief Denies Role in Myanmar’s Scam Crisis",
+   "link": "https://www.irrawaddy.com/in-person/interview/regime-aligned-dkba-chief-denies-role-in-myanmars-scam-crisis.html",
+   "published": "Wed, 23 Dec 2026 10:29:14 +0000",
+   "ts": "2026-12-23T10:29:14+00:00",
+   "matched": [
+    "economic sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
   },
   {
    "id": "1c27be735308a14c",
@@ -1718,6 +2509,29 @@
    "fetched_at": "2026-12-23T08:40:14+00:00"
   },
   {
+   "id": "f000a323d16232a6",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Russia launches massive attack on Ukraine a day ahead of Trump-brokered holiday truce",
+   "link": "https://www.hindustantimes.com/world-news/russia-launches-massive-attack-on-ukraine-a-day-ahead-of-trump-brokered-holiday-truce-101798010400329.html",
+   "published": "Wed, 23 Dec 2026 12:58:00 +0530",
+   "ts": "2026-12-23T07:28:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
    "id": "9126e20845b962fe",
    "region": "Southeast Asia",
    "source": "CNA",
@@ -2553,6 +3367,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-23T08:40:14+00:00"
+  },
+  {
+   "id": "b8b21b4f1883b68d",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "link": "https://tribune.com.pk/story/2647029/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+   "published": "Wed, 23 Dec 26 06:33:12 +0500",
+   "ts": "2026-12-23T01:33:12+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-23T16:28:59+00:00"
   },
   {
    "id": "693ed544150f88b0",
