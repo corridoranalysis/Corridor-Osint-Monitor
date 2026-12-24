@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23T21:29:22+00:00",
+  "updated": "2026-12-24T01:47:59+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -188,7 +188,8 @@
    },
    "Splash247": {
     "region": "Maritime",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 415"
    },
    "The Maritime Executive": {
     "region": "Maritime",
@@ -295,8 +296,7 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -323,12 +323,12 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -348,7 +348,8 @@
    },
    "Rappler": {
     "region": "Southeast Asia",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "VnExpress International": {
     "region": "Southeast Asia",
@@ -512,12 +513,12 @@
    "News24": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "connection or DNS error"
+    "err": "HTTP 403"
    },
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -600,7 +601,8 @@
    },
    "Colombia Reports": {
     "region": "South America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "InSight Crime": {
     "region": "Latin America",
@@ -805,6 +807,646 @@
  },
  "items": [
   {
+   "id": "c9481ca4f43a970d",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Trump administration says the U.S. and China have agreed to extend their trade truce for 6 months",
+   "link": "https://www.thehindu.com/news/international/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/article71850520.ece",
+   "published": "Thu, 24 Dec 2026 07:09:37 +0530",
+   "ts": "2026-12-24T01:39:37+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "0478d2bae525da7b",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Ukraine truce starts after day of massive Russian attacks",
+   "link": "https://www.thehindu.com/news/international/ukraine-truce-starts-after-day-of-massive-russian-attacks/article71851295.ece",
+   "published": "Thu, 24 Dec 2026 07:08:07 +0530",
+   "ts": "2026-12-24T01:38:07+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "1ac2da348e583353",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Ukraine truce starts after day of massive Russian attacks",
+   "link": "https://www.channelnewsasia.com/world/ukraine-truce-starts-after-day-massive-russian-attacks-6735201",
+   "published": "Thu, 24 Dec 2026 09:33:13 +0800",
+   "ts": "2026-12-24T01:33:13+00:00",
+   "matched": [
+    "truce",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "66544a9eeec74efb",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "U.S. and China agree to extend trade truce by another six months",
+   "link": "https://www.japantimes.co.jp/business/2026/12/24/us-china-trade-truce-six-months/",
+   "published": "Thu, 24 Dec 2026 10:31:00 +0900",
+   "ts": "2026-12-24T01:31:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "52e2dad567817805",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+   "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+   "published": "Thu, 24 Dec 2026 06:48:42 +0530",
+   "ts": "2026-12-24T01:18:42+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "456f8de563bdedb8",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Australian government services go dark on holiday cyberattack fears",
+   "link": "https://www.straitstimes.com/asia/australianz/australian-government-services-go-dark-on-holiday-cyberattack-fears",
+   "published": "Thu, 24 Dec 2026 09:07:00 +0800",
+   "ts": "2026-12-24T01:07:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "fe63c05986ad00a5",
+   "region": "Global",
+   "source": "France 24",
+   "title": "US and China extend trade truce by six months, freezing tariffs until July",
+   "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+   "published": "Thu, 24 Dec 2026 00:54:09 GMT",
+   "ts": "2026-12-24T00:54:09+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "8b29a8cb9400fba0",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 00:39:29 GMT",
+   "ts": "2026-12-24T00:39:29+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "5967221a8d40cc58",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "US and China extend trade truce by 6 months, Trump administration says",
+   "link": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 00:30:20 +0000",
+   "ts": "2026-12-24T00:30:20+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "1fa0a13a2136cb8e",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
+   "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
+   "published": "Thu, 24 Dec 2026 00:30:06 +0000",
+   "ts": "2026-12-24T00:30:06+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "e04c950d6d8b4b23",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 00:00:00 +0000",
+   "ts": "2026-12-24T00:00:00+00:00",
+   "matched": [
+    "Houthi",
+    "naval mine"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "eb19d556d8d92163",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Russia bombards Ukraine ahead of Christmas ceasefire",
+   "link": "https://www.pbs.org/newshour/show/russia-bombards-ukraine-ahead-of-christmas-ceasefire",
+   "published": "Wed, 23 Dec 2026 18:50:00 -0500",
+   "ts": "2026-12-23T23:50:00+00:00",
+   "matched": [
+    "ceasefire",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "67689c49530a18cd",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Christmas ceasefire start time passes after day of deadly Russian bombing",
+   "link": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887?cmp=rss",
+   "published": "Wed, 23 Dec 2026 18:49:56 EST",
+   "ts": "2026-12-23T23:49:56+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "a264e07123e5c26c",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Fragile Christmas truce begins in Ukraine after deadly Russian strikes",
+   "link": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes",
+   "published": "Wed, 23 Dec 2026 23:38:15 GMT",
+   "ts": "2026-12-23T23:38:15+00:00",
+   "matched": [
+    "truce",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "82008d149586e272",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+   "link": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 23:37:15 +0000",
+   "ts": "2026-12-23T23:37:15+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "3328cd402db8cfea",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "Myanmar leader Min Aung Hlaing declares 36-hour Christmas ceasefire",
+   "link": "https://www.straitstimes.com/asia/se-asia/myanmar-leader-min-aung-hlaing-declares-36-hour-christmas-ceasefire",
+   "published": "Thu, 24 Dec 2026 07:25:00 +0800",
+   "ts": "2026-12-23T23:25:00+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Myanmar"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "6d0bfd7943be139a",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "published": "Wed, 23 Dec 2026 23:23:27 +0000",
+   "ts": "2026-12-23T23:23:27+00:00",
+   "matched": [
+    "ceasefire",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "fd7a21ddceffb9bc",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Australia's Praemium's wealth management platform hit by cyberattack",
+   "link": "https://www.channelnewsasia.com/business/australias-praemiums-wealth-management-platform-hit-cyberattack-6735031",
+   "published": "Thu, 24 Dec 2026 06:55:52 +0800",
+   "ts": "2026-12-23T22:55:52+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "0612cd46d83d514d",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-wound-14-civilians-including-six-children-yemens-taiz",
+   "published": "Wed, 23 Dec 2026 22:49:54 +0000",
+   "ts": "2026-12-23T22:49:54+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "144971fc18179ae2",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "US, China extend Busan trade agreement by six months until July 2027 amid tensions over chip exports",
+   "link": "https://www.hindustantimes.com/world-news/us-news/us-china-extend-busan-trade-agreement-by-six-months-until-july-2027-amid-tensions-over-chip-exports-101798062532205.html",
+   "published": "Thu, 24 Dec 2026 03:56:16 +0530",
+   "ts": "2026-12-23T22:26:16+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "eebc1a1cc50d1769",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill, sources say",
+   "link": "https://www.japantimes.co.jp/business/2026/12/24/tech/china-rare-earth-us-chip-bill/",
+   "published": "Thu, 24 Dec 2026 07:19:00 +0900",
+   "ts": "2026-12-23T22:19:00+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "12407a3455bd4e31",
+   "region": "South America",
+   "source": "Buenos Aires Times",
+   "title": "Guyanese diplomat Catherine Pollard sworn in as UN interim leader after deadlock",
+   "link": "https://www.batimes.com.ar/news/world/guyanese-diplomat-catherine-pollard-sworn-in-as-un-interim-leader-after-deadlock.phtml",
+   "published": "Wed, 23 Dec 2026 22:10:46 GMT",
+   "ts": "2026-12-23T22:10:46+00:00",
+   "matched": [
+    "UN Security Council resolution"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Guyana"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "6b4d14a62d908e06",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "(EDITORIAL from The Korea Herald on Dec. 24)",
+   "link": "https://en.yna.co.kr/view/AEN20261224000400315",
+   "published": "Thu, 24 Dec 2026 06:58:28 +0900",
+   "ts": "2026-12-23T21:58:28+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "4102f2136e6bfd06",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US, China extend Busan trade truce for 6 months, days after Trump-Xi meeting",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379178/us-china-extend-busan-trade-truce-6-months-days-after-trump-xi-meeting",
+   "published": "Wed, 23 Dec 2026 21:47:01 +0000",
+   "ts": "2026-12-23T21:47:01+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "92910e3b300e58cf",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Iranian consul says Iraq drone attack victims targeted for their nationality",
+   "link": "https://www.al-monitor.com/originals/2026/12/iranian-consul-says-iraq-drone-attack-victims-targeted-their-nationality",
+   "published": "2026-12-23T16:46:27-0500",
+   "ts": "2026-12-23T21:46:27+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "25ede6a87f0b22e9",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "20 killed as Russia launches over 80 missiles, 200 drones at Ukraine before Christmas ceasefire",
+   "link": "https://www.hindustantimes.com/world-news/20-killed-as-russia-launches-over-80-missiles-200-drones-at-ukraine-before-christmas-ceasefire-101798061512571.html",
+   "published": "Thu, 24 Dec 2026 03:14:57 +0530",
+   "ts": "2026-12-23T21:44:57+00:00",
+   "matched": [
+    "ceasefire",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "53b35421903191ea",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "Belize expects ICJ judgment on Guatemala’s territorial claim by late 2027 or 2028",
+   "link": "https://www.breakingbelizenews.com/2026/12/23/belize-expects-icj-judgment-on-guatemalas-territorial-claim-by-late-2027-or-2028/",
+   "published": "Wed, 23 Dec 2026 21:37:13 +0000",
+   "ts": "2026-12-23T21:37:13+00:00",
+   "matched": [
+    "International Court of Justice"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Guatemala"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
+   "id": "f101489787518a90",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Zelensky says Ukraine seeks to extend ceasefire with Russia beyond January 8, urges Trump to back proposal: Report",
+   "link": "https://www.hindustantimes.com/world-news/zelensky-says-ukraine-seeks-to-extend-ceasefire-with-russia-beyond-january-8-urges-trump-to-back-proposal-report-101798058569495.html",
+   "published": "Thu, 24 Dec 2026 02:54:54 +0530",
+   "ts": "2026-12-23T21:24:54+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
+  },
+  {
    "id": "968e9d9abd5f7feb",
    "region": "Global",
    "source": "DW",
@@ -825,6 +1467,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-23T21:29:22+00:00"
+  },
+  {
+   "id": "63fa37abefdce1ad",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "US says China trade truce extended until Jul 10",
+   "link": "https://www.channelnewsasia.com/world/us-china-trade-truce-extended-jul-10-6734941",
+   "published": "Thu, 24 Dec 2026 05:23:00 +0800",
+   "ts": "2026-12-23T21:23:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
   },
   {
    "id": "5530354cd5723f95",
@@ -1228,6 +1893,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-23T21:29:22+00:00"
+  },
+  {
+   "id": "aafc4606f198756f",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Fragile Christmas truce begins after deadly Russian strikes on Ukraine",
+   "link": "https://www.euronews.com/2026/12/23/canada-summons-russian-ambassador-after-kyiv-strike-damages-diplomatic-building",
+   "published": "Wed, 23 Dec 2026 20:15:12 +0100",
+   "ts": "2026-12-23T19:15:12+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
   },
   {
    "id": "0cbd44602653ea63",
@@ -2228,6 +2916,33 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "04fa20146bbc43fc",
+   "region": "Global",
+   "source": "UN News",
+   "title": "World News in Brief: Deadly attacks in Ukraine, civilians killed in Afghanistan airstrike, Haiti appeal, record West Bank settler attacks",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169066",
+   "published": "Wed, 23 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-23T12:00:00+00:00",
+   "matched": [
+    "airstrike",
+    "civilian casualties"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan",
+    "Palestine",
+    "Ukraine",
+    "Haiti"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
   },
   {
    "id": "55b59079707d557a",
@@ -3544,6 +4259,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-23T08:40:14+00:00"
+  },
+  {
+   "id": "2ad86084c0029e28",
+   "region": "South Asia",
+   "source": "Indian Express",
+   "title": "At least 12 killed, 20 injured after Pak airstrike in Afghanistan: Taliban",
+   "link": "https://indianexpress.com/article/world/pakistan-airstrike-afghanistan-many-killed-injured-taliban-11017661/",
+   "published": "Wed, 23 Dec 2026 06:29:09 +0000",
+   "ts": "2026-12-23T06:29:09+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Afghanistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-24T01:47:59+00:00"
   },
   {
    "id": "f3b4b552a02d9933",
