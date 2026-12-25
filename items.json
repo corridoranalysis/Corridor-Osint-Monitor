@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T01:42:30+00:00",
+  "updated": "2026-12-25T08:53:20+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -188,7 +188,8 @@
    },
    "Splash247": {
     "region": "Maritime",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 415"
    },
    "The Maritime Executive": {
     "region": "Maritime",
@@ -295,8 +296,7 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -327,7 +327,7 @@
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Straits Times": {
     "region": "Southeast Asia",
@@ -511,12 +511,12 @@
    "News24": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "connection or DNS error"
+    "err": "HTTP 403"
    },
    "NewZimbabwe": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Club of Mozambique": {
     "region": "Southern Africa",
@@ -804,6 +804,723 @@
  },
  "items": [
   {
+   "id": "b520a2e356bf8b62",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+   "link": "https://kathmandupost.com/world/2026/12/25/trump-to-sign-bill-restricting-china-s-access-to-ai-chips-beijing-threatens-retaliation",
+   "published": "",
+   "ts": "2026-12-25T08:53:20+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "ac59e24680e89e52",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "My Number data from 300,000 accounts possibly leaked in cyberattack",
+   "link": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/",
+   "published": "Fri, 25 Dec 2026 17:45:00 +0900",
+   "ts": "2026-12-25T08:45:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "f7c5ccca50715c10",
+   "region": "Southeast Asia",
+   "source": "Antara",
+   "title": "Govt warns operators against cyberattacks during year-end holidays",
+   "link": "https://en.antaranews.com/news/451436/govt-warns-operators-against-cyberattacks-during-year-end-holidays",
+   "published": "Fri, 25 Dec 2026 15:34:33 +0700",
+   "ts": "2026-12-25T08:34:33+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "4373535aad6f7c25",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+   "link": "https://www.thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+   "published": "Fri, 25 Dec 2026 13:36:01 +0530",
+   "ts": "2026-12-25T08:06:01+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Canada",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "5a585879a6347a9e",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "link": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 07:26:31 +0000",
+   "ts": "2026-12-25T07:26:31+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "ba2c7627b26dc7e3",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "Ukraine and Russia say Christmas truce holds despite violations",
+   "link": "https://www.thejournal.ie/ukraine-russia-christmas-truce-7268946-Dec2026/",
+   "published": "Fri, 25 Dec 2026 07:09:54 +0000",
+   "ts": "2026-12-25T07:09:54+00:00",
+   "matched": [
+    "ceasefire violation",
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "d8ce5f68322dcfd2",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "How the Taiz Siege Undermined the Houthi Narrative on Supporting Gaza",
+   "link": "https://english.aawsat.com/node/5356704",
+   "published": "Fri, 25 Dec 2026 07:01:46 +0000",
+   "ts": "2026-12-25T07:01:46+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "31861ffad99f5ac6",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "From Citadel CEO’s donation to cyberattacks: 5 figures investors are watching this week",
+   "link": "https://www.scmp.com/business/banking-finance/article/3379324/citadel-ceos-donation-cyberattacks-5-figures-investors-are-watching-week",
+   "published": "Fri, 25 Dec 2026 07:00:11 +0000",
+   "ts": "2026-12-25T07:00:11+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "182644f1e6699fac",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire, Putin says it holds",
+   "link": "https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i",
+   "published": "Fri, 25 Dec 2026 07:51:42 +0100",
+   "ts": "2026-12-25T06:51:42+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "0b3d47faf56333c8",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+   "link": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+   "published": "Fri, 25 Dec 2026 12:16:15 +0530",
+   "ts": "2026-12-25T06:46:15+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "603aba079f27128d",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "California Governor Gavin Newsom declares state of emergency after Chiquita Canyon Landfill explosion",
+   "link": "https://www.hindustantimes.com/world-news/us-news/california-governor-gavin-newsom-declares-state-of-emergency-after-chiquita-canyon-landfill-explosion-101798178521785.html",
+   "published": "Fri, 25 Dec 2026 12:00:12 +0530",
+   "ts": "2026-12-25T06:30:12+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "4a81ab7dbd561784",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
+   "link": "https://en.yna.co.kr/view/AEN20261225002200315",
+   "published": "Fri, 25 Dec 2026 15:29:59 +0900",
+   "ts": "2026-12-25T06:29:59+00:00",
+   "matched": [
+    "ransomware attack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "6e332942392d9a67",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "link": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
+   "published": "Fri, 25 Dec 2026 14:27:00 +0800",
+   "ts": "2026-12-25T06:27:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "f183c7a6c3658248",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "US Buyer of Brazil Mine Sees Shares Fall 70%",
+   "link": "https://www.riotimesonline.com/the-big-read-brazil-25-december-2026/",
+   "published": "Fri, 25 Dec 2026 06:19:37 +0000",
+   "ts": "2026-12-25T06:19:37+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Brazil"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "436322b97b429f9d",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+   "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
+   "published": "Fri, 25 Dec 2026 06:18:22 GMT",
+   "ts": "2026-12-25T06:18:22+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "4dee6b8559c028b1",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-919347",
+   "published": "Fri, 25 Dec 2026 06:14:44 GMT",
+   "ts": "2026-12-25T06:14:44+00:00",
+   "matched": [
+    "airstrike",
+    "hostage"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "523362927da6fdee",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 25 Dec 2026 05:56:40 GMT",
+   "ts": "2026-12-25T05:56:40+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "df2d49d9edf4d221",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "link": "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+   "published": "Fri, 25 Dec 2026 10:56:00 +0500",
+   "ts": "2026-12-25T05:56:00+00:00",
+   "matched": [
+    "export controls",
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "e19dfd4711a5e63b",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Simultaneous Houthi Attacks Thwarted on Multiple Taiz Fronts",
+   "link": "https://english.aawsat.com/node/5356688",
+   "published": "Fri, 25 Dec 2026 05:53:22 +0000",
+   "ts": "2026-12-25T05:53:22+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "5df20acc683301e0",
+   "region": "Sub-Saharan Africa",
+   "source": "Capital FM Kenya",
+   "title": "Pope prays for ‘peace of Christmas’ as Ukraine and Russia truce holds",
+   "link": "https://capitalfm.africa/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
+   "published": "Fri, 25 Dec 2026 05:51:00 +0000",
+   "ts": "2026-12-25T05:51:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "ba3144f5f0dcd1bc",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Exposure of Sanaa’s Skies Prompts Houthis to Overhaul Security Strategy",
+   "link": "https://english.aawsat.com/node/5356686",
+   "published": "Fri, 25 Dec 2026 05:43:38 +0000",
+   "ts": "2026-12-25T05:43:38+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "75d1c3df78f804d9",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "From birth date to ham sandwiches: Unpacking myths about the Quaid",
+   "link": "https://www.dawn.com/news/2053479/from-birth-date-to-ham-sandwiches-unpacking-myths-about-the-quaid",
+   "published": "Fri, 25 Dec 2026 10:00:02 +0500",
+   "ts": "2026-12-25T05:00:02+00:00",
+   "matched": [
+    "buffer zone"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "65c72ea5bbef5673",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
+   "published": "Fri, 25 Dec 2026 04:21:36 +0000",
+   "ts": "2026-12-25T04:21:36+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "8a0567c4517759c3",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 03:58:01 +0000",
+   "ts": "2026-12-25T03:58:01+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "2a88e44d0f4aa125",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "The bailout equilibrium",
+   "link": "https://www.dawn.com/news/2053643/the-bailout-equilibrium",
+   "published": "Fri, 25 Dec 2026 08:54:19 +0500",
+   "ts": "2026-12-25T03:54:19+00:00",
+   "matched": [
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "098cbf6f3c728002",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Ukraine, Russia accuse each other of violations as Christmas truce begins",
+   "link": "https://www.dawn.com/news/2053605/ukraine-russia-accuse-each-other-of-violations-as-christmas-truce-begins",
+   "published": "Fri, 25 Dec 2026 08:52:31 +0500",
+   "ts": "2026-12-25T03:52:31+00:00",
+   "matched": [
+    "truce",
+    "drone strike",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "50d55aca541d0c09",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Paul Ramirez Joins SEA.AI to Lead U.S. Maritime Security and Defense Growth",
+   "link": "https://maritime-executive.com/article/paul-ramirez-joins-sea-ai-to-lead-u-s-maritime-security-and-defense-growth",
+   "published": "2026-12-24T22:50:00-05:00",
+   "ts": "2026-12-25T03:50:00+00:00",
+   "matched": [
+    "maritime security"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "a580a2103aa0b5e3",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Terrorism, again",
+   "link": "https://www.dawn.com/news/2053637/terrorism-again",
+   "published": "Fri, 25 Dec 2026 08:37:22 +0500",
+   "ts": "2026-12-25T03:37:22+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "f62ebc6963d2fd67",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Pope prays for ‘peace of Christmas’ as Ukraine and Russia truce holds",
+   "link": "https://www.myjoyonline.com/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/",
+   "published": "Fri, 25 Dec 2026 02:06:00 +0000",
+   "ts": "2026-12-25T02:06:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "531c71885a26b40e",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Macron urges Iran to stop ‘hostile acts’ against France after supermarket cyberattacks",
+   "link": "https://www.hindustantimes.com/world-news/emmanuel-macron-urges-iran-to-stop-hostile-acts-against-france-after-supermarket-cyberattacks-101798159775982.html",
+   "published": "Fri, 25 Dec 2026 07:10:27 +0530",
+   "ts": "2026-12-25T01:40:27+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "France",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "7e2ea4c505f67498",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Trump's Christmas warning for Iran: ‘If they don't behave, they won’t be around very long’",
+   "link": "https://www.hindustantimes.com/world-news/trumps-christmas-warning-for-iran-if-they-dont-behave-they-won-t-be-around-very-long-claims-control-over-oil-strait-of-hormuz-us-iran-war-101798162509779.html",
+   "published": "Fri, 25 Dec 2026 07:07:45 +0530",
+   "ts": "2026-12-25T01:37:45+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "009c0cbeb2d6dbb2",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "link": "https://tribune.com.pk/story/2647360/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+   "published": "Fri, 25 Dec 26 06:19:53 +0500",
+   "ts": "2026-12-25T01:19:53+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
    "id": "7f1d60dd2d6a8a56",
    "region": "Global",
    "source": "Al Jazeera",
@@ -824,6 +1541,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "18cb75342ae6b104",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "link": "https://www.japantimes.co.jp/news/2026/12/25/world/ukraine-russia-christmas-truce/",
+   "published": "Fri, 25 Dec 2026 09:32:00 +0900",
+   "ts": "2026-12-25T00:32:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
    "id": "e546473d341ed680",
@@ -892,6 +1632,53 @@
    "fetched_at": "2026-12-25T01:42:30+00:00"
   },
   {
+   "id": "c344d0232ff6d611",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Yemeni army repels Houthi attacks in Taiz",
+   "link": "https://tribune.com.pk/story/2647356/yemeni-army-repels-houthi-attacks-in-taiz",
+   "published": "Fri, 25 Dec 26 05:02:44 +0500",
+   "ts": "2026-12-25T00:02:44+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
+   "id": "2f488eff89e7e734",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Iranian army says it shot down US drone near Strait of Hormuz",
+   "link": "https://tribune.com.pk/story/2647355/iranian-army-says-it-shot-down-us-drone-near-strait-of-hormuz",
+   "published": "Fri, 25 Dec 26 05:01:04 +0500",
+   "ts": "2026-12-25T00:01:04+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
+  },
+  {
    "id": "ace84d5d54fea83d",
    "region": "Global",
    "source": "Al Jazeera",
@@ -915,6 +1702,28 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "3181756faaa65b8b",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Cyberattack fears take Australian govt services offline",
+   "link": "https://www.dawn.com/news/2053646/cyberattack-fears-take-australian-govt-services-offline",
+   "published": "Fri, 25 Dec 2026 04:55:52 +0500",
+   "ts": "2026-12-24T23:55:52+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
    "id": "7eb3b62c98d39a00",
@@ -1166,6 +1975,26 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "847748a8ed4207e9",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Childhood held hostage by digital predators",
+   "link": "https://tribune.com.pk/story/2647334/childhood-held-hostage-by-digital-predators",
+   "published": "Fri, 25 Dec 26 01:47:42 +0500",
+   "ts": "2026-12-24T20:47:42+00:00",
+   "matched": [
+    "hostage"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
    "id": "a324098870df4832",
@@ -3209,6 +4038,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-24T16:21:29+00:00"
+  },
+  {
+   "id": "916bd30ff2f9aa26",
+   "region": "South Asia",
+   "source": "Indian Express",
+   "title": "27 killed at Pakistan funeral after suicide bombing, President slams ‘extreme cowardice’",
+   "link": "https://indianexpress.com/article/world/pakistan-suicide-bombing-funeral-khyber-pakhtunkhwa-taliban-several-killed-11019539/",
+   "published": "Thu, 24 Dec 2026 10:47:37 +0000",
+   "ts": "2026-12-24T10:47:37+00:00",
+   "matched": [
+    "suicide bombing"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
    "id": "646b87aa01a486da",
@@ -7101,6 +7952,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-23T16:28:59+00:00"
+  },
+  {
+   "id": "436ca596b06b6dd8",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "Airstrike Victims Accuse Pakistan of Deliberately Targeting Civilians - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14cjBVb2tPNTlsd0J0SWRWalp0RVRKV0VnbEdvVy1IVHpqM1JSWW9IMWRzRHAtZm5vOGdJbXFkVnZ2WHFhbTV5VEx6RXc?oc=5",
+   "published": "Wed, 23 Dec 2026 12:51:11 GMT",
+   "ts": "2026-12-23T12:51:11+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
    "id": "fba22be1947235f3",
@@ -22492,894 +23365,6 @@
    ],
    "focus": true,
    "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "cfa770f3def48378",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
-   "link": "https://www.newarab.com/news/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
-   "published": "Sat, 19 Dec 2026 10:00:42 +0000",
-   "ts": "2026-12-19T10:00:42+00:00",
-   "matched": [
-    "naval mine"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "ef45b6b7a15d59fd",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
-   "link": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
-   "published": "2026-12-19T04:30:23-0500",
-   "ts": "2026-12-19T09:30:23+00:00",
-   "matched": [
-    "Strait of Hormuz",
-    "naval mine"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "ac39f81a03247a17",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Cuba’s solar power drive gains momentum amid US oil blockade",
-   "link": "http://www.africanews.com/2026/12/19/cubas-solar-power-drive-gains-momentum-amid-us-oil-blockade/",
-   "published": "Sat, 19 Dec 2026 09:24:25 +0000",
-   "ts": "2026-12-19T09:24:25+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Cuba"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "b4a084b734b43435",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "New faces. Same ethnic cleansing?",
-   "link": "https://www.newarab.com/podcast/new-faces-same-ethnic-cleansing",
-   "published": "Sat, 19 Dec 2026 09:13:32 +0000",
-   "ts": "2026-12-19T09:13:32+00:00",
-   "matched": [
-    "ethnic cleansing"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": true,
-   "countries": [
-    "Palestine",
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "f27da853fbe00c3e",
-   "region": "North America",
-   "source": "CBC World",
-   "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
-   "link": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333?cmp=rss",
-   "published": "Sat, 19 Dec 2026 04:00:00 EST",
-   "ts": "2026-12-19T09:00:00+00:00",
-   "matched": [
-    "civil war"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Mexico"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "0f41c57b2d6269d2",
-   "region": "North America",
-   "source": "CBC World",
-   "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
-   "link": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss",
-   "published": "Sat, 19 Dec 2026 04:00:00 EST",
-   "ts": "2026-12-19T09:00:00+00:00",
-   "matched": [
-    "war crimes"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "80bc57538dcd3f70",
-   "region": "Europe",
-   "source": "Euronews",
-   "title": "'There is no doubt': Romania blames Russia over Black Sea drone strikes",
-   "link": "https://www.euronews.com/2026/12/19/captain-missing-after-drones-strike-three-merchant-ships-in-black-sea",
-   "published": "Sat, 19 Dec 2026 09:51:02 +0100",
-   "ts": "2026-12-19T08:51:02+00:00",
-   "matched": [
-    "drone strike",
-    "freedom of navigation"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Romania",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "643ca0b9ab74744d",
-   "region": "Europe",
-   "source": "Euronews",
-   "title": "France passes 2027 budget after no-confidence motions fail",
-   "link": "https://www.euronews.com/2026/12/19/frances-2027-budget-adopted-after-14-no-confidence-motions-rejected",
-   "published": "Sat, 19 Dec 2026 09:35:44 +0100",
-   "ts": "2026-12-19T08:35:44+00:00",
-   "matched": [
-    "no-confidence vote"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "France"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "499e1982cbe9b4a5",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Lebanon Moves to Clear Beirut’s Garbage as Hezbollah Blockade Stokes Tensions",
-   "link": "https://english.aawsat.com/node/5354447",
-   "published": "Sat, 19 Dec 2026 07:12:04 +0000",
-   "ts": "2026-12-19T07:12:04+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "d3394159753ba128",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "US approves $6bn in arms sales to Israel",
-   "link": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel",
-   "published": "Sat, 19 Dec 2026 11:52:18 +0500",
-   "ts": "2026-12-19T06:52:18+00:00",
-   "matched": [
-    "arms transfer"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "2387679617efbd8f",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Pakistan agrees to five new IMF benchmarks",
-   "link": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
-   "published": "Sat, 19 Dec 2026 08:52:06 +0500",
-   "ts": "2026-12-19T03:52:06+00:00",
-   "matched": [
-    "foreign exchange reserves"
-   ],
-   "themes": [
-    "Economic"
-   ],
-   "high": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "c51286713e8fc6d2",
-   "region": "Southeast Asia",
-   "source": "Straits Times",
-   "title": "Australian retailers Kmart, Aldi disclose cyberattacks",
-   "link": "https://www.straitstimes.com/asia/australianz/australian-retailer-kmart-apologises-after-customers-hit-in-cyberattack",
-   "published": "Sat, 19 Dec 2026 11:45:00 +0800",
-   "ts": "2026-12-19T03:45:00+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "f5e83d4db5407930",
-   "region": "Southeast Asia",
-   "source": "The Irrawaddy",
-   "title": "How Myanmar’s Generals Use Peace Talks to Divide and Rule",
-   "link": "https://www.irrawaddy.com/opinion/guest-column/how-myanmars-generals-use-peace-talks-to-divide-and-rule.html",
-   "published": "Sat, 19 Dec 2026 01:59:28 +0000",
-   "ts": "2026-12-19T01:59:28+00:00",
-   "matched": [
-    "peace talks"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Myanmar"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "a55ed7b0b8a5526d",
-   "region": "East Asia",
-   "source": "Hong Kong Free Press",
-   "title": "Donald Trump labels Taiwan-made chips as ‘made in China’",
-   "link": "https://hongkongfp.com/2026/12/19/donald-trump-labels-taiwan-made-chips-as-made-in-china/",
-   "published": "Sat, 19 Dec 2026 00:42:09 +0000",
-   "ts": "2026-12-19T00:42:09+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Taiwan",
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "49977ce551716298",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Yemen's Houthis say they targeted energy facilities across Saudi",
-   "link": "https://www.newarab.com/news/yemens-houthis-say-they-targeted-energy-facilities-across-saudi",
-   "published": "Sat, 19 Dec 2026 00:04:19 +0000",
-   "ts": "2026-12-19T00:04:19+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "318e5e0cb6a9ab13",
-   "region": "South Asia",
-   "source": "Express Tribune",
-   "title": "Yemen's Houthis say they hit three power stations in Saudi Arabia's Jazan region, no Saudi confirmation",
-   "link": "https://tribune.com.pk/story/2646345/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia",
-   "published": "Sat, 19 Dec 26 04:46:03 +0500",
-   "ts": "2026-12-18T23:46:03+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "ecce3abfae3a7015",
-   "region": "South Asia",
-   "source": "Express Tribune",
-   "title": "US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-   "link": "https://tribune.com.pk/story/2646344/hormuz-shipping-comes-under-at-least-200-attacks-since-iran-war",
-   "published": "Sat, 19 Dec 26 04:18:54 +0500",
-   "ts": "2026-12-18T23:18:54+00:00",
-   "matched": [
-    "Strait of Hormuz",
-    "naval mine"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "ce0bf62a34cd2104",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "Oil Targeted in the Houthi Ports of Salif and Ras Isa",
-   "link": "https://maritime-executive.com/article/oil-targeted-in-the-houthi-ports-of-salif-and-ras-isa",
-   "published": "2026-12-18T14:25:06-05:00",
-   "ts": "2026-12-18T19:25:06+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "b9496a798ab2ab8d",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
-   "link": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/",
-   "published": "Fri, 18 Dec 2026 18:39:01 +0000",
-   "ts": "2026-12-18T18:39:01+00:00",
-   "matched": [
-    "civil war"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Kenya"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "9e753204e03de02f",
-   "region": "Asia-Pacific",
-   "source": "The Diplomat",
-   "title": "Missile Defense Lessons From the Iran War for the Pacific Theater",
-   "link": "https://thediplomat.com/2026/12/missile-defense-lessons-from-the-iran-war-for-the-pacific-theater/",
-   "published": "Sat, 19 Dec 2026 03:19:00 +0900",
-   "ts": "2026-12-18T18:19:00+00:00",
-   "matched": [
-    "missile defence"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": false,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "8d016c55c2fdbc62",
-   "region": "North Asia",
-   "source": "Meduza",
-   "title": "Russia’s top general, Valery Gerasimov, claims NATO could deploy up to 300,000 troops near Russia’s borders within a month and is ‘devising ways’ to blockade Kaliningrad",
-   "link": "https://meduza.io/en/news/2026/12/18/russia-s-top-general-valery-gerasimov-claims-nato-could-deploy-up-to-300-000-troops-near-russia-s-borders-within-a-month-and-is-devising-ways-to-blockade-kaliningrad",
-   "published": "Fri, 18 Dec 2026 21:05:43 +0300",
-   "ts": "2026-12-18T18:05:43+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "2d984f6022bfc2f7",
-   "region": "Australia & NZ",
-   "source": "RNZ National",
-   "title": "Tertiary education provider Ara Institute hit in latest cyber attack",
-   "link": "https://www.rnz.co.nz/news/crime-and-justice/3269627/tertiary-education-provider-ara-institute-hit-in-latest-cyber-attack",
-   "published": "Sat, 19 Dec 2026 07:04:45 +1300",
-   "ts": "2026-12-18T18:04:45+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "d1cc289363c3e662",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "Three Vessels Struck off Romania as Russia Accelerates Attacks Before Truce",
-   "link": "https://maritime-executive.com/article/tanker-anchored-off-romania-is-struck-by-drone",
-   "published": "2026-12-18T13:01:46-05:00",
-   "ts": "2026-12-18T18:01:46+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Romania",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "a8ea0e79867b3217",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "UN backs UNIFIL Lebanon withdrawal; Iran steps up tanker attacks",
-   "link": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
-   "published": "Fri, 18 Dec 2026 17:45:41 +0000",
-   "ts": "2026-12-18T17:45:41+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon",
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "2c8708163ed89a7a",
-   "region": "Europe",
-   "source": "Politico Europe",
-   "title": "EU lawmakers call on Commission to act after spyware targets 2 POLITICO journalists",
-   "link": "https://www.politico.eu/article/lawmakers-european-commission-spyware-politico-journalists/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "Fri, 18 Dec 2026 17:39:54 +0000",
-   "ts": "2026-12-18T17:39:54+00:00",
-   "matched": [
-    "spyware"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "221f21343061edce",
-   "region": "Global",
-   "source": "DW",
-   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-   "link": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Fri, 18 Dec 2026 17:33:00 GMT",
-   "ts": "2026-12-18T17:33:00+00:00",
-   "matched": [
-    "Strait of Hormuz",
-    "Bab el-Mandeb",
-    "freedom of navigation"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Germany",
-    "Ukraine",
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz",
-    "Bab el-Mandeb"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "c0c75ce481783ce1",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Miliband warns US against renewing hostilities against Iran",
-   "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
-   "published": "Fri, 18 Dec 2026 17:17:44 GMT",
-   "ts": "2026-12-18T17:17:44+00:00",
-   "matched": [
-    "Strait of Hormuz",
-    "freedom of navigation"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "0da433588fc01a3c",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
-   "link": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
-   "published": "Fri, 18 Dec 2026 17:00:44 GMT",
-   "ts": "2026-12-18T17:00:44+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Palestine",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "b42127d08835f006",
-   "region": "Maritime",
-   "source": "gCaptain",
-   "title": "Gulf Shipping Attacks Reach Wartime High",
-   "link": "https://gcaptain.com/gulf-shipping-attacks-reach-wartime-high/",
-   "published": "Fri, 18 Dec 2026 16:37:20 +0000",
-   "ts": "2026-12-18T16:37:20+00:00",
-   "matched": [
-    "shipping attack"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "dbf496c59821fab5",
-   "region": "North Asia",
-   "source": "Meduza",
-   "title": "Zelensky calls for uninterrupted ceasefire from December 24 to January 8, rather than three shorter holiday truces",
-   "link": "https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia",
-   "published": "Fri, 18 Dec 2026 18:33:35 +0300",
-   "ts": "2026-12-18T15:33:35+00:00",
-   "matched": [
-    "ceasefire",
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "d151d46863e2b4db",
-   "region": "Eurasia",
-   "source": "OC Media",
-   "title": "Five Heroes of Russia from the North Caucasus face Ukrainian criminal charges, including war crimes",
-   "link": "https://oc-media.org/five-heroes-of-russia-from-the-north-caucasus-face-ukrainian-criminal-charges-including-war-crimes/",
-   "published": "Fri, 18 Dec 2026 15:08:47 +0000",
-   "ts": "2026-12-18T15:08:47+00:00",
-   "matched": [
-    "war crimes"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "d75dabde40b6366b",
-   "region": "Global",
-   "source": "DW",
-   "title": "Berlin Christmas market attack reshaped how Germany confronts terror",
-   "link": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-confronts-terror/a-80261988?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Fri, 18 Dec 2026 14:59:00 GMT",
-   "ts": "2026-12-18T14:59:00+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Germany"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "c12fad854b6b1ba3",
-   "region": "Australia & NZ",
-   "source": "Guardian Australia",
-   "title": "Could One Nation help the Coalition return to power? – podcast",
-   "link": "https://www.theguardian.com/australia-news/audio/2026/dec/19/could-one-nation-help-the-coalition-return-to-power-back-to-back-barries-podcast",
-   "published": "Fri, 18 Dec 2026 14:00:10 GMT",
-   "ts": "2026-12-18T14:00:10+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "8862b3e3df0c6ae7",
-   "region": "Australia & NZ",
-   "source": "Guardian Australia",
-   "title": "Antisemitism is abhorrent and unacceptable in any society. But safety can only be built by all of us | Lydia Khalil",
-   "link": "https://www.theguardian.com/commentisfree/2026/dec/19/antisemitism-is-abhorrent-and-unacceptable-in-any-society-but-safety-can-only-be-built-by-all-of-us-ntwnfb",
-   "published": "Fri, 18 Dec 2026 14:00:10 GMT",
-   "ts": "2026-12-18T14:00:10+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "710cfe4a5797db82",
-   "region": "North Asia",
-   "source": "The Moscow Times",
-   "title": "Russian Oil Refining Remains at Post-Soviet Lows, Sources Say",
-   "link": "https://www.themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-   "published": "Fri, 18 Dec 2026 11:53:07 GMT",
-   "ts": "2026-12-18T11:53:07+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "f1d3bc6a741e342b",
-   "region": "North Asia",
-   "source": "Meduza",
-   "title": "Satellite images of Crimean Bridge emerge after latest Ukrainian strike",
-   "link": "https://meduza.io/en/news/2026/12/18/satellite-images-of-crimean-bridge-emerge-after-latest-ukrainian-strike",
-   "published": "Fri, 18 Dec 2026 14:20:47 +0300",
-   "ts": "2026-12-18T11:20:47+00:00",
-   "matched": [
-    "satellite imagery",
-    "open source intelligence"
-   ],
-   "themes": [
-    "Imagery & OSINT methods"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "ea3bb3282da9663d",
-   "region": "North Asia",
-   "source": "Meduza",
-   "title": "Former German Chancellor Gerhard Schröder steps down from Russian hypermarket chain’s supervisory board as new EU sanctions take effect",
-   "link": "https://meduza.io/en/news/2026/12/18/former-german-chancellor-gerhard-schroder-steps-down-from-russian-hypermarket-chain-s-supervisory-board-as-new-eu-sanctions-take-effect",
-   "published": "Fri, 18 Dec 2026 13:53:13 +0300",
-   "ts": "2026-12-18T10:53:13+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Germany"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "3f1a479c36e5c0ed",
-   "region": "Central Asia",
-   "source": "Times of Central Asia",
-   "title": "EU Sanctions on Russia Reach Financial Firms in Four Central Asian Countries",
-   "link": "https://timesca.com/eu-sanctions-on-russia-reach-financial-firms-in-four-central-asian-countries/",
-   "published": "Fri, 18 Dec 2026 10:07:16 +0000",
-   "ts": "2026-12-18T10:07:16+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "bb6b40e54cf56669",
-   "region": "Europe",
-   "source": "Notes from Poland",
-   "title": "Polish state energy firms Orlen and Tauron hit by cyberattacks",
-   "link": "https://notesfrompoland.com/2026/12/18/polish-state-energy-firms-orlen-and-tauron-hit-by-cyberattacks/",
-   "published": "Fri, 18 Dec 2026 09:41:29 +0000",
-   "ts": "2026-12-18T09:41:29+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Poland"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
   }
  ]
 }
