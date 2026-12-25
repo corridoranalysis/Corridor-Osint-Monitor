@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-24T21:26:28+00:00",
+  "updated": "2026-12-25T01:42:30+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -552,8 +552,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -805,6 +804,324 @@
  },
  "items": [
   {
+   "id": "7f1d60dd2d6a8a56",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Gaza’s Christians mark fourth Christmas amid genocide",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 01:19:07 +0000",
+   "ts": "2026-12-25T01:19:07+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "e546473d341ed680",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Ukrainian front-line soldiers welcome holiday ceasefire but call it a brief respite",
+   "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919339",
+   "published": "Fri, 25 Dec 2026 00:28:39 GMT",
+   "ts": "2026-12-25T00:28:39+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "e0f9db270c305b31",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+   "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 00:21:25 +0000",
+   "ts": "2026-12-25T00:21:25+00:00",
+   "matched": [
+    "regime change"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "2a27dc1eaa39935d",
+   "region": "Southeast Asia",
+   "source": "Bangkok Post",
+   "title": "Border with Cambodia to stay closed",
+   "link": "https://www.bangkokpost.com/thailand/general/3378293/border-with-cambodia-to-stay-closed",
+   "published": "Fri, 25 Dec 2026 07:18:00 +0700",
+   "ts": "2026-12-25T00:18:00+00:00",
+   "matched": [
+    "territorial dispute"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Cambodia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "ace84d5d54fea83d",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "published": "Fri, 25 Dec 2026 00:00:00 +0000",
+   "ts": "2026-12-25T00:00:00+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "7eb3b62c98d39a00",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "As Christmas ceasefire holds, a look at where the Ukraine war stands",
+   "link": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands",
+   "published": "Thu, 24 Dec 2026 18:50:41 -0500",
+   "ts": "2026-12-24T23:50:41+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "49669b4d94a515d7",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Christmas ceasefire between Russia and Ukraine marred by accusations of violations",
+   "link": "https://www.hindustantimes.com/world-news/christmas-ceasefire-between-russia-and-ukraine-marred-by-accusations-of-violations-101798155190261.html",
+   "published": "Fri, 25 Dec 2026 05:15:49 +0530",
+   "ts": "2026-12-24T23:45:49+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "376d26f594a509c7",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+   "link": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+   "published": "Thu, 24 Dec 2026 23:37:00 +0000",
+   "ts": "2026-12-24T23:37:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "2191833229928c37",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Trump calls Cuba a ‘failed nation,’ says US in talks but does not rule out regime change",
+   "link": "https://www.jpost.com/international/article-919336",
+   "published": "Thu, 24 Dec 2026 23:27:46 GMT",
+   "ts": "2026-12-24T23:27:46+00:00",
+   "matched": [
+    "regime change"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "edca6b053ce594bf",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Iraq debunks claims of drone strike by Iran-backed armed group; US denies role in incident",
+   "link": "https://www.hindustantimes.com/world-news/iraq-debunks-claims-of-drone-strike-by-iran-backed-armed-group-us-denies-role-in-incident-101798151997706.html",
+   "published": "Fri, 25 Dec 2026 04:40:18 +0530",
+   "ts": "2026-12-24T23:10:18+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "093eb9b1098aa243",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
+   "link": "https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508",
+   "published": "Thu, 24 Dec 2026 23:08:24 +0000",
+   "ts": "2026-12-24T23:08:24+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Australia",
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "d3dbc6a5eb617fdf",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Shin Bet probing Iranian involvement in fabricated calls to protest outside of MK Tibi’s home",
+   "link": "https://www.jpost.com/israel-news/article-919333",
+   "published": "Thu, 24 Dec 2026 23:01:37 GMT",
+   "ts": "2026-12-24T23:01:37+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "3745445875418001",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379294/ukraine-and-russia-trade-blame-over-violations-christmas-truce-begins",
+   "published": "Thu, 24 Dec 2026 21:52:08 +0000",
+   "ts": "2026-12-24T21:52:08+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
+   "id": "378066d5100734d2",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-security-source-denies-reported-strike-kataeb-hezbollah-groups-stronghold",
+   "published": "Thu, 24 Dec 2026 21:45:59 +0000",
+   "ts": "2026-12-24T21:45:59+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
    "id": "abda00364cc34fbc",
    "region": "Southeast Asia",
    "source": "CNA",
@@ -827,6 +1144,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-24T21:26:28+00:00"
+  },
+  {
+   "id": "33e154471c26a3fb",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 20:56:02 GMT",
+   "ts": "2026-12-24T20:56:02+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
   },
   {
    "id": "a324098870df4832",
@@ -986,6 +1325,28 @@
    "fetched_at": "2026-12-24T21:26:28+00:00"
   },
   {
+   "id": "93bbc32f5d40645e",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+   "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 19:53:56 GMT",
+   "ts": "2026-12-24T19:53:56+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
+  },
+  {
    "id": "70f2ce78fa2394e2",
    "region": "North America",
    "source": "PBS NewsHour",
@@ -1073,6 +1434,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-24T21:26:28+00:00"
+  },
+  {
+   "id": "927b54d824e30828",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "published": "Thu, 24 Dec 2026 19:16:27 GMT",
+   "ts": "2026-12-24T19:16:27+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Canada"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-25T01:42:30+00:00"
   },
   {
    "id": "813ed4252df98721",
@@ -22993,388 +23376,6 @@
    "high": false,
    "countries": [
     "Poland"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "9f6a7b5bf0839ab9",
-   "region": "North Asia",
-   "source": "Meduza",
-   "title": "Russian hacker sentenced to more than eight years in U.S. prison for cyberattacks targeting oil and gas infrastructure",
-   "link": "https://meduza.io/en/news/2026/12/18/russian-hacker-sentenced-to-more-than-eight-years-in-u-s-prison-for-cyberattacks-targeting-oil-and-gas-infrastructure",
-   "published": "Fri, 18 Dec 2026 11:25:43 +0300",
-   "ts": "2026-12-18T08:25:43+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "b6d3f2a44490a259",
-   "region": "Maritime",
-   "source": "Splash247",
-   "title": "Germany threatens shadow fleet boardings",
-   "link": "https://splash247.com/germany-threatens-shadow-fleet-boardings/",
-   "published": "Fri, 18 Dec 2026 08:15:49 +0000",
-   "ts": "2026-12-18T08:15:49+00:00",
-   "matched": [
-    "dark fleet"
-   ],
-   "themes": [
-    "Imagery & OSINT methods"
-   ],
-   "high": false,
-   "countries": [
-    "Germany"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "a0e330c22038deb1",
-   "region": "East Asia",
-   "source": "Hong Kong Free Press",
-   "title": "Hong Kong media watchdog proposes ban on unsupervised AI automation, deepfakes in TV broadcasts",
-   "link": "https://hongkongfp.com/2026/12/18/hong-kong-media-watchdog-proposes-ban-on-unsupervised-ai-automation-deepfakes-in-tv-broadcasts/",
-   "published": "Fri, 18 Dec 2026 05:50:04 +0000",
-   "ts": "2026-12-18T05:50:04+00:00",
-   "matched": [
-    "deepfake propaganda"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Hong Kong"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "32d799b77d8aca31",
-   "region": "South Asia",
-   "source": "Ariana News",
-   "title": "UNICEF warns of worsening humanitarian crisis in Afghanistan, seeks $723.9 million for 2027",
-   "link": "https://www.ariananews.af/unicef-warns-of-worsening-humanitarian-crisis-in-afghanistan-seeks-723-9-million-for-2027/",
-   "published": "Fri, 18 Dec 2026 05:10:14 +0000",
-   "ts": "2026-12-18T05:10:14+00:00",
-   "matched": [
-    "humanitarian crisis"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "Afghanistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "23851a9dc6228065",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "EU Adds Tankers, Ports, and Services to Russian Sanctions",
-   "link": "https://maritime-executive.com/article/eu-adds-tankers-ports-and-services-to-russian-sanctions",
-   "published": "2026-12-17T17:08:49-05:00",
-   "ts": "2026-12-17T22:08:49+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "a079320e773ef5e3",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "Iran Asserts to IMO That US Blockade Is Unlawful and Endangers Safety",
-   "link": "https://maritime-executive.com/article/iran-asserts-to-imo-that-us-blockade-is-unlawful-and-endangers-safety",
-   "published": "2026-12-17T15:43:16-05:00",
-   "ts": "2026-12-17T20:43:16+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "e398f07a4961a5a3",
-   "region": "Maritime",
-   "source": "MarineLink",
-   "title": "Germany Might Board Uncooperative Russian Shadow Fleet Vessels",
-   "link": "https://www.marinelink.com/news/germany-board-uncooperative-russian-545189",
-   "published": "Thu, 17 Dec 2026 20:02:25 Z",
-   "ts": "2026-12-17T20:02:25+00:00",
-   "matched": [
-    "dark fleet"
-   ],
-   "themes": [
-    "Imagery & OSINT methods"
-   ],
-   "high": false,
-   "countries": [
-    "Germany",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "0d0d49a4cf60136e",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Gunmen in southern Ethiopia abduct 22 women for ransom",
-   "link": "http://www.africanews.com/2026/12/17/gunmen-in-southern-ethiopia-abduct-22-women-for-ransom/",
-   "published": "Thu, 17 Dec 2026 20:00:34 +0000",
-   "ts": "2026-12-17T20:00:34+00:00",
-   "matched": [
-    "gunmen"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ethiopia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "a15b479e02eed3c8",
-   "region": "South Asia",
-   "source": "TOLOnews",
-   "title": "Guterres: Pakistan’s Airstrikes in Afghanistan Have Targeted Civilians - TOLOnews",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iMWZUME5WcGR3M0NWUmFBUHUxWXBSNEltUlFjbkpLNHJubGNkYWhnc0FwSklhZkRnWlF5MHc5bWxLVjlFQmJVbWpqcF9RT2c3emZrUHY2U0tRdVNkX2FRWUhnTjF5WHlqUEE?oc=5",
-   "published": "Thu, 17 Dec 2026 19:36:35 GMT",
-   "ts": "2026-12-17T19:36:35+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T15:11:42+00:00"
-  },
-  {
-   "id": "9d8448aa4e398f13",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "Djibouti Reports on Rescue of Sailors from Tanker Attacked Offshore",
-   "link": "https://maritime-executive.com/article/djibouti-reports-on-rescue-of-sailors-from-tanker-attacked-offshore",
-   "published": "2026-12-17T14:25:58-05:00",
-   "ts": "2026-12-17T19:25:58+00:00",
-   "matched": [
-    "tanker attacked"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Djibouti"
-   ],
-   "seas": [
-    "Gulf of Aden"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "73b2684666564888",
-   "region": "Maritime",
-   "source": "MarineLink",
-   "title": "Sanctions on Georgian Oil Refinery Lifted After Diversifying Away From Russian Crude",
-   "link": "https://www.marinelink.com/news/sanctions-georgian-oil-refinery-lifted-545188",
-   "published": "Thu, 17 Dec 2026 19:24:46 Z",
-   "ts": "2026-12-17T19:24:46+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "4704ae4bf8d5e015",
-   "region": "Eurasia",
-   "source": "OC Media",
-   "title": "EU removes Georgia’s Kulevi refinery from sanctions list, says operator stopped using Russian oil",
-   "link": "https://oc-media.org/eu-removes-georgias-kulevi-refinery-from-sanctions-list-says-operator-stopped-using-russian-oil/",
-   "published": "Thu, 17 Dec 2026 13:30:46 +0000",
-   "ts": "2026-12-17T13:30:46+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "7a5b77d2bc1aafd0",
-   "region": "South Asia",
-   "source": "TOLOnews",
-   "title": "Guterres: Pakistan’s Airstrikes in Afghanistan Have Targeted Civilians - TOLOnews",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HRWhkTW9pOEVYLTg4UWRPNS1zb2prWDhEdW1XaWd1MmV4ZHY3bHFxOVNVOUhGd2hRcDNUaGZfbDRmZVB5ckh3TmRic3QtdHBm?oc=5",
-   "published": "Thu, 17 Dec 2026 12:22:46 GMT",
-   "ts": "2026-12-17T12:22:46+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Afghanistan",
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T15:46:46+00:00"
-  },
-  {
-   "id": "19a9ab07a619d40f",
-   "region": "Europe",
-   "source": "Balkan Insight",
-   "title": "Russian Despatch: Abrupt Change in Serbia Means Moscow Must Adapt",
-   "link": "https://balkaninsight.com/2026/12/17/russian-despatch-abrupt-change-in-serbia-means-moscow-must-adapt/bi/",
-   "published": "Thu, 17 Dec 2026 12:22:15 +0000",
-   "ts": "2026-12-17T12:22:15+00:00",
-   "matched": [
-    "regime change"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Serbia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "818a4a5b90cee9ac",
-   "region": "North Asia",
-   "source": "The Moscow Times",
-   "title": "EU Adopts 22nd Package of Sanctions Against Russia",
-   "link": "https://www.themoscowtimes.com/2026/12/17/eu-adopts-22nd-package-of-sanctions-against-russia-a812551",
-   "published": "Thu, 17 Dec 2026 12:09:21 GMT",
-   "ts": "2026-12-17T12:09:21+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "d55e40db1f4287c4",
-   "region": "Global",
-   "source": "UN News",
-   "title": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169019",
-   "published": "Thu, 17 Dec 2026 12:00:00 +0000",
-   "ts": "2026-12-17T12:00:00+00:00",
-   "matched": [
-    "buffer zone"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T03:22:20+00:00"
-  },
-  {
-   "id": "f024b6daa71037f7",
-   "region": "North Asia",
-   "source": "The Moscow Times",
-   "title": "Reversing Course, Kremlin Says Holiday Ceasefire Includes Black Sea",
-   "link": "https://www.themoscowtimes.com/2026/12/17/reversing-course-kremlin-says-holiday-ceasefire-includes-black-sea-a812550",
-   "published": "Thu, 17 Dec 2026 11:46:20 GMT",
-   "ts": "2026-12-17T11:46:20+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia"
    ],
    "seas": [],
    "focus": false,
