@@ -1,14 +1,13 @@
 // Corridor Analysis: the Atlas, a map-first monitor.
 // Needs scoring.js, regions.js, notes.js and site.js (loaded before this file).
-const MAPLIBRE_VERSION = "6.22.0";
-const MAPLIBRE_BASE = "https://unpkg.com/maplibre-gl@" + MAPLIBRE_VERSION + "/dist/";
+// The map library (MapLibre GL JS 5.24.2, single-file build) is hosted in the vendor/ folder of this site.
 const TABS = ["overview", "feed", "notes"];
 const $ = id => document.getElementById(id);
 
 const S = { data: null, notes: [], scope: "focus", sub: "", tab: "overview", sel: null, win: 72,
   layers: { countries: true, seas: true, choke: true, high: false, seamarks: false }, base: "light",
   q: "", fCountry: "", fSea: "", fTheme: "", fSource: "", fHigh: false, feedN: 30 };
-let SC = null, MAP = null, MAPLIB = null, MARKERS = {}, MAP_LOADING = false;
+let SC = null, MAP = null, MAPLIB = null, MARKERS = {}, MAP_LOADING = false, BASEMAP_READY = false;
 
 // ---------- state in the address bar ----------
 function parseHash() {      // "#sub=Levant&tab=feed" (the older "#map&sub=..." form still works)
@@ -320,21 +319,30 @@ function flyToPlace(type, name) {
 }
 function flyToSub() { if (MAP) MAP.fitBounds((SUBREGIONS[S.sub] || {}).bounds || DEFAULT_BOUNDS, { padding: 24, duration: 900 }); }
 
+function loadScript(src) {
+  return new Promise((res, rej) => { const s = document.createElement("script"); s.src = src; s.onload = res; s.onerror = () => rej(new Error("could not load " + src)); document.head.appendChild(s); });
+}
+function mapNote(text) { const m = $("mapmsg"); m.hidden = !text; m.textContent = text || ""; }
+
 async function initMap() {
   if (MAP || MAP_LOADING) return;
   MAP_LOADING = true;
   try {
-    const css = document.createElement("link"); css.rel = "stylesheet"; css.href = MAPLIBRE_BASE + "maplibre-gl.css"; document.head.appendChild(css);
-    MAPLIB = await import(MAPLIBRE_BASE + "maplibre-gl.mjs");
+    const css = document.createElement("link"); css.rel = "stylesheet"; css.href = "vendor/maplibre-gl.css"; document.head.appendChild(css);
+    if (!window.maplibregl) await loadScript("vendor/maplibre-gl.js");
+    MAPLIB = window.maplibregl;
     MAP = new MAPLIB.Map({ container: "map", style: mapStyle(S.base), bounds: (SUBREGIONS[S.sub] || {}).bounds || DEFAULT_BOUNDS, fitBoundsOptions: { padding: 24 },
       attributionControl: { compact: true }, dragRotate: false });
     MAP.addControl(new MAPLIB.NavigationControl({ showCompass: false }), "bottom-right");
     MAP.addControl(new MAPLIB.ScaleControl(), "bottom-left");
     MAP.on("style.load", () => { applyLook(); syncSeamarks(); });
-    MAP.once("load", () => { renderMarkers(); if (S.sel) flyToPlace(S.sel.type, S.sel.name); });
+    MAP.once("load", () => { BASEMAP_READY = true; mapNote(""); });
+    renderMarkers();                                    // markers are page elements: show them without waiting for the basemap
+    if (S.sel) flyToPlace(S.sel.type, S.sel.name);
+    setTimeout(() => { if (!BASEMAP_READY) mapNote("The basemap is slow to load or blocked on this network. Markers still work."); }, 9000);
   } catch (e) {
     MAP = null; MAP_LOADING = false;
-    const m = $("mapmsg"); m.hidden = false; m.textContent = "The map could not be loaded. The panel still works; check your connection and reload to try again.";
+    mapNote("The map could not be loaded. The panel still works; check your connection and reload to try again.");
   }
 }
 
@@ -355,8 +363,11 @@ function bind() {
   $("fhigh").onchange = e => { S.fHigh = e.target.checked; S.feedN = 30; renderFeed(); };
   [["fcountry", "fCountry"], ["fsea", "fSea"], ["ftheme", "fTheme"], ["fsource", "fSource"]].forEach(([id, k]) => $(id).onchange = e => { S[k] = e.target.value; S.feedN = 30; renderFeed(); });
   $("fmore").onclick = () => { S.feedN += 30; renderFeed(); };
+  const styleKey = v => v === "dark" ? "light" : v;          // Light and Dark use the same map style; Dark just darkens the canvas
   document.querySelectorAll("#base button").forEach(b => b.onclick = () => {
-    S.base = b.dataset.v; document.querySelectorAll("#base button").forEach(x => x.classList.toggle("on", x === b)); if (MAP) MAP.setStyle(mapStyle(S.base));
+    const prev = S.base; S.base = b.dataset.v;
+    document.querySelectorAll("#base button").forEach(x => x.classList.toggle("on", x === b));
+    if (MAP) { if (styleKey(prev) !== styleKey(S.base)) MAP.setStyle(mapStyle(S.base)); applyLook(); }
   });
   document.querySelectorAll("[data-l]").forEach(c => { c.checked = !!S.layers[c.dataset.l]; c.onchange = () => { S.layers[c.dataset.l] = c.checked; if (c.dataset.l === "seamarks") syncSeamarks(); else renderMarkers(); }; });
   $("msearch").onchange = e => {

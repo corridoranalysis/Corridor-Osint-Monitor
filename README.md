@@ -51,6 +51,7 @@ saves matches to `items.json`, and GitHub Pages serves `index.html`.
 | `site.css`, `site.js` | Shared design, header, footer, corridor diagram and data helpers |
 | `scoring.js`, `regions.js`, `notes.js` | Scoring, sub-regions and map coordinates, and field-note parsing |
 | `fetch.py`, `items.json`, `notes.md` | The data job, its output, and your field notes |
+| `vendor/` | The map library (MapLibre GL JS 5.24.2, single file, BSD licence), hosted on this site so the map never depends on a third-party CDN |
 | `monitor.html`, `trackers.html` | Redirects, so old links still work |
 
 ## Switching features on (top of `site.js`)

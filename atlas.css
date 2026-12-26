@@ -96,7 +96,8 @@ select { max-width:100%; }
 
 /* map */
 .mapcol { position:relative; min-width:0; background:#d3e0dd; }
-.map { position:absolute; inset:0; overflow:hidden; }
+/* MapLibre's own stylesheet sets .maplibregl-map to position:relative; without !important the map collapses to zero height */
+.map, #map.maplibregl-map { position:absolute !important; inset:0; width:100%; height:100%; overflow:hidden; }
 .sel > .spark { width:100%; height:auto; margin:2px 0 4px; }
 .mapui { position:absolute; z-index:6; }
 .mapui.tl { top:12px; left:12px; }
@@ -115,7 +116,7 @@ select { max-width:100%; }
 .maplegend span::before { content:""; display:inline-block; width:9px; height:9px; border-radius:50%; background:var(--c); margin-right:5px; vertical-align:middle; }
 .maplegend .lgsea::before { background:transparent; border:2px solid var(--ink2); box-sizing:border-box; }
 .maplegend em { font-style:normal; color:var(--mute); flex-basis:100%; }
-.mapmsg { position:absolute; z-index:7; left:50%; top:50%; transform:translate(-50%, -50%); background:var(--panel); border:1px solid var(--ink); padding:14px 18px; font-size:14px; max-width:80%; text-align:center; }
+.mapmsg { position:absolute; z-index:7; left:50%; top:64px; transform:translateX(-50%); background:var(--panel); border:1px solid var(--ink); padding:10px 16px; font-size:13px; max-width:80%; text-align:center; box-shadow:2px 2px 0 rgba(18,38,47,.25); }
 .maplibregl-ctrl-bottom-right { bottom:6px; }
 
 /* markers (page elements drawn over the map) */
