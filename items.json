@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T15:12:08+00:00",
+  "updated": "2026-12-26T15:56:09+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -322,7 +322,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -552,7 +552,8 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -571,7 +572,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -804,6 +805,142 @@
  },
  "items": [
   {
+   "id": "7589d65b9327eb99",
+   "region": "Global",
+   "source": "DW",
+   "title": "Fact check: Did you fall for these viral fakes in 2026?",
+   "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sat, 26 Dec 2026 15:50:00 GMT",
+   "ts": "2026-12-26T15:50:00+00:00",
+   "matched": [
+    "election interference"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
+  },
+  {
+   "id": "11f40b277ada7325",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces",
+   "published": "Sat, 26 Dec 2026 15:41:51 +0000",
+   "ts": "2026-12-26T15:41:51+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
+  },
+  {
+   "id": "d81d6dea764cad20",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
+   "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
+   "published": "Sat, 26 Dec 2026 21:02:40 +0530",
+   "ts": "2026-12-26T15:32:40+00:00",
+   "matched": [
+    "uranium enrichment"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
+  },
+  {
+   "id": "88c1a6937e026f91",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
+   "link": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
+   "published": "Sat, 26 Dec 2026 15:32:26 +0000",
+   "ts": "2026-12-26T15:32:26+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
+  },
+  {
+   "id": "09fcc06bb7feacb8",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Suez Canal Lifts Toll Surcharges From March",
+   "link": "https://www.riotimesonline.com/egypt-suez-canal-toll-surcharges-rise-march-2027/",
+   "published": "Sat, 26 Dec 2026 15:21:38 +0000",
+   "ts": "2026-12-26T15:21:38+00:00",
+   "matched": [
+    "Suez Canal"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Egypt"
+   ],
+   "seas": [
+    "Suez Canal"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
+  },
+  {
+   "id": "d4e7b26f9fa490f9",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
+   "link": "https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice",
+   "published": "Sat, 26 Dec 2026 20:19:23 +0500",
+   "ts": "2026-12-26T15:19:23+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
+  },
+  {
    "id": "38b6156b2941166b",
    "region": "South Asia",
    "source": "Kathmandu Post",
@@ -826,6 +963,30 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-26T15:12:08+00:00"
+  },
+  {
+   "id": "c146531ac1baa6b5",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+   "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
+   "published": "Sat, 26 Dec 2026 20:42:00 +0530",
+   "ts": "2026-12-26T15:12:00+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
   },
   {
    "id": "9988fab6abfef89c",
@@ -871,6 +1032,30 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-26T15:12:08+00:00"
+  },
+  {
+   "id": "9a8de936989b82bb",
+   "region": "MENA",
+   "source": "Egypt Independent",
+   "title": "Video: Egyptian sailors return home following drone attack on oil tanker",
+   "link": "https://www.egyptindependent.com/video-egyptian-sailors-return-home-following-drone-attack-on-oil-tanker/",
+   "published": "Sat, 26 Dec 2026 14:14:27 +0000",
+   "ts": "2026-12-26T14:14:27+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Egypt"
+   ],
+   "seas": [
+    "Persian Gulf"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-26T15:56:09+00:00"
   },
   {
    "id": "41a07f670976962d",
@@ -23253,183 +23438,6 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "f2a71ab5f73e4e85",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Houthis Carry Out Retaliatory Executions in Mount Sabr Villages",
-   "link": "https://english.aawsat.com/node/5354896",
-   "published": "Sun, 20 Dec 2026 16:03:53 +0000",
-   "ts": "2026-12-20T16:03:53+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "51e080007c086aa0",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
-   "link": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
-   "published": "Sun, 20 Dec 2026 15:37:00 GMT",
-   "ts": "2026-12-20T15:37:00+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "6b8551400f28bc25",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
-   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 15:29:28 +0000",
-   "ts": "2026-12-20T15:29:28+00:00",
-   "matched": [
-    "invasion"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Cuba"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "e0459914fad7c13c",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Israel security minister accuses Netanyahu of ‘inciting hatred’ against police amid anti-government protests – latest updates",
-   "link": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-   "published": "Sun, 20 Dec 2026 14:44:43 GMT",
-   "ts": "2026-12-20T14:44:43+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T15:11:42+00:00"
-  },
-  {
-   "id": "06825623afae32b1",
-   "region": "Central America",
-   "source": "Breaking Belize News",
-   "title": "International News: WHO chief calls for truce in Congo as violence threatens Ebola response",
-   "link": "https://www.breakingbelizenews.com/2026/12/20/international-news-who-chief-calls-for-truce-in-congo-as-violence-threatens-ebola-response/",
-   "published": "Sun, 20 Dec 2026 14:42:25 +0000",
-   "ts": "2026-12-20T14:42:25+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "DR Congo"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T15:11:42+00:00"
-  },
-  {
-   "id": "9422af7cd0860af7",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Parts of South Sudan could face famine as early as this month",
-   "link": "https://www.newarab.com/news/parts-south-sudan-could-face-famine-early-month",
-   "published": "Sun, 20 Dec 2026 14:39:27 +0000",
-   "ts": "2026-12-20T14:39:27+00:00",
-   "matched": [
-    "famine"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "South Sudan"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T15:11:42+00:00"
-  },
-  {
-   "id": "399748b67a3cac3a",
-   "region": "Global",
-   "source": "BBC World",
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 14:38:23 GMT",
-   "ts": "2026-12-20T14:38:23+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T15:11:42+00:00"
-  },
-  {
-   "id": "70b4d22f67c68ea5",
-   "region": "Europe",
-   "source": "Politico Europe",
-   "title": "French teenagers arrested over thwarted terror attack on Mélenchon’s party HQ",
-   "link": "https://www.politico.eu/article/french-teenagers-arrested-thwarted-terror-attack-melenchon-party-hq/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "Sun, 20 Dec 2026 14:37:02 +0000",
-   "ts": "2026-12-20T14:37:02+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "France"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T15:11:42+00:00"
   }
  ]
 }
