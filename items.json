@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25T21:31:22+00:00",
+  "updated": "2026-12-26T01:38:03+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -317,8 +317,7 @@
    },
    "TOLOnews": {
     "region": "South Asia",
-    "ok": false,
-    "err": "HTTP 429"
+    "ok": true
    },
    "Kuensel (Bhutan)": {
     "region": "South Asia",
@@ -572,7 +571,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -804,6 +803,491 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "37f86d80ef462b36",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+   "link": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 01:27:27 +0000",
+   "ts": "2026-12-26T01:27:27+00:00",
+   "matched": [
+    "truce",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "add6b532df39db8f",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "link": "https://www.thehindu.com/news/international/russian-missiles-target-kyiv-after-christmas-truce-ends/article71858317.ece",
+   "published": "Sat, 26 Dec 2026 06:35:48 +0530",
+   "ts": "2026-12-26T01:05:48+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "9f5a53854036512d",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Kyiv mayor says missiles struck city moments after Christmas ceasefire with Russia ended",
+   "link": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919384",
+   "published": "Sat, 26 Dec 2026 01:03:38 GMT",
+   "ts": "2026-12-26T01:03:38+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "ff0438d3c8760a58",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli soldier faces war crimes complaint in Argentina over southern Lebanon devastation",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-soldier-faces-war-crimes-complaint-argentina-over-southern",
+   "published": "Sat, 26 Dec 2026 01:00:46 +0000",
+   "ts": "2026-12-26T01:00:46+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Argentina",
+    "Israel",
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "26eb0c64ebdc682b",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+   "link": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+   "published": "Sat, 26 Dec 2026 00:49:11 +0000",
+   "ts": "2026-12-26T00:49:11+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "bc5a92bb32eb4bd0",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Havoc on holy hillock: Sabarimala pilgrimage hit by rush, gaps in coordination",
+   "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece",
+   "published": "Sat, 26 Dec 2026 06:14:27 +0530",
+   "ts": "2026-12-26T00:44:27+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "6988f4e136bac9e7",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "link": "https://www.japantimes.co.jp/news/2026/12/26/world/russian-missiles-urkaine-christmas-truce-ends/",
+   "published": "Sat, 26 Dec 2026 09:28:00 +0900",
+   "ts": "2026-12-26T00:28:00+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "7efc675fb8e7e6a9",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Over 130 former Israeli lawmakers condemn anti-Arab pogroms",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/former-israeli-lawmakers-say-anti-arab-pogroms-not-protected-freedom",
+   "published": "Sat, 26 Dec 2026 00:20:36 +0000",
+   "ts": "2026-12-26T00:20:36+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "33f0c09784239e74",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Russia targets Kyiv with missiles as Christmas ceasefire expires",
+   "link": "https://www.hindustantimes.com/world-news/russia-targets-kyiv-with-missiles-as-christmas-ceasefire-expires-101798243658911.html",
+   "published": "Sat, 26 Dec 2026 05:41:49 +0530",
+   "ts": "2026-12-26T00:11:49+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "e59ae65437edf5e6",
+   "region": "Pacific",
+   "source": "PNG Post-Courier",
+   "title": "188 emergencies in 36 hours: Inside St John Ambulance’s brutal Christmas shift",
+   "link": "https://www.postcourier.com.pg/188-emergencies-in-36-hours-inside-st-john-ambulances-brutal-christmas-shift/",
+   "published": "Sat, 26 Dec 2026 00:04:25 +0000",
+   "ts": "2026-12-26T00:04:25+00:00",
+   "matched": [
+    "mass casualty"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "442aa98500a51632",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 00:00:00 +0000",
+   "ts": "2026-12-26T00:00:00+00:00",
+   "matched": [
+    "airstrike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "17f3f36e944695eb",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "link": "https://www.channelnewsasia.com/world/russian-missile-kyiv-christmas-truce-ends-6737251",
+   "published": "Sat, 26 Dec 2026 07:34:51 +0800",
+   "ts": "2026-12-25T23:34:51+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "1fee79136187a24f",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
+   "published": "Fri, 25 Dec 2026 23:21:11 +0000",
+   "ts": "2026-12-25T23:21:11+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Jordan",
+    "Kuwait",
+    "Egypt"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "ec23cea6c004c10b",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+   "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+   "published": "Fri, 25 Dec 2026 22:54:57 GMT",
+   "ts": "2026-12-25T22:54:57+00:00",
+   "matched": [
+    "airspace violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Finland",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "c0fe0c11a9d8b7d1",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Russian missiles target Kyiv after Christmas truce ends",
+   "link": "https://www.hindustantimes.com/world-news/us-news/russian-missiles-target-kyiv-after-christmas-truce-ends-101798239118870.html",
+   "published": "Sat, 26 Dec 2026 04:21:58 +0530",
+   "ts": "2026-12-25T22:51:58+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "1adcc9da83b3295e",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Finland detects fresh airspace violation by Russian military aircraft",
+   "link": "https://www.hindustantimes.com/world-news/finland-detects-fresh-airspace-violation-by-russian-military-aircraft-after-identifying-intercepted-object-as-highly-likely-missile-101798235133145.html",
+   "published": "Sat, 26 Dec 2026 04:12:25 +0530",
+   "ts": "2026-12-25T22:42:25+00:00",
+   "matched": [
+    "airspace violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Finland",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "7c1cd50996504d71",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Two tankers hit mines east of Hormuz, Iranian navy says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-hit-mines-east-hormuz-iranian-navy-says",
+   "published": "Fri, 25 Dec 2026 22:26:26 +0000",
+   "ts": "2026-12-25T22:26:26+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "naval mine"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "db09b8584b921e28",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian missiles strike residential building, critical infrastructure in Kyiv shortly after Christmas ceasefire ends",
+   "link": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/",
+   "published": "Fri, 25 Dec 2026 22:21:48 GMT",
+   "ts": "2026-12-25T22:21:48+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "37bf2d5dfa3b42d6",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "link": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+   "published": "Fri, 25 Dec 2026 22:07:57 GMT",
+   "ts": "2026-12-25T22:07:57+00:00",
+   "matched": [
+    "media censorship"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "60f07e723bfd69b3",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Sudan's military and rival RSF battle near Ethiopian border",
+   "link": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border",
+   "published": "2026-12-25T16:46:26-0500",
+   "ts": "2026-12-25T21:46:26+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
+   "id": "965f57984a53baab",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+   "link": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+   "published": "Sat, 26 Dec 2026 05:36:00 +0800",
+   "ts": "2026-12-25T21:36:00+00:00",
+   "matched": [
+    "airspace violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Finland",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
   {
    "id": "1a50a51f4c0107d9",
    "region": "Global",
@@ -3280,6 +3764,26 @@
    "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
+   "id": "cd9214cc116e0842",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "Islamic Emirate Launches Retaliatory Airstrike in North Waziristan - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42U3g0T2x4X3BOU0xaUFdOeG9NRDNLY1A1TzlnZjJpTm5jaTktcmVfaTZJOGlPb0tLN2VKS3QxMi1EeTRyeV9Z?oc=5",
+   "published": "Fri, 25 Dec 2026 04:18:36 GMT",
+   "ts": "2026-12-25T04:18:36+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
+  },
+  {
    "id": "8a0567c4517759c3",
    "region": "Global",
    "source": "Al Jazeera",
@@ -5250,6 +5754,26 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-24T16:21:29+00:00"
+  },
+  {
+   "id": "f963db2d887f67d7",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "Islamic Emirate Launches Retaliatory Airstrike in North Waziristan - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLX2J0S2lZQkZEVlhsbkI5d0lhQ3FlQmNGY2NTSHhuaW5qVVZRNDJyeDBvNVZtZ0pSZlBzTmo4VXNCRHhYcUc4UHZ3M0Y?oc=5",
+   "published": "Thu, 24 Dec 2026 14:13:49 GMT",
+   "ts": "2026-12-24T14:13:49+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T01:38:03+00:00"
   },
   {
    "id": "50765c4a97376644",
@@ -22876,505 +23400,6 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "cf68e5712451dc9f",
-   "region": "Global",
-   "source": "DW",
-   "title": "Australia's Home Affairs department hit in latest cyberattack",
-   "link": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Sun, 20 Dec 2026 07:13:00 GMT",
-   "ts": "2026-12-20T07:13:00+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "3da64a64f3bd1ca5",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "‘Massacre them all’: French pupils from Jewish schools sent to help Israeli army during Gaza genocide",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/massacre-them-all-french-pupils-jewish-schools-sent-help-israeli-army",
-   "published": "Sun, 20 Dec 2026 07:06:46 +0000",
-   "ts": "2026-12-20T07:06:46+00:00",
-   "matched": [
-    "genocide"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "France",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "d2dc9330610d1a36",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
-   "link": "https://www.thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
-   "published": "Sun, 20 Dec 2026 12:34:54 +0530",
-   "ts": "2026-12-20T07:04:54+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "2deeeb2389f72463",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "(2nd LD) SNU student council to hold general assembly over chief justice's impeachment",
-   "link": "https://en.yna.co.kr/view/AEN20261220001652315",
-   "published": "Sun, 20 Dec 2026 16:00:26 +0900",
-   "ts": "2026-12-20T07:00:26+00:00",
-   "matched": [
-    "impeachment"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "South Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "e8d0fb6f24a3fab7",
-   "region": "Southeast Asia",
-   "source": "Rappler",
-   "title": "Whatever happened to Fr. Rudy Romano?",
-   "link": "https://www.rappler.com/people/newsmakers/movie-rudy-romano-missing-redemptorist-priest/",
-   "published": "Sun, 20 Dec 2026 15:00:00 +0800",
-   "ts": "2026-12-20T07:00:00+00:00",
-   "matched": [
-    "martial law"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "7035051f9a1f1bc4",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Iran bans GTA VI over violence, nudity: gaming regulator",
-   "link": "https://www.dawn.com/news/2052548/iran-bans-gta-vi-over-violence-nudity-gaming-regulator",
-   "published": "Sun, 20 Dec 2026 11:41:11 +0500",
-   "ts": "2026-12-20T06:41:11+00:00",
-   "matched": [
-    "political assassination",
-    "drone strike",
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Political",
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "142a1c2eb5432524",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Romanian President Blames Russia for Drone Attacks on 3 Ships in Black Sea",
-   "link": "https://english.aawsat.com/node/5354763",
-   "published": "Sun, 20 Dec 2026 06:35:01 +0000",
-   "ts": "2026-12-20T06:35:01+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Romania",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "640f8dd7afc286fd",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Israeli airstrike kills two, wounds several others in Gaza",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-airstrike-kills-two-wounds-several-others-gaza",
-   "published": "Sun, 20 Dec 2026 06:20:41 +0000",
-   "ts": "2026-12-20T06:20:41+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "c41ad027d312a7e4",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Hong Kong businesses warned of AI automation risks as data leaks hit 7.5 million",
-   "link": "https://www.scmp.com/news/hong-kong/society/article/3378743/hong-kong-businesses-warned-ai-automation-risks-data-leaks-hit-75-million",
-   "published": "Sun, 20 Dec 2026 06:00:39 +0000",
-   "ts": "2026-12-20T06:00:39+00:00",
-   "matched": [
-    "data breach"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Hong Kong"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "e371665caa48e56c",
-   "region": "Southeast Asia",
-   "source": "Rappler",
-   "title": "[Tech Thoughts] ‘Tis the season… for AI-powered cyberattacks?!",
-   "link": "https://www.rappler.com/technology/features/tech-thoughts-season-ai-powered-cyberattacks/",
-   "published": "Sun, 20 Dec 2026 14:00:00 +0800",
-   "ts": "2026-12-20T06:00:00+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "9d7cc37826a9d37d",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
-   "link": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
-   "published": "Sun, 20 Dec 2026 05:57:19 +0000",
-   "ts": "2026-12-20T05:57:19+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Malaysia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "b0897459b50d50a2",
-   "region": "Global",
-   "source": "BBC World",
-   "title": "Dozens injured as Israel anti-government protests turn violent",
-   "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 05:48:41 GMT",
-   "ts": "2026-12-20T05:48:41+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "cdcf5470a587ef1c",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Coalition Rejects Houthi Claims It Ordered Evacuation of Schools in Yemen",
-   "link": "https://english.aawsat.com/node/5354753",
-   "published": "Sun, 20 Dec 2026 05:36:29 +0000",
-   "ts": "2026-12-20T05:36:29+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "778e40f0153db4d9",
-   "region": "Global",
-   "source": "BBC World",
-   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "published": "Sun, 20 Dec 2026 05:26:43 GMT",
-   "ts": "2026-12-20T05:26:43+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "51672653aa7188a3",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Coalition Targets Vital Houthi Assets at Ras Isa Port",
-   "link": "https://english.aawsat.com/node/5354751",
-   "published": "Sun, 20 Dec 2026 05:26:07 +0000",
-   "ts": "2026-12-20T05:26:07+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "96970b6dfab7864a",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "Nat'l Assembly unveils legal team for chief justice's impeachment trial",
-   "link": "https://en.yna.co.kr/view/AEN20261220001900315",
-   "published": "Sun, 20 Dec 2026 14:17:44 +0900",
-   "ts": "2026-12-20T05:17:44+00:00",
-   "matched": [
-    "impeachment"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "4f77b95ba9e49c2e",
-   "region": "Australia & NZ",
-   "source": "ABC News Australia",
-   "title": "Cyber attack hits 'security focussed government agency'",
-   "link": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296",
-   "published": "Sun, 20 Dec 2026 04:59:12 +0000",
-   "ts": "2026-12-20T04:59:12+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "5e89e2bfb83f61de",
-   "region": "South Asia",
-   "source": "Express Tribune",
-   "title": "BCCI says funds secure after bank cyberattack",
-   "link": "https://tribune.com.pk/story/2646530/bcci-says-funds-secure-after-bank-cyberattack",
-   "published": "Sun, 20 Dec 26 09:48:32 +0500",
-   "ts": "2026-12-20T04:48:32+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
-  },
-  {
-   "id": "375341d242aaadcb",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "Netanyahu learned nothing from October 7, and now he is flirting with civil war - opinion",
-   "link": "https://www.jpost.com/opinion/article-918723",
-   "published": "Sun, 20 Dec 2026 04:39:22 GMT",
-   "ts": "2026-12-20T04:39:22+00:00",
-   "matched": [
-    "civil war"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "a6e7901afd90fb1a",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Rubio says Trump and Eisenkot to discuss regional issues",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
-   "published": "Sun, 20 Dec 2026 04:38:23 +0000",
-   "ts": "2026-12-20T04:38:23+00:00",
-   "matched": [
-    "peace deal"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "32b20563fd23f4e2",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "AI-powered cyberattacks surge worldwide, CEOs prepare for disruptions as hackers target firms",
-   "link": "https://www.hindustantimes.com/world-news/us-news/aipowered-cyberattacks-surge-worldwide-ceos-prepare-for-disruptions-as-hackers-target-firms-101797728948450.html",
-   "published": "Sun, 20 Dec 2026 09:58:53 +0530",
-   "ts": "2026-12-20T04:28:53+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "f9b25fdc2aceb83a",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Politics of aspiration",
-   "link": "https://www.dawn.com/news/2052468/politics-of-aspiration",
-   "published": "Sun, 20 Dec 2026 09:17:08 +0500",
-   "ts": "2026-12-20T04:17:08+00:00",
-   "matched": [
-    "political prisoners"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T08:41:23+00:00"
-  },
-  {
-   "id": "d0a5eec5e8cdae07",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "(LEAD) SNU student council to hold general assembly over chief justice's impeachment",
-   "link": "https://en.yna.co.kr/view/AEN20261220001651315",
-   "published": "Sun, 20 Dec 2026 13:12:50 +0900",
-   "ts": "2026-12-20T04:12:50+00:00",
-   "matched": [
-    "impeachment"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "South Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T10:30:05+00:00"
   }
  ]
 }
