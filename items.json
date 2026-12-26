@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T15:56:09+00:00",
+  "updated": "2026-12-26T19:38:53+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -552,8 +552,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -572,7 +571,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -804,6 +803,561 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "9273d3427687463b",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
+   "link": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
+   "published": "Sun, 27 Dec 2026 00:29:58 +0500",
+   "ts": "2026-12-26T19:29:58+00:00",
+   "matched": [
+    "civil war",
+    "defence pact",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "7bc9b3279b47368b",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests",
+   "link": "https://www.hindustantimes.com/world-news/hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-anti-govt-protests-101798312816090.html",
+   "published": "Sun, 27 Dec 2026 00:50:15 +0530",
+   "ts": "2026-12-26T19:20:15+00:00",
+   "matched": [
+    "blockade"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "87a85563c61d8931",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+   "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+   "published": "Sat, 26 Dec 2026 14:14:07 -0500",
+   "ts": "2026-12-26T19:14:07+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "8c25958ea3fa972b",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Can the US block China’s access to AI chips?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 19:04:00 +0000",
+   "ts": "2026-12-26T19:04:00+00:00",
+   "matched": [
+    "export controls"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "725b982db46e7b01",
+   "region": "Global",
+   "source": "DW",
+   "title": "Mada Masr case puts press freedom on trial in Egypt",
+   "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sat, 26 Dec 2026 18:59:00 GMT",
+   "ts": "2026-12-26T18:59:00+00:00",
+   "matched": [
+    "media censorship"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Egypt"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "fb0760f7edf38aa4",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "link": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761",
+   "published": "Sun, 27 Dec 2026 02:17:35 +0800",
+   "ts": "2026-12-26T18:17:35+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "a70110a1326c80bf",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Syria recovers bodies from mass grave in Aleppo",
+   "link": "https://www.newarab.com/news/syria-recovers-bodies-mass-grave-aleppo",
+   "published": "Sat, 26 Dec 2026 17:55:21 +0000",
+   "ts": "2026-12-26T17:55:21+00:00",
+   "matched": [
+    "mass grave"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": true,
+   "countries": [
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "86c9b1da4e3dea58",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 17:54:47 +0000",
+   "ts": "2026-12-26T17:54:47+00:00",
+   "matched": [
+    "humanitarian crisis"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "7a9d08047e682047",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "link": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+   "published": "2026-12-26T12:46:30-0500",
+   "ts": "2026-12-26T17:46:30+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "59055514c6002e92",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Seven Killed, 60 Wounded in Houthi Drone Strike on School in Yemen’s Taiz, Govt Says",
+   "link": "https://english.aawsat.com/node/5357172",
+   "published": "Sat, 26 Dec 2026 17:35:09 +0000",
+   "ts": "2026-12-26T17:35:09+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "1253a9168bbcb316",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Two killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "link": "https://www.newarab.com/news/two-killed-riyadh-shrapnel-intercepted-houthi-missile",
+   "published": "Sat, 26 Dec 2026 17:16:46 +0000",
+   "ts": "2026-12-26T17:16:46+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "ecf2917232e8bb2a",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Houthi Siege on Taiz Tops Yemeni Diplomatic Efforts",
+   "link": "https://english.aawsat.com/node/5357167",
+   "published": "Sat, 26 Dec 2026 17:15:21 +0000",
+   "ts": "2026-12-26T17:15:21+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "d1e143f3cc9cdcb9",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+   "published": "Sat, 26 Dec 2026 16:58:49 GMT",
+   "ts": "2026-12-26T16:58:49+00:00",
+   "matched": [
+    "ceasefire",
+    "ballistic missile"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "84840bebecd1acdf",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "published": "Sat, 26 Dec 2026 16:55:29 +0000",
+   "ts": "2026-12-26T16:55:29+00:00",
+   "matched": [
+    "Strait of Hormuz",
+    "naval mine"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "edbe494dba3c3443",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz",
+   "link": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
+   "published": "Sat, 26 Dec 2026 16:51:55 +0000",
+   "ts": "2026-12-26T16:51:55+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "491407faa66c7c9e",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+   "link": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
+   "published": "Sat, 26 Dec 2026 11:27:07 -0500",
+   "ts": "2026-12-26T16:27:07+00:00",
+   "matched": [
+    "uranium enrichment"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "b548e10f6f860923",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "published": "Sat, 26 Dec 2026 16:23:08 GMT",
+   "ts": "2026-12-26T16:23:08+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "c38c3601cd9bb5eb",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition: Action Taken Against 4 Vessels Smuggling Vital Resources to Ras Isa Port for Houthis",
+   "link": "https://english.aawsat.com/node/5357154",
+   "published": "Sat, 26 Dec 2026 16:21:44 +0000",
+   "ts": "2026-12-26T16:21:44+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "f2ffb08d2f50013f",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "The Mississippi and the Indus: What two rivers can teach us about cooperation",
+   "link": "https://www.dawn.com/news/2053936/the-mississippi-and-the-indus-what-two-rivers-can-teach-us-about-cooperation",
+   "published": "Sat, 26 Dec 2026 21:20:09 +0500",
+   "ts": "2026-12-26T16:20:09+00:00",
+   "matched": [
+    "water-sharing dispute"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "adaa2cca63c6415e",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Civil Defense: 2 Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
+   "link": "https://english.aawsat.com/node/5357151",
+   "published": "Sat, 26 Dec 2026 16:15:58 +0000",
+   "ts": "2026-12-26T16:15:58+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "5de2ef813595967a",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+   "link": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave",
+   "published": "Sat, 26 Dec 2026 16:09:07 +0000",
+   "ts": "2026-12-26T16:09:07+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Lebanon",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "aa2bc1d883245481",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
+   "link": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
+   "published": "Sat, 26 Dec 2026 21:02:58 +0500",
+   "ts": "2026-12-26T16:02:58+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "adb9fca2a35325eb",
+   "region": "North America",
+   "source": "Global News Canada",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+   "link": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/",
+   "published": "Sat, 26 Dec 2026 15:58:34 +0000",
+   "ts": "2026-12-26T15:58:34+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
+  {
+   "id": "2db56974360e2413",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Hezbollah blocks Beirut airport road, disrupts traveller access",
+   "link": "https://www.newarab.com/news/hezbollah-blocks-beirut-airport-road-disrupts-traveller-access",
+   "published": "Sat, 26 Dec 2026 15:56:00 +0000",
+   "ts": "2026-12-26T15:56:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
+  },
   {
    "id": "7589d65b9327eb99",
    "region": "Global",
@@ -1101,6 +1655,30 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-26T15:12:08+00:00"
+  },
+  {
+   "id": "ab13ff3365190b78",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz",
+   "link": "https://www.hindustantimes.com/world-news/seven-killed-in-strike-on-school-in-yemens-taiz-medical-sources-say-report-101798291635601.html",
+   "published": "Sat, 26 Dec 2026 19:02:56 +0530",
+   "ts": "2026-12-26T13:32:56+00:00",
+   "matched": [
+    "drone strike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-26T19:38:53+00:00"
   },
   {
    "id": "e2a5ef71bb800df4",
@@ -22872,572 +23450,6 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "ea9c35f74fa8de52",
-   "region": "Sub-Saharan Africa",
-   "source": "MyJoyOnline",
-   "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-   "link": "https://www.myjoyonline.com/tens-of-thousands-of-hezbollah-supporters-stage-mass-protest-in-central-beirut/",
-   "published": "Sun, 20 Dec 2026 21:02:00 +0000",
-   "ts": "2026-12-20T21:02:00+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "d982ee6f948c2b6b",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "France talks friendship and sanctions relief as Israel continues killing Palestinians in Gaza",
-   "link": "https://www.middleeasteye.net/news/france-talks-friendship-and-sanctions-relief-israel-continues-killing-palestinians-gaza",
-   "published": "Sun, 20 Dec 2026 20:53:24 +0000",
-   "ts": "2026-12-20T20:53:24+00:00",
-   "matched": [
-    "war crimes",
-    "economic sanctions",
-    "ICC arrest warrant",
-    "International Court of Justice"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Trade, energy & supply chain",
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [
-    "Palestine",
-    "France",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "56ecb3b5cf986eeb",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Russian shelling kills 4 as Ukraine attacks landmark Crimea bridge",
-   "link": "https://www.scmp.com/news/world/russia-central-asia/article/3378779/russia-kills-4-ukraine-kyiv-attacks-crimeas-kerch-bridge-drones-and-missiles",
-   "published": "Sun, 20 Dec 2026 20:36:16 +0000",
-   "ts": "2026-12-20T20:36:16+00:00",
-   "matched": [
-    "shelling"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T01:58:12+00:00"
-  },
-  {
-   "id": "6e1cad79a6d0aa4a",
-   "region": "North America",
-   "source": "Global News Canada",
-   "title": "Canada, EU condemn Russia for drone strikes on 3 ships in Romanian waters",
-   "link": "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/",
-   "published": "Sun, 20 Dec 2026 20:12:37 +0000",
-   "ts": "2026-12-20T20:12:37+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Romania",
-    "Canada",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "2b3aefbd3b18ad9c",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "Sudan Drone Strikes Kill Dozens, UN Says",
-   "link": "https://www.riotimesonline.com/sudan-drone-strikes-kill-dozens-nyala-camp-un-says/",
-   "published": "Sun, 20 Dec 2026 19:58:37 +0000",
-   "ts": "2026-12-20T19:58:37+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "d03e39765262c9f8",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "Trump says election fraud, foreign interference report submitted; 'Will be declassified at appropriate time'",
-   "link": "https://www.hindustantimes.com/world-news/us-news/trump-says-election-fraud-foreign-interference-report-submitted-will-be-declassified-at-appropriate-time-101797781503670.html",
-   "published": "Mon, 21 Dec 2026 01:16:28 +0530",
-   "ts": "2026-12-20T19:46:28+00:00",
-   "matched": [
-    "election rigging"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "4679496d9979e4d1",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "Trump's promise to soon declassify the election fraud report fails to cut it with MAGA",
-   "link": "https://www.hindustantimes.com/world-news/us-news/trumps-promise-to-soon-declassify-the-election-fraud-report-fails-to-cut-it-with-maga-101797793905126.html",
-   "published": "Mon, 21 Dec 2026 01:09:09 +0530",
-   "ts": "2026-12-20T19:39:09+00:00",
-   "matched": [
-    "election rigging"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "446873b54af63305",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Yemen's Houthis attack LPG firm in Saudi port of Jeddah",
-   "link": "https://www.newarab.com/news/yemens-houthis-attack-lpg-firm-saudi-port-jeddah",
-   "published": "Sun, 20 Dec 2026 19:35:46 +0000",
-   "ts": "2026-12-20T19:35:46+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "seas": [
-    "Red Sea"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T22:44:28+00:00"
-  },
-  {
-   "id": "4e2a3860c25515f9",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "Yemen's Houthis hit Saudi gas company with drone",
-   "link": "https://www.channelnewsasia.com/world/yemen-houthi-hit-saudi-gas-company-6728281",
-   "published": "Mon, 21 Dec 2026 03:08:51 +0800",
-   "ts": "2026-12-20T19:08:51+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "3e3d6a40c7a2cfd1",
-   "region": "Global",
-   "source": "DW",
-   "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-   "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Sun, 20 Dec 2026 19:05:00 GMT",
-   "ts": "2026-12-20T19:05:00+00:00",
-   "matched": [
-    "famine"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "acc4757930583a61",
-   "region": "Australia & NZ",
-   "source": "ABC News Australia",
-   "title": "Australia is being swamped by cyber attacks, but it's far from alone",
-   "link": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270",
-   "published": "Sun, 20 Dec 2026 18:45:53 +0000",
-   "ts": "2026-12-20T18:45:53+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "669332dda842ccd2",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "WHO Chief in Beni Area, Urges Ebola Truce",
-   "link": "https://www.riotimesonline.com/who-chief-beni-ebola-truce-congo/",
-   "published": "Sun, 20 Dec 2026 18:15:25 +0000",
-   "ts": "2026-12-20T18:15:25+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "DR Congo"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "906967bff41fb827",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "Trump Says Election Report Stays Classified",
-   "link": "https://www.riotimesonline.com/trump-election-fraud-interference-report-classified-2026/",
-   "published": "Sun, 20 Dec 2026 18:10:59 +0000",
-   "ts": "2026-12-20T18:10:59+00:00",
-   "matched": [
-    "election rigging"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "4a891e054e48a71c",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
-   "link": "https://www.pbs.org/newshour/world/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks",
-   "published": "Sun, 20 Dec 2026 13:08:03 -0500",
-   "ts": "2026-12-20T18:08:03+00:00",
-   "matched": [
-    "power struggle"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "ccd14bb58ebaf397",
-   "region": "Europe",
-   "source": "Euronews",
-   "title": "Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
-   "link": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
-   "published": "Sun, 20 Dec 2026 19:04:32 +0100",
-   "ts": "2026-12-20T18:04:32+00:00",
-   "matched": [
-    "drone strike",
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iraq",
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "4e316974a71c311f",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
-   "link": "https://www.france24.com/en/africa/20261220-drone-strikes-kill-dozens-in-sudan-displacement-camp-un-says",
-   "published": "Sun, 20 Dec 2026 17:53:47 GMT",
-   "ts": "2026-12-20T17:53:47+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "7914c89e9d018e76",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "Israeli drone strikes kill three in Gaza: civil defence, hospital",
-   "link": "https://www.channelnewsasia.com/world/israel-drone-strike-kill-three-gaza-6728231",
-   "published": "Mon, 21 Dec 2026 01:40:28 +0800",
-   "ts": "2026-12-20T17:40:28+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "7a9223c976a0dc68",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Israeli Drone Strikes Kill Three in Gaza",
-   "link": "https://english.aawsat.com/node/5354934",
-   "published": "Sun, 20 Dec 2026 17:39:30 +0000",
-   "ts": "2026-12-20T17:39:30+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "3d14128a2e0a62d6",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/who-chief-calls-for-ceasefire-during-visit-to-ebola-hit-eastern-drc?traffic_source=rss",
-   "published": "Sun, 20 Dec 2026 17:39:17 +0000",
-   "ts": "2026-12-20T17:39:17+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "DR Congo"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "9fa4be1195291717",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "Beating Iran’s ballistic missiles long-term requires EU help, Israeli think tank argues",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-918805",
-   "published": "Sun, 20 Dec 2026 17:36:25 GMT",
-   "ts": "2026-12-20T17:36:25+00:00",
-   "matched": [
-    "ballistic missile"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "b5099625e890c0b9",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal",
-   "published": "Sun, 20 Dec 2026 17:31:13 +0000",
-   "ts": "2026-12-20T17:31:13+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "ffd8d623a08e1aaf",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "Europe and Iran are engaged in a shadow war, and Tehran is winning – opinion",
-   "link": "https://www.jpost.com/opinion/article-918393",
-   "published": "Sun, 20 Dec 2026 17:10:18 GMT",
-   "ts": "2026-12-20T17:10:18+00:00",
-   "matched": [
-    "proxy war"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "19cff41ff61a591b",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
-   "published": "Sun, 20 Dec 2026 22:35:31 +0530",
-   "ts": "2026-12-20T17:05:31+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "853ec59dbbbc4160",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Iran girl hailed over Tehran pitch invasion to hug player",
-   "link": "https://www.newarab.com/news/iran-girl-hailed-over-tehran-pitch-invasion-hug-player",
-   "published": "Sun, 20 Dec 2026 16:31:55 +0000",
-   "ts": "2026-12-20T16:31:55+00:00",
-   "matched": [
-    "invasion"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
-  },
-  {
-   "id": "510f8a88354bce35",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut",
-   "link": "https://www.channelnewsasia.com/world/hezbollah-largest-government-rally-two-killed-6728131",
-   "published": "Mon, 21 Dec 2026 00:24:40 +0800",
-   "ts": "2026-12-20T16:24:40+00:00",
-   "matched": [
-    "sectarian violence"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-20T19:32:31+00:00"
   }
  ]
 }
