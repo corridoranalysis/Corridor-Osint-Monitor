@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-26T23:33:26+00:00",
+  "updated": "2026-12-27T02:47:48+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -552,8 +552,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -805,6 +804,299 @@
  },
  "items": [
   {
+   "id": "69c5ae17fd3351c5",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report",
+   "published": "Sun, 27 Dec 2026 02:43:20 +0000",
+   "ts": "2026-12-27T02:43:20+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Turkey",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "ae3a46ddf380503c",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "‘Pakistan facilitated US-Taliban talks over missing American’",
+   "link": "https://www.dawn.com/news/2054085/pakistan-facilitated-us-taliban-talks-over-missing-american",
+   "published": "Sun, 27 Dec 2026 07:36:53 +0500",
+   "ts": "2026-12-27T02:36:53+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "fc60086b0aa23d02",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli police say 29 people arrested in anti-government protests, 31 officers injured",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-police-say-29-people-arrested-anti-government-protests-31",
+   "published": "Sun, 27 Dec 2026 02:36:47 +0000",
+   "ts": "2026-12-27T02:36:47+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "0c9d10355bd182bb",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Bunnings data breach could be larger than first thought, email suggests",
+   "link": "https://www.abc.net.au/news/2026-12-27/bunnings-data-breach-could-be-larger-than-first-thought-emails/107538944",
+   "published": "Sun, 27 Dec 2026 02:36:05 +0000",
+   "ts": "2026-12-27T02:36:05+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "8c5f9fda364beb59",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 02:30:37 +0000",
+   "ts": "2026-12-27T02:30:37+00:00",
+   "matched": [
+    "border clash"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "91dafa0d8ab20fab",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Turkey shielded Hamas chief from Israeli plot in Netanyahu's final weeks, report says",
+   "link": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says",
+   "published": "Sun, 27 Dec 2026 02:04:08 +0000",
+   "ts": "2026-12-27T02:04:08+00:00",
+   "matched": [
+    "political assassination",
+    "mass arrests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Turkey",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "1377464469effe38",
+   "region": "East Asia",
+   "source": "Yonhap",
+   "title": "Student opposition to chief justice's impeachment spreads to 22 universities; secondary school students to march",
+   "link": "https://en.yna.co.kr/view/AEN20261227000700315",
+   "published": "Sun, 27 Dec 2026 10:42:16 +0900",
+   "ts": "2026-12-27T01:42:16+00:00",
+   "matched": [
+    "impeachment"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "South Korea"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "0d4c43c985cde976",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Clashes erupt at anti-government protests in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 01:37:04 +0000",
+   "ts": "2026-12-27T01:37:04+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "9b793b631219bc10",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Your holiday cyber-attack safety checklist: what to do before, during and after your trip",
+   "link": "https://www.theguardian.com/technology/2026/dec/27/your-holiday-cyber-attack-safety-checklist-what-to-do-before-during-and-after-your-trip",
+   "published": "Sun, 27 Dec 2026 01:04:26 GMT",
+   "ts": "2026-12-27T01:04:26+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "1ae827d33293cb78",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Ukrainian FP-7 missile reportedly strikes Russian electronics manufacturing plant in Bryansk Oblast",
+   "link": "https://kyivindependent.com/ukrainian-fp-7-missile-reportedly-strikes-russian-electronics-manufacturing-plant-in-bryansk-oblast/",
+   "published": "Sun, 27 Dec 2026 00:47:08 GMT",
+   "ts": "2026-12-27T00:47:08+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "20594ded0d33690f",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "US Exports to Cuba Double Despite Sanctions",
+   "link": "https://www.riotimesonline.com/us-exports-to-cuba-double-census-2026/",
+   "published": "Sat, 26 Dec 2026 23:42:48 +0000",
+   "ts": "2026-12-26T23:42:48+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "c8da86fcc9f2e088",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Dominican Republic Seizes Cuba-Bound Diesel",
+   "link": "https://www.riotimesonline.com/dominican-republic-seizes-cuba-bound-diesel/",
+   "published": "Sat, 26 Dec 2026 23:38:05 +0000",
+   "ts": "2026-12-26T23:38:05+00:00",
+   "matched": [
+    "fuel shortage"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Dominican Republic",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "fcfc4c0fb1cfcd36",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russia preparing 'massive' strikes on Ukraine ahead of New Year's ceasefire, Zelensky says",
+   "link": "https://kyivindependent.com/russia-preparing-massive-strikes-on-ukraine-ahead-of-new-years-ceasefire-zelensky-says/",
+   "published": "Sat, 26 Dec 2026 23:28:25 GMT",
+   "ts": "2026-12-26T23:28:25+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
    "id": "33f1da88f9ea04de",
    "region": "Australia & NZ",
    "source": "Guardian Australia",
@@ -825,6 +1117,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-26T23:33:26+00:00"
+  },
+  {
+   "id": "d80158905f489cac",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Over 2,000 British airline flights receive false GPS signals in suspected Russian hacking campaign: Report",
+   "link": "https://www.hindustantimes.com/world-news/over-2-000-british-airline-flights-receive-false-gps-signals-in-suspected-russian-hacking-campaign-report-101798323214332.html",
+   "published": "Sun, 27 Dec 2026 04:46:03 +0530",
+   "ts": "2026-12-26T23:16:03+00:00",
+   "matched": [
+    "GPS jamming"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
   },
   {
    "id": "c46d139f22ca0144",
@@ -869,6 +1184,48 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-26T23:33:26+00:00"
+  },
+  {
+   "id": "545f97e1befff534",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "link": "https://www.myjoyonline.com/hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut/",
+   "published": "Sat, 26 Dec 2026 22:17:00 +0000",
+   "ts": "2026-12-26T22:17:00+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
+  },
+  {
+   "id": "7338faf6322327e1",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "Five days on, still no full report on the Belize Bank cyberattack",
+   "link": "https://www.breakingbelizenews.com/2026/12/26/belize-bank-cyberattack-report/",
+   "published": "Sat, 26 Dec 2026 22:12:52 +0000",
+   "ts": "2026-12-26T22:12:52+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T02:47:48+00:00"
   },
   {
    "id": "e31d59641e03b1ba",
@@ -23098,360 +23455,6 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-21T08:44:40+00:00"
-  },
-  {
-   "id": "dd8794592725485e",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Israeli forces resume air strikes, tank shelling in Gaza",
-   "link": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza",
-   "published": "Mon, 21 Dec 2026 08:15:51 +0500",
-   "ts": "2026-12-21T03:15:51+00:00",
-   "matched": [
-    "drone strike",
-    "airstrike",
-    "shelling"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T08:44:40+00:00"
-  },
-  {
-   "id": "1fcebc0b29c39ea0",
-   "region": "South America",
-   "source": "MercoPress",
-   "title": "US Senate passes new chip export controls in wake of Nvidia scandal",
-   "link": "https://en.mercopress.com/2026/12/21/us-senate-passes-new-chip-export-controls-in-wake-of-nvidia-scandal?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
-   "published": "Mon, 21 Dec 2026 03:09:00 GMT",
-   "ts": "2026-12-21T03:09:00+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "3ee84d448e1aac49",
-   "region": "Maritime",
-   "source": "gCaptain",
-   "title": "Two Vessels Struck By Projectiles In Strait Of Hormuz",
-   "link": "https://gcaptain.com/two-vessels-struck-by-projectiles-in-strait-of-hormuz/",
-   "published": "Mon, 21 Dec 2026 03:03:56 +0000",
-   "ts": "2026-12-21T03:03:56+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "United Kingdom"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-21T08:44:40+00:00"
-  },
-  {
-   "id": "64994bcc81b852a4",
-   "region": "North America",
-   "source": "CBC World",
-   "title": "Empty shelves in Australia after cyberattacks target retailers, banks",
-   "link": "https://www.cbc.ca/player/play/9.7469869?cmp=rss",
-   "published": "Sun, 20 Dec 2026 22:00:01 EST",
-   "ts": "2026-12-21T03:00:01+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T07:54:21+00:00"
-  },
-  {
-   "id": "794e5273f32a2e2f",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "21 Indian seafarers safe after drone attack on tanker off Iraq",
-   "link": "https://www.thehindu.com/news/national/21-indian-seafarers-safe-after-drone-attack-on-tanker-off-iraq/article71839974.ece",
-   "published": "Mon, 21 Dec 2026 08:19:07 +0530",
-   "ts": "2026-12-21T02:49:07+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "India",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "67d2156436269cfa",
-   "region": "Europe",
-   "source": "Kyiv Independent",
-   "title": "Pope Leo XIV urges Russia, Ukraine to honor holiday ceasefires",
-   "link": "https://kyivindependent.com/pope-leo-xiv-urges-russia-ukraine-to-honor-holiday-ceasefires/",
-   "published": "Mon, 21 Dec 2026 02:25:42 GMT",
-   "ts": "2026-12-21T02:25:42+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "7b0a8b7aca4997c3",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Saudi-led coalition releases video of Houthi missile interceptions",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/saudi-led-coalition-releases-video-of-houthi-missile-interceptions?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 02:25:07 +0000",
-   "ts": "2026-12-21T02:25:07+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "9ff36459a30593d3",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Shehbaz takes 170 firms to Oman for business forum",
-   "link": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
-   "published": "Mon, 21 Dec 2026 07:21:02 +0500",
-   "ts": "2026-12-21T02:21:02+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Oman"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "7cd81325587e8093",
-   "region": "Sub-Saharan Africa",
-   "source": "MyJoyOnline",
-   "title": "Cyberattack disrupts Libyan state websites",
-   "link": "https://www.myjoyonline.com/cyberattack-disrupts-libyan-state-websites/",
-   "published": "Mon, 21 Dec 2026 02:18:00 +0000",
-   "ts": "2026-12-21T02:18:00+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Libya"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T08:44:40+00:00"
-  },
-  {
-   "id": "ab41f8acc9c36897",
-   "region": "Southeast Asia",
-   "source": "Straits Times",
-   "title": "South Korea says it held no talks with US on troop withdrawal or cuts",
-   "link": "https://www.straitstimes.com/asia/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts",
-   "published": "Mon, 21 Dec 2026 10:16:21 +0800",
-   "ts": "2026-12-21T02:16:21+00:00",
-   "matched": [
-    "troop withdrawal"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "South Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "1e214934878eebf6",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "IMF pushes govt for sweeping tax reforms",
-   "link": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
-   "published": "Mon, 21 Dec 2026 07:15:05 +0500",
-   "ts": "2026-12-21T02:15:05+00:00",
-   "matched": [
-    "IMF bailout"
-   ],
-   "themes": [
-    "Economic"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "1670e495e9daad3e",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "South Korea says it held no talks with U.S. on troop withdrawal or cuts",
-   "link": "https://www.thehindu.com/news/international/south-korea-says-it-held-no-talks-with-us-on-troop-withdrawal-or-cuts/article71839965.ece",
-   "published": "Mon, 21 Dec 2026 07:41:54 +0530",
-   "ts": "2026-12-21T02:11:54+00:00",
-   "matched": [
-    "troop withdrawal"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "South Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "0b09f17f046a4522",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "(LEAD) Constitutional Court set to hold full-bench deliberations amid Jo's impeachment trial",
-   "link": "https://en.yna.co.kr/view/AEN20261221001451315",
-   "published": "Mon, 21 Dec 2026 11:09:41 +0900",
-   "ts": "2026-12-21T02:09:41+00:00",
-   "matched": [
-    "impeachment"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "e714c7eb1e6098b5",
-   "region": "Australia & NZ",
-   "source": "ABC News Australia",
-   "title": "How to lock down your money in preparation for a cyber attack",
-   "link": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
-   "published": "Mon, 21 Dec 2026 02:00:41 +0000",
-   "ts": "2026-12-21T02:00:41+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "5a6e40f5d488389d",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
-   "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
-   "published": "Mon, 21 Dec 2026 02:00:16 GMT",
-   "ts": "2026-12-21T02:00:16+00:00",
-   "matched": [
-    "protesters killed"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
-  },
-  {
-   "id": "f811cd27b5152ed4",
-   "region": "Pacific",
-   "source": "RNZ Pacific",
-   "title": "Saipan declares emergency over fire at island’s only landfill",
-   "link": "https://www.rnz.co.nz/news/pacific/3297744/saipan-declares-emergency-over-fire-at-island-s-only-landfill",
-   "published": "Mon, 21 Dec 2026 14:50:13 +1300",
-   "ts": "2026-12-21T01:50:13+00:00",
-   "matched": [
-    "state of emergency"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T03:12:49+00:00"
   }
  ]
 }
