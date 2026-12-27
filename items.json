@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T10:02:55+00:00",
+  "updated": "2026-12-27T16:54:30+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -322,7 +322,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "HTTP 503"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -552,8 +552,7 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -572,7 +571,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "not a valid feed (blocked or moved?)"
+    "err": "HTTP 404"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -805,6 +804,848 @@
  },
  "items": [
   {
+   "id": "34567c44ab227cd2",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "link": "https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+   "published": "2026-12-27T11:46:31-0500",
+   "ts": "2026-12-27T16:46:31+00:00",
+   "matched": [
+    "Houthi",
+    "civilian casualties"
+   ],
+   "themes": [
+    "Maritime & chokepoints",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "cf392e756abb1b44",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "Why the Bay of Pigs invasion failed, and what a fish had to do with the name",
+   "link": "https://www.breakingbelizenews.com/2026/12/27/why-bay-of-pigs-invasion-failed-belize/",
+   "published": "Sun, 27 Dec 2026 16:42:59 +0000",
+   "ts": "2026-12-27T16:42:59+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "536f4fa411ffa1fd",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+   "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 16:40:24 GMT",
+   "ts": "2026-12-27T16:40:24+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "5ba69e7269951b26",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "Tahawol: 47th anniversary of Soviet invasion of Afghanistan",
+   "link": "https://www.ariananews.af/tahawol-47th-anniversary-of-soviet-invasion-of-afghanistan/",
+   "published": "Sun, 27 Dec 2026 16:37:37 +0000",
+   "ts": "2026-12-27T16:37:37+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Afghanistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "bf57b8ccbd869a3c",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Israeli shelling damages water pumping station in southern Syria",
+   "link": "https://www.thehindu.com/news/international/israeli-shelling-damages-water-pumping-station-in-southern-syria/article71862734.ece",
+   "published": "Sun, 27 Dec 2026 22:06:56 +0530",
+   "ts": "2026-12-27T16:36:56+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "187e095281b5315d",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Anti-drone netting installed on Kharkiv’s outdoor ice rink",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/anti-drone-netting-installed-on-kharkivs-outdoor-ice-rink?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 16:36:01 +0000",
+   "ts": "2026-12-27T16:36:01+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "c17a38d50a2a50f0",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli genocide devastates healthcare: Gaza records more than 6,500 miscarriages in nine months",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-genocide-devastates-healthcare-gaza-records-more-6500",
+   "published": "Sun, 27 Dec 2026 16:34:35 +0000",
+   "ts": "2026-12-27T16:34:35+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "603afccc804f48bf",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Thousands flee as fighting rages near Sudan-Ethiopia border",
+   "link": "https://www.newarab.com/news/thousands-flee-fighting-rages-near-sudan-ethiopia-border",
+   "published": "Sun, 27 Dec 2026 16:27:18 +0000",
+   "ts": "2026-12-27T16:27:18+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "f1104c423cff3872",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Ukraine says Russian factory hit with domestic ballistic missile",
+   "link": "https://www.channelnewsasia.com/world/ukraine-hit-russian-factoryy-ballistic-missile-6738451",
+   "published": "Mon, 28 Dec 2026 00:17:52 +0800",
+   "ts": "2026-12-27T16:17:52+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "cb64f930476eaa1b",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports",
+   "published": "Sun, 27 Dec 2026 16:09:40 +0000",
+   "ts": "2026-12-27T16:09:40+00:00",
+   "matched": [
+    "Houthi",
+    "civilian casualties"
+   ],
+   "themes": [
+    "Maritime & chokepoints",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "95fb7b8e61c8455c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli genocide devastates healthcare: Gaza records more than 6,500 miscarriages in nine months",
+   "link": "https://www.middleeasteye.net/news/gaza-records-more-6500-miscarriages-israeli-genocide-devastates-healthcare",
+   "published": "Sun, 27 Dec 2026 15:59:11 +0000",
+   "ts": "2026-12-27T15:59:11+00:00",
+   "matched": [
+    "genocide"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "3567b0c33e044242",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "Six days after Belize Bank disclosed cyberattack, what customers still do not know",
+   "link": "https://www.breakingbelizenews.com/2026/12/27/belize-bank-cyberattack-customer-questions/",
+   "published": "Sun, 27 Dec 2026 15:59:06 +0000",
+   "ts": "2026-12-27T15:59:06+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "200fde1e73934e07",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Iran will continue nuclear activities 'stronger than before'",
+   "link": "https://www.newarab.com/news/iran-will-continue-nuclear-activities-stronger",
+   "published": "Sun, 27 Dec 2026 15:52:42 +0000",
+   "ts": "2026-12-27T15:52:42+00:00",
+   "matched": [
+    "uranium enrichment"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "3e937087efe8c566",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Vodafone says it was hit by cyberattack before Christmas",
+   "link": "https://www.channelnewsasia.com/business/vodafone-says-it-was-hit-cyberattack-christmas-6738431",
+   "published": "Sun, 27 Dec 2026 23:38:30 +0800",
+   "ts": "2026-12-27T15:38:30+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "34d10eba470c4559",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Vodafone says ‘limited information about some customers’ accessed in cyber-attack",
+   "link": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+   "published": "Sun, 27 Dec 2026 15:18:24 GMT",
+   "ts": "2026-12-27T15:18:24+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "23692df799000850",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "Saar: 47th anniversary of Soviet invasion of Afghanistan",
+   "link": "https://www.ariananews.af/saar-47th-anniversary-of-soviet-invasion-of-afghanistan/",
+   "published": "Sun, 27 Dec 2026 15:18:02 +0000",
+   "ts": "2026-12-27T15:18:02+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Afghanistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "4b36a7496700c57c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis hit power station in Jeddah, Saudi Arabia",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia",
+   "published": "Sun, 27 Dec 2026 15:12:21 +0000",
+   "ts": "2026-12-27T15:12:21+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "e5798831dd55214d",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 15:06:02 +0000",
+   "ts": "2026-12-27T15:06:02+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "419523a66f39061f",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian drone attacks on residential buildings in Kremenchuk kill 1, injure 26",
+   "link": "https://kyivindependent.com/russian-drone-attacks-on-residential-buildings-in-kremenchuk-kill-1-injure-26/",
+   "published": "Sun, 27 Dec 2026 15:04:34 GMT",
+   "ts": "2026-12-27T15:04:34+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "f76081ce600d8788",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Coalition: Houthi Militia Attacks Power Transformer at Electricity Transmission Station in Jeddah",
+   "link": "https://english.aawsat.com/node/5357415",
+   "published": "Sun, 27 Dec 2026 14:41:03 +0000",
+   "ts": "2026-12-27T14:41:03+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "9bffa7903578bdf7",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Yemeni Forces Prepare for Ground Offensive to Break Houthi Siege of Taiz",
+   "link": "https://english.aawsat.com/node/5357408",
+   "published": "Sun, 27 Dec 2026 14:28:14 +0000",
+   "ts": "2026-12-27T14:28:14+00:00",
+   "matched": [
+    "siege",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "e7ef156818d108ec",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Israeli airstrikes hit eastern Lebanon, security sources say",
+   "link": "https://www.channelnewsasia.com/world/israeli-airstrikes-hit-eastern-lebanon-security-sources-say-6738206",
+   "published": "Sun, 27 Dec 2026 22:23:56 +0800",
+   "ts": "2026-12-27T14:23:56+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Lebanon"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "f95fe4631671d887",
+   "region": "Australia & NZ",
+   "source": "Guardian Australia",
+   "title": "Truth and accountability: 15 Guardian Australia stories that made a difference in 2026",
+   "link": "https://www.theguardian.com/media/2026/dec/28/truth-and-accountability-15-guardian-australia-stories-that-made-a-difference-in-2026",
+   "published": "Sun, 27 Dec 2026 14:00:56 GMT",
+   "ts": "2026-12-27T14:00:56+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "4a435b914846c81e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Sudan's war reaches Ethiopian border as nearly 5,000 flee Gallabat",
+   "link": "https://www.middleeasteye.net/news/sudans-war-reaches-ethiopian-border-nearly-5000-flee-gallabat",
+   "published": "Sun, 27 Dec 2026 13:05:21 +0000",
+   "ts": "2026-12-27T13:05:21+00:00",
+   "matched": [
+    "civil war",
+    "diplomatic row"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "f5597e453a255af7",
+   "region": "East Asia",
+   "source": "Japan Times",
+   "title": "Houthi attack kills two and injures dozens in Riyadh",
+   "link": "https://www.japantimes.co.jp/news/2026/12/27/world/houthi-riyadh-attack-kills-two/",
+   "published": "Sun, 27 Dec 2026 21:38:00 +0900",
+   "ts": "2026-12-27T12:38:00+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "b7383676209d82ee",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "Police horse stabbed and over 100 arrested in latest riots against new Israeli government",
+   "link": "https://www.thejournal.ie/israel-riots-7269616-Dec2026/",
+   "published": "Sun, 27 Dec 2026 12:33:53 +0000",
+   "ts": "2026-12-27T12:33:53+00:00",
+   "matched": [
+    "government collapse"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "4a0095544ef7f406",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "published": "Sun, 27 Dec 2026 12:01:12 GMT",
+   "ts": "2026-12-27T12:01:12+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "c4454eaa5fbcad90",
+   "region": "Global",
+   "source": "UN News",
+   "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+   "link": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+   "published": "Sun, 27 Dec 2026 12:00:00 +0000",
+   "ts": "2026-12-27T12:00:00+00:00",
+   "matched": [
+    "famine"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "South Sudan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "68cf0675fab84262",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Israeli shelling damages water pumping station in southern Syria",
+   "link": "https://www.newarab.com/news/israeli-shelling-damages-water-pumping-station-southern-syria",
+   "published": "Sun, 27 Dec 2026 11:52:13 +0000",
+   "ts": "2026-12-27T11:52:13+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Israel",
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "b0bdd0073469116e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Will Israel lose its genocide case at the ICJ? Lawyer for Palestine and The Gambia explains",
+   "link": "https://www.middleeasteye.net/video/will-israel-lose-its-genocide-case-icj-lawyer-palestine-and-gambia-explains",
+   "published": "Sun, 27 Dec 2026 11:43:57 +0000",
+   "ts": "2026-12-27T11:43:57+00:00",
+   "matched": [
+    "genocide",
+    "International Court of Justice"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Gambia",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "88446e00d60aaba5",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Saudi Arabia Condemns Terrorist Attack on Military Patrol in Lake Chad Border Region",
+   "link": "https://english.aawsat.com/node/5357343",
+   "published": "Sun, 27 Dec 2026 11:43:53 +0000",
+   "ts": "2026-12-27T11:43:53+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Chad"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "bf65cb9d072cc8a1",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Wave of US military aircraft positioning near Cuba: analysis",
+   "link": "https://www.dawn.com/news/2054149/wave-of-us-military-aircraft-positioning-near-cuba-analysis",
+   "published": "Sun, 27 Dec 2026 16:31:08 +0500",
+   "ts": "2026-12-27T11:31:08+00:00",
+   "matched": [
+    "trade embargo"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "c45a728226ec4d2d",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "link": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 11:11:06 +0000",
+   "ts": "2026-12-27T11:11:06+00:00",
+   "matched": [
+    "internet shutdown"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "aaf583bfbb4e9d76",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut",
+   "link": "https://www.middleeasteye.net/news/israel-kills-hezbollah-chief-staff-bilal-abu-issa-airstrike-near-beirut",
+   "published": "Sun, 27 Dec 2026 10:43:07 +0000",
+   "ts": "2026-12-27T10:43:07+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "6ed60336ccd52bd5",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "China AI cyberattacks hit over 50 payment firms, one company loses millions of yuan in reported breach",
+   "link": "https://www.hindustantimes.com/world-news/us-news/china-ai-cyberattacks-hit-over-50-payment-firms-one-company-loses-millions-of-yuan-in-reported-breach-101798366567529.html",
+   "published": "Sun, 27 Dec 2026 16:05:14 +0530",
+   "ts": "2026-12-27T10:35:14+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "8353536a92324b20",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "How pro-Israel hawks keep inventing a Hezbollah threat in Latin America",
+   "link": "https://www.middleeasteye.net/opinion/how-pro-israel-hawks-keep-inventing-hezbollah-threat-latin-america",
+   "published": "Sun, 27 Dec 2026 10:30:38 +0000",
+   "ts": "2026-12-27T10:30:38+00:00",
+   "matched": [
+    "political assassination",
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Political",
+    "Cyber & information"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "United States",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "becd483b957bb86b",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
+   "link": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+   "published": "Sun, 27 Dec 2026 15:07:11 +0500",
+   "ts": "2026-12-27T10:07:11+00:00",
+   "matched": [
+    "fuel shortage"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
    "id": "331fd5c21e723b27",
    "region": "MENA",
    "source": "Asharq Al-Awsat",
@@ -849,6 +1690,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-27T10:02:55+00:00"
+  },
+  {
+   "id": "3d7ed6cfa618866a",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Gulf states face costly fallout after backing Trump amid Iran war: Report",
+   "link": "https://www.hindustantimes.com/world-news/us-news/gulf-states-face-costly-fallout-after-backing-trump-amid-iran-war-report-101798363556851.html",
+   "published": "Sun, 27 Dec 2026 15:18:52 +0530",
+   "ts": "2026-12-27T09:48:52+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
   },
   {
    "id": "2053201b53f4e8fe",
@@ -1124,6 +1987,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-27T10:02:55+00:00"
+  },
+  {
+   "id": "da0ae0d0e1b0e375",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Electrolux says cyberattack on Australian online stores may impact 18,000 customers",
+   "link": "https://tribune.com.pk/story/2647646/electrolux-says-cyberattack-on-australian-online-stores-may-impact-18000-customers",
+   "published": "Sun, 27 Dec 26 11:14:11 +0500",
+   "ts": "2026-12-27T06:14:11+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Australia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T16:54:30+00:00"
   },
   {
    "id": "7e5118eeebfbcba9",
@@ -22604,884 +23489,6 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "0052e8821f28fc9a",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "‘Transnational terrorism’: DG ISPR details India-Afghanistan nexus behind Reko Diq attack",
-   "link": "https://www.dawn.com/news/2052793/transnational-terrorism-dg-ispr-details-india-afghanistan-nexus-behind-reko-diq-attack",
-   "published": "Mon, 21 Dec 2026 23:19:16 +0500",
-   "ts": "2026-12-21T18:19:16+00:00",
-   "matched": [
-    "terror attack",
-    "suicide bombing"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Afghanistan",
-    "India"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "e31fb3658400b4f1",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Libya's Haftar steps aside for son, WHO chief urges ebola ceasefire [Africanews Today]",
-   "link": "http://www.africanews.com/2026/12/21/libyas-haftar-steps-aside-for-son-who-chief-urges-ebola-ceasefire/",
-   "published": "Mon, 21 Dec 2026 18:01:24 +0000",
-   "ts": "2026-12-21T18:01:24+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Libya"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "a5d5c0973d19b1a7",
-   "region": "Australia & NZ",
-   "source": "ABC News Australia",
-   "title": "No easy fixes as national cabinet confronts cyber attacks",
-   "link": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604",
-   "published": "Mon, 21 Dec 2026 18:00:00 +0000",
-   "ts": "2026-12-21T18:00:00+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "c1d1adb80eb0d609",
-   "region": "Sub-Saharan Africa",
-   "source": "Premium Times",
-   "title": "Press freedom group calls for investigation after Azerbaijani journalist dies in custody",
-   "link": "https://www.premiumtimesng.com/foreign/933951-press-freedom-group-calls-for-investigation-after-azerbaijani-journalist-dies-in-custody.html",
-   "published": "Mon, 21 Dec 2026 17:58:42 +0000",
-   "ts": "2026-12-21T17:58:42+00:00",
-   "matched": [
-    "media censorship"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Azerbaijan"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "4980762629d5003b",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Saudi Arabia pushes ahead with Red Sea tourism drive despite Houthi attacks",
-   "link": "https://www.al-monitor.com/originals/2026/12/saudi-arabia-pushes-ahead-red-sea-tourism-drive-despite-houthi-attacks",
-   "published": "2026-12-21T12:51:00-0500",
-   "ts": "2026-12-21T17:51:00+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [
-    "Red Sea"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "3001494faacbf5d3",
-   "region": "Global",
-   "source": "France 24",
-   "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-   "link": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge",
-   "published": "Mon, 21 Dec 2026 17:50:09 GMT",
-   "ts": "2026-12-21T17:50:09+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "b5132a0dc1287933",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "4 Killed in Iraq Car Fire, Local Media Blame Drone Strike",
-   "link": "https://english.aawsat.com/node/5355360",
-   "published": "Mon, 21 Dec 2026 17:33:38 +0000",
-   "ts": "2026-12-21T17:33:38+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "d2ce3fc87495991c",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "Most Canadian Jews oppose Israel arms embargo, favor targeted settler sanctions - poll",
-   "link": "https://www.jpost.com/diaspora/article-918912",
-   "published": "Mon, 21 Dec 2026 17:30:35 GMT",
-   "ts": "2026-12-21T17:30:35+00:00",
-   "matched": [
-    "sanctions",
-    "trade embargo",
-    "arms embargo"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Canada",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "911d3264ceb5aa7a",
-   "region": "Australia & NZ",
-   "source": "RNZ National",
-   "title": "Rocket Lab flies first missile defence mission under launch contract with US Space Force",
-   "link": "https://www.rnz.co.nz/news/business/3308350/rocket-lab-flies-first-missile-defence-mission-under-launch-contract-with-us-space-force",
-   "published": "Tue, 22 Dec 2026 06:07:57 +1300",
-   "ts": "2026-12-21T17:07:57+00:00",
-   "matched": [
-    "missile defence"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "ff248a422568575e",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "IKEA data breach exposes customer information after third-party vendor hack",
-   "link": "https://www.hindustantimes.com/world-news/us-news/ikea-data-breach-exposes-customer-information-after-third-party-vendor-hack-101797868793588.html",
-   "published": "Mon, 21 Dec 2026 22:24:42 +0530",
-   "ts": "2026-12-21T16:54:42+00:00",
-   "matched": [
-    "data breach"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "b37faaa0025c6b97",
-   "region": "Europe",
-   "source": "Politico Europe",
-   "title": "Belgium puts US fighter jet purchase on ice after government collapse",
-   "link": "https://www.politico.eu/article/belgium-puts-us-fighter-jet-purchase-on-ice-after-government-collapse/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "published": "Mon, 21 Dec 2026 16:46:36 +0000",
-   "ts": "2026-12-21T16:46:36+00:00",
-   "matched": [
-    "government collapse"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Belgium"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "43233935683be2d7",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Eisenkot: We will not allow Iran to have nuclear weapon",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-we-will-not-allow-iran-have-nuclear-weapon",
-   "published": "Mon, 21 Dec 2026 16:39:46 +0000",
-   "ts": "2026-12-21T16:39:46+00:00",
-   "matched": [
-    "nuclear warhead"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "2376dfa365ff305a",
-   "region": "Sub-Saharan Africa",
-   "source": "Premium Times",
-   "title": "Gunmen kill soldier in Abia",
-   "link": "https://www.premiumtimesng.com/news/top-news/933939-gunmen-kill-soldier-in-abia.html",
-   "published": "Mon, 21 Dec 2026 16:25:55 +0000",
-   "ts": "2026-12-21T16:25:55+00:00",
-   "matched": [
-    "gunmen"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Nigeria"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "f35bb95c93269ca5",
-   "region": "South Asia",
-   "source": "Express Tribune",
-   "title": "Reko Diq faces issues post terror attack",
-   "link": "https://tribune.com.pk/story/2646742/barrick-declares-force-majeure-on-reko-diq",
-   "published": "Mon, 21 Dec 26 21:18:51 +0500",
-   "ts": "2026-12-21T16:18:51+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T07:54:21+00:00"
-  },
-  {
-   "id": "254df9e65128396d",
-   "region": "Maritime",
-   "source": "gCaptain",
-   "title": "Three More Ships Attacked as Gulf Shipping Security Crisis Deepens",
-   "link": "https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/",
-   "published": "Mon, 21 Dec 2026 16:18:40 +0000",
-   "ts": "2026-12-21T16:18:40+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Oman"
-   ],
-   "seas": [
-    "Strait of Hormuz",
-    "Gulf of Oman"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "78c5b1af515894e8",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "Spain's traffic authority says services hit by cyberattack",
-   "link": "https://www.channelnewsasia.com/business/spains-traffic-authority-says-services-hit-cyberattack-6730286",
-   "published": "Tue, 22 Dec 2026 00:13:32 +0800",
-   "ts": "2026-12-21T16:13:32+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Spain"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "6fdad87c7bdc7a3a",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Bahrain Strongly Condemns Continued Houthi Terrorist Attacks on Saudi Arabia, Targeting of Jazan Port Pier",
-   "link": "https://english.aawsat.com/node/5355318",
-   "published": "Mon, 21 Dec 2026 16:09:37 +0000",
-   "ts": "2026-12-21T16:09:37+00:00",
-   "matched": [
-    "terror attack",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Saudi Arabia",
-    "Bahrain",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "ebad44a43c73c95d",
-   "region": "Central America",
-   "source": "Breaking Belize News",
-   "title": "International News: US pressure on Cuba intensifies as economic crisis deepens",
-   "link": "https://www.breakingbelizenews.com/2026/12/21/international-news-us-pressure-on-cuba-intensifies-as-economic-crisis-deepens/",
-   "published": "Mon, 21 Dec 2026 16:05:51 +0000",
-   "ts": "2026-12-21T16:05:51+00:00",
-   "matched": [
-    "economic sanctions",
-    "humanitarian crisis"
-   ],
-   "themes": [
-    "Trade, energy & supply chain",
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Cuba"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "b3a4329181fec83b",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Tom Tugendhat's UAE ties face scrutiny after Nusseibeh endorsement",
-   "link": "https://www.middleeasteye.net/news/tom-tugendhats-uae-ties-face-scrutiny-after-nusseibeh-endorsement",
-   "published": "Mon, 21 Dec 2026 15:56:27 +0000",
-   "ts": "2026-12-21T15:56:27+00:00",
-   "matched": [
-    "war crimes"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United Arab Emirates"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "93e5c0ea80e50505",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/sudan-drone-attack-kills-more-than-40-civilians-says-msf?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 15:48:12 +0000",
-   "ts": "2026-12-21T15:48:12+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "00a797fe4115e4db",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Israel elections: Netanyahu's defeat was no rejection of the Gaza genocide",
-   "link": "https://www.middleeasteye.net/opinion/israel-elections-netanyahu-bloc-votes-palestinian-citizens-eisenkot-genocide",
-   "published": "Mon, 21 Dec 2026 15:48:04 +0000",
-   "ts": "2026-12-21T15:48:04+00:00",
-   "matched": [
-    "genocide"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "f3693d8c888c3015",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Portuguese party calls for Israeli firm to be excluded from rail network bid over settlement links",
-   "link": "https://www.middleeasteye.net/news/portuguese-party-calls-israeli-firm-be-excluded-rail-network-bid-over-settlement-links",
-   "published": "Mon, 21 Dec 2026 15:23:31 +0000",
-   "ts": "2026-12-21T15:23:31+00:00",
-   "matched": [
-    "International Court of Justice"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [
-    "Portugal",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "1ae640ed70db9b57",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Senate sounds alarm over brain drain as 1.87m professionals leave country in three years",
-   "link": "https://www.dawn.com/news/2052816/senate-sounds-alarm-over-brain-drain-as-187m-professionals-leave-country-in-three-years",
-   "published": "Mon, 21 Dec 2026 20:13:20 +0500",
-   "ts": "2026-12-21T15:13:20+00:00",
-   "matched": [
-    "capital flight"
-   ],
-   "themes": [
-    "Economic"
-   ],
-   "high": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "dcdb31cbee7f2a87",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "Trump seeks sanctions against BBC in $10 billion defamation battle as legal war escalates",
-   "link": "https://www.hindustantimes.com/world-news/us-news/trump-seeks-sanctions-against-bbc-in-10-billion-defamation-battle-as-legal-war-escalates-101797864359006.html",
-   "published": "Mon, 21 Dec 2026 20:40:05 +0530",
-   "ts": "2026-12-21T15:10:05+00:00",
-   "matched": [
-    "sanctions"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "b4ef628bb0132e5f",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Bullet holes and fear haunt Milwaukee mosque after deadly attack",
-   "link": "https://www.middleeasteye.net/news/milwaukee-mosque-attendance-numbers-fall-after-deadly-attack",
-   "published": "Mon, 21 Dec 2026 15:00:28 +0000",
-   "ts": "2026-12-21T15:00:28+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "552a97f6191cf980",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
-   "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
-   "published": "Mon, 21 Dec 2026 14:35:27 +0000",
-   "ts": "2026-12-21T14:35:27+00:00",
-   "matched": [
-    "data breach"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Hong Kong"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "05b607401a5507e9",
-   "region": "Europe",
-   "source": "Kyiv Independent",
-   "title": "Investigation: How Czech machine tools used by Russian arms makers kept flowing after EU ban",
-   "link": "https://kyivindependent.com/investigation-how-czech-machine-tools-used-by-russian-arms-makers-kept-flowing-after-eu-ban/",
-   "published": "Mon, 21 Dec 2026 14:34:44 GMT",
-   "ts": "2026-12-21T14:34:44+00:00",
-   "matched": [
-    "export ban"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Czech Republic"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "65ff4e3f40fc77a6",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Taiz Authorities Accuse Houthis of Summary Executions of Prisoners and Civilians",
-   "link": "https://english.aawsat.com/node/5355260",
-   "published": "Mon, 21 Dec 2026 14:21:15 +0000",
-   "ts": "2026-12-21T14:21:15+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "dbe94bac70eed953",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Why Saudi Arabia’s Jazan port, key maritime hub, is in Houthis’ crosshairs",
-   "link": "https://www.al-monitor.com/originals/2026/12/why-saudi-arabias-jazan-port-key-maritime-hub-houthis-crosshairs",
-   "published": "2026-12-21T09:06:53-0500",
-   "ts": "2026-12-21T14:06:53+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "a0d53ce5b583d09e",
-   "region": "Australia & NZ",
-   "source": "Guardian Australia",
-   "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
-   "link": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
-   "published": "Mon, 21 Dec 2026 14:00:38 GMT",
-   "ts": "2026-12-21T14:00:38+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Australia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "eea5855d815f5a4d",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Iranian teen becomes symbol of defiance after pitch invasion",
-   "link": "https://www.france24.com/en/iranian-teen-becomes-symbol-of-defiance-after-pitch-invasion",
-   "published": "Mon, 21 Dec 2026 13:31:00 GMT",
-   "ts": "2026-12-21T13:31:00+00:00",
-   "matched": [
-    "invasion"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "91df8f8903a6ea00",
-   "region": "South Asia",
-   "source": "Express Tribune",
-   "title": "Portugal’s largest bank suspends online services after cyberattack",
-   "link": "https://tribune.com.pk/story/2646717/portugals-largest-bank-suspends-online-services-after-cyberattack",
-   "published": "Mon, 21 Dec 26 17:51:36 +0500",
-   "ts": "2026-12-21T12:51:36+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Portugal"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "40772ee9263efb86",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Christmas Day truce set for Ukraine war but will both sides play ball?",
-   "link": "https://www.scmp.com/opinion/world-opinion/article/3378674/christmas-day-truce-set-ukraine-war-will-both-sides-play-ball",
-   "published": "Mon, 21 Dec 2026 12:30:08 +0000",
-   "ts": "2026-12-21T12:30:08+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "4040c239c928a613",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "UKMTO says tanker struck by projectile north of Oman's Sohar",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-struck-projectile-north-omans-sohar",
-   "published": "Mon, 21 Dec 2026 12:17:05 +0000",
-   "ts": "2026-12-21T12:17:05+00:00",
-   "matched": [
-    "UKMTO"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Oman"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "cfcc46b98116c407",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "link": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 12:12:28 +0000",
-   "ts": "2026-12-21T12:12:28+00:00",
-   "matched": [
-    "nuclear test"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "countries": [
-    "North Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "b6e94ba97be2810d",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "French FM enters Gaza, calls on Israel to lift blockade",
-   "link": "https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 12:12:28 +0000",
-   "ts": "2026-12-21T12:12:28+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "France",
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "a2c9c60b553e8540",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Israel denies Gaza blockade breached after French foreign minister visits crossing",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-denies-gaza-blockade-breached-after-french-foreign-minister",
-   "published": "Mon, 21 Dec 2026 12:09:00 +0000",
-   "ts": "2026-12-21T12:09:00+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "France",
-    "Israel",
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "660237eb83f7a5ec",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Anti-Arab violence surges in Israel as Netanyahu-led mobs target Palestinian workers",
-   "link": "https://www.middleeasteye.net/news/anti-arab-violence-hits-israel-netanyahu-led-mobs-target-palestinian-workers",
-   "published": "Mon, 21 Dec 2026 12:05:08 +0000",
-   "ts": "2026-12-21T12:05:08+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Palestine",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "73906b938b0db2ef",
-   "region": "Global",
-   "source": "UN News",
-   "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
-   "link": "https://news.un.org/feed/view/en/story/2026/12/1169038",
-   "published": "Mon, 21 Dec 2026 12:00:00 +0000",
-   "ts": "2026-12-21T12:00:00+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
   }
  ]
 }
