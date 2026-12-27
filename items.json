@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T16:54:30+00:00",
+  "updated": "2026-12-27T21:22:26+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -552,7 +552,8 @@
    },
    "Breaking Belize News": {
     "region": "Central America",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Newsroom Panama": {
     "region": "Central America",
@@ -571,7 +572,7 @@
    "Stabroek News": {
     "region": "Caribbean",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "not a valid feed (blocked or moved?)"
    },
    "Barbados Today": {
     "region": "Caribbean",
@@ -804,6 +805,689 @@
  },
  "items": [
   {
+   "id": "c971b67b5b88eafe",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "US asked Iran for direct talks, says senior Iranian official",
+   "link": "https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official",
+   "published": "2026-12-27T15:46:26-0500",
+   "ts": "2026-12-27T20:46:26+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "c12fe24472cdee82",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Sudan declares Ethiopia an ‘aggressor state’ over alleged cross-border attacks",
+   "link": "https://www.euronews.com/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-cross-border-attacks",
+   "published": "Sun, 27 Dec 2026 21:38:54 +0100",
+   "ts": "2026-12-27T20:38:54+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "b3ad53ea0d0900a7",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "link": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "published": "Sun, 27 Dec 2026 20:37:26 +0000",
+   "ts": "2026-12-27T20:37:26+00:00",
+   "matched": [
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "cb96ca837cf3248c",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "link": "https://www.myjoyonline.com/funeral-held-for-hezbollah-commander-killed-in-israeli-strike/",
+   "published": "Sun, 27 Dec 2026 19:56:14 +0000",
+   "ts": "2026-12-27T19:56:14+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "d373cfd6618d1a79",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+   "link": "https://www.channelnewsasia.com/world/russia-drone-strike-ukraine-kyiv-kill-6738586",
+   "published": "Mon, 28 Dec 2026 03:54:30 +0800",
+   "ts": "2026-12-27T19:54:30+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "03aabfa00703859d",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis say 18 killed in strike on Taiz, Yemen government denies blame",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-18-killed-strike-taiz-yemen-government-denies-blame",
+   "published": "Sun, 27 Dec 2026 19:41:22 +0000",
+   "ts": "2026-12-27T19:41:22+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "2cf5927b6a4f2af0",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Eisenkot vows a 'firm hand' after violent anti-government protests, and other Middle East news",
+   "link": "https://www.pbs.org/newshour/world/eisenkot-vows-a-firm-hand-after-violent-anti-government-protests-and-other-middle-east-news",
+   "published": "Sun, 27 Dec 2026 14:29:30 -0500",
+   "ts": "2026-12-27T19:29:30+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "6de62e380858175e",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Russian drone strikes on Ukraine's Kyiv kill one, three dead in other regions",
+   "link": "https://www.hindustantimes.com/world-news/us-news/russian-drone-strikes-on-ukraine-s-kyiv-kill-one-three-dead-in-other-regions-101798399720658.html",
+   "published": "Mon, 28 Dec 2026 00:58:40 +0530",
+   "ts": "2026-12-27T19:28:40+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "20baf4450d98ad73",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+   "link": "https://www.channelnewsasia.com/world/houthi-kill-strike-yemen-taiz-6738556",
+   "published": "Mon, 28 Dec 2026 03:08:46 +0800",
+   "ts": "2026-12-27T19:08:46+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "61d438bb3990d8c8",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Houthis launch 14 ballistic missiles, drones towards Taiz city, report says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-launch-14-ballistic-missiles-drones-towards-taiz-city-report",
+   "published": "Sun, 27 Dec 2026 19:04:09 +0000",
+   "ts": "2026-12-27T19:04:09+00:00",
+   "matched": [
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "486922ddd6e1277f",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Unravelling the demerit points scam promoted by a non-existent British lawyer",
+   "link": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+   "published": "Sun, 27 Dec 2026 18:52:41 +0000",
+   "ts": "2026-12-27T18:52:41+00:00",
+   "matched": [
+    "deepfake propaganda"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "e8d748be752ce1cd",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+   "link": "https://www.newarab.com/news/houthis-say-18-killed-strike-taiz-yemen-govt-denies-blame",
+   "published": "Sun, 27 Dec 2026 18:48:59 +0000",
+   "ts": "2026-12-27T18:48:59+00:00",
+   "matched": [
+    "ballistic missile",
+    "Houthi"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "4925e2977e793001",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Houthi Supply Chain Skirts Customs Controls in Djibouti",
+   "link": "https://maritime-executive.com/article/houthi-supply-chain-skirts-customs-controls-in-djibouti",
+   "published": "2026-12-27T13:43:00-05:00",
+   "ts": "2026-12-27T18:43:00+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Djibouti",
+    "Yemen"
+   ],
+   "seas": [
+    "Gulf of Aden"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "5c6236ad0c4921d9",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Houthis say 18 killed in strike on Taiz, Yemen govt denies blame",
+   "link": "https://www.hindustantimes.com/world-news/houthis-say-18-killed-in-strike-on-taiz-yemen-govt-denies-blame-101798396559176.html",
+   "published": "Mon, 28 Dec 2026 00:05:58 +0530",
+   "ts": "2026-12-27T18:35:58+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "5dfdea3c7a8140ab",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Venezuelan Families Hold Vigil for Prisoners",
+   "link": "https://www.riotimesonline.com/venezuela-families-yare-prisons-vigil-political-prisoners/",
+   "published": "Sun, 27 Dec 2026 18:21:34 +0000",
+   "ts": "2026-12-27T18:21:34+00:00",
+   "matched": [
+    "political prisoners"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Venezuela"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "60043347e2676afe",
+   "region": "Maritime",
+   "source": "gCaptain",
+   "title": "Saudi-Led Coalition Targets Four More Ships Accused of Supplying Houthis",
+   "link": "https://gcaptain.com/saudi-led-coalition-targets-four-more-ships-accused-of-supplying-houthis/",
+   "published": "Sun, 27 Dec 2026 18:21:24 +0000",
+   "ts": "2026-12-27T18:21:24+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [
+    "Red Sea"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "a9d160bfcb3088cd",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+   "link": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+   "published": "Sun, 27 Dec 2026 18:18:58 GMT",
+   "ts": "2026-12-27T18:18:58+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Lebanon",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "8800218770b0de7c",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Drone strike hits Iranian Kurdish opposition group camp in Iraq, sources say",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/explosive-laden-drone-hits-iranian-kurdish-opposition-group-camp-iraq",
+   "published": "Sun, 27 Dec 2026 18:16:58 +0000",
+   "ts": "2026-12-27T18:16:58+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "bf07e84dd695cb2c",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Senegal Builders Await State Debt Payments",
+   "link": "https://www.riotimesonline.com/senegal-imf-deal-builders-arrears-youth-jobs/",
+   "published": "Sun, 27 Dec 2026 18:14:25 +0000",
+   "ts": "2026-12-27T18:14:25+00:00",
+   "matched": [
+    "IMF bailout"
+   ],
+   "themes": [
+    "Economic"
+   ],
+   "high": false,
+   "countries": [
+    "Senegal"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "55143035bcd8acbf",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "VodafoneThree hit by cyberattack as UK faces record year for security breaches",
+   "link": "https://www.euronews.com/2026/12/27/vodafonethree-hit-by-cyberattack-as-uk-faces-record-year-for-security-breaches",
+   "published": "Sun, 27 Dec 2026 19:01:49 +0100",
+   "ts": "2026-12-27T18:01:49+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "0e232e806192f31b",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
+   "link": "https://www.jpost.com/middle-east/article-919519",
+   "published": "Sun, 27 Dec 2026 17:57:52 GMT",
+   "ts": "2026-12-27T17:57:52+00:00",
+   "matched": [
+    "sectarian violence"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Lebanon",
+    "Syria"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "b4c1751a700c6b86",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Sheikh Hasina's bid to return on Monday puts Bangladesh on edge, Dhaka renews extradition request",
+   "link": "https://www.hindustantimes.com/world-news/sheikh-hasinas-bid-to-return-on-monday-puts-bangladesh-on-edge-dhaka-renews-extradition-request-101798392971577.html",
+   "published": "Sun, 27 Dec 2026 23:24:26 +0530",
+   "ts": "2026-12-27T17:54:26+00:00",
+   "matched": [
+    "extradition"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Bangladesh"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "6e630b34d3ad313a",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+   "link": "https://www.thehindu.com/news/international/russian-attacks-kill-10-in-ukraine-as-european-nations-report-drone-crashes-and-incursions/article71861804.ece",
+   "published": "Sun, 27 Dec 2026 23:21:39 +0530",
+   "ts": "2026-12-27T17:51:39+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "939376109dbc8957",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian daytime drone strikes on Kyiv kill 1, injure 8, including child, as city braces for mass attack",
+   "link": "https://kyivindependent.com/russian-daytime-drone-strikes-on-kyiv-kill-1-injure-4-including-child-as-city-braces-for-mass-attack/",
+   "published": "Sun, 27 Dec 2026 17:51:16 GMT",
+   "ts": "2026-12-27T17:51:16+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "177b3d990d88a53e",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Abdul El-Sayed slams Trump's possible Cuba invasion",
+   "link": "https://www.newarab.com/news/abdul-el-sayed-slams-trumps-possible-cuba-invasion",
+   "published": "Sun, 27 Dec 2026 17:43:50 +0000",
+   "ts": "2026-12-27T17:43:50+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "aa4b6395d27654ef",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "Vodafone customers in Ireland not impacted by cyberattack on its UK business",
+   "link": "https://www.thejournal.ie/vodafone-cyber-attack-ireland-7269778-Dec2026/",
+   "published": "Sun, 27 Dec 2026 17:39:22 +0000",
+   "ts": "2026-12-27T17:39:22+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Ireland",
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "416cc99284d328d0",
+   "region": "Global",
+   "source": "DW",
+   "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+   "link": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-xml-mrss",
+   "published": "Sun, 27 Dec 2026 17:38:00 GMT",
+   "ts": "2026-12-27T17:38:00+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "56226b9717954c1f",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli air strike kills one Palestinian in Gaza",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-air-strike-kills-one-palestinian-gaza",
+   "published": "Sun, 27 Dec 2026 17:28:16 +0000",
+   "ts": "2026-12-27T17:28:16+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "52ec848bb3075d2f",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "UK mobile giant Vodafone says its digital business was hit by a cyberattack",
+   "link": "https://www.scmp.com/news/world/europe/article/3379466/uk-mobile-giant-vodafone-says-its-digital-business-was-hit-cyberattack",
+   "published": "Sun, 27 Dec 2026 17:10:11 +0000",
+   "ts": "2026-12-27T17:10:11+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
+   "id": "e33e9bc9ea41b664",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "UK’s Vodafone Says Digital Business Hit by Cyberattack",
+   "link": "https://english.aawsat.com/node/5357454",
+   "published": "Sun, 27 Dec 2026 17:02:24 +0000",
+   "ts": "2026-12-27T17:02:24+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
    "id": "34567c44ab227cd2",
    "region": "MENA",
    "source": "Al-Monitor",
@@ -985,6 +1669,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "f376562388b07576",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Sudan declares Ethiopia 'aggressor' as thousands flee fighting",
+   "link": "https://www.newarab.com/news/sudan-declares-ethiopia-aggressor-thousands-flee-fighting",
+   "published": "Sun, 27 Dec 2026 16:27:18 +0000",
+   "ts": "2026-12-27T16:27:18+00:00",
+   "matched": [
+    "civil war"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
   },
   {
    "id": "f1104c423cff3872",
@@ -1462,6 +2169,26 @@
    "fetched_at": "2026-12-27T16:54:30+00:00"
   },
   {
+   "id": "94f71414979449b5",
+   "region": "South Asia",
+   "source": "Express Tribune",
+   "title": "Vodafone data breach reportedly affects nearly 25,000 customers",
+   "link": "https://tribune.com.pk/story/2647676/vodafone-data-breach-reportedly-affects-nearly-25000-customers",
+   "published": "Sun, 27 Dec 26 16:49:06 +0500",
+   "ts": "2026-12-27T11:49:06+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
    "id": "b0bdd0073469116e",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -1553,6 +2280,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-27T16:54:30+00:00"
+  },
+  {
+   "id": "117e2643d056446f",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "47th Anniversary of Soviet Invasion Marked in Kabul - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HNG1FV0xHcHhrdHJTeEFFZjZGNGFtNi1JYW40R3VmSlZybjN2V0xrSW90bWZlSkRDTnNqQnloMzR5SXdZOUoyaHRNakFiNC1M?oc=5",
+   "published": "Sun, 27 Dec 2026 10:48:12 GMT",
+   "ts": "2026-12-27T10:48:12+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Afghanistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
   },
   {
    "id": "aaf583bfbb4e9d76",
@@ -15150,6 +15899,28 @@
    "fetched_at": "2026-12-25T08:53:20+00:00"
   },
   {
+   "id": "bed3540a75622e1e",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "Airstrike Victims Accuse Pakistan of Deliberately Targeting Civilians - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBacl93RE9yRTk3TzNEc3Q5LS1ZU3BDRFdIcnFIV0FTTkJ3MTV0Q09ITk0xeW9xUVFKME0tWE9QVWlKbWlfN2Qyckg1RlJoWjhZb2RYM1pB?oc=5",
+   "published": "Wed, 23 Dec 2026 12:51:11 GMT",
+   "ts": "2026-12-23T12:51:11+00:00",
+   "matched": [
+    "airstrike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-27T21:22:26+00:00"
+  },
+  {
    "id": "fba22be1947235f3",
    "region": "MENA",
    "source": "Al-Monitor",
@@ -22703,791 +23474,6 @@
    ],
    "seas": [],
    "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "27db375567ff7a1c",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "US lawmakers pass chip export restrictions aimed at China",
-   "link": "https://www.channelnewsasia.com/world/us-china-chip-export-restrictions-lawmakers-6730781",
-   "published": "Tue, 22 Dec 2026 06:32:00 +0800",
-   "ts": "2026-12-21T22:32:00+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "180d0581a2530dc7",
-   "region": "Central America",
-   "source": "Breaking Belize News",
-   "title": "International News: Cartels targeting social media influencers in Mexico as online fame becomes tool for criminal groups",
-   "link": "https://www.breakingbelizenews.com/2026/12/21/international-news-cartels-targeting-social-media-influencers-in-mexico-as-online-fame-becomes-tool-for-criminal-groups/",
-   "published": "Mon, 21 Dec 2026 22:25:49 +0000",
-   "ts": "2026-12-21T22:25:49+00:00",
-   "matched": [
-    "political assassination"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": true,
-   "countries": [
-    "Mexico"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "d0c560703433dacf",
-   "region": "Sub-Saharan Africa",
-   "source": "MyJoyOnline",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.myjoyonline.com/us-congress-passes-ai-chip-export-restrictions-in-wake-of-nvidia-scandal/",
-   "published": "Mon, 21 Dec 2026 22:25:07 +0000",
-   "ts": "2026-12-21T22:25:07+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "6698ea77447cc31d",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Two tankers explode in Hormuz, Iran says",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-tankers-explode-hormuz-iran-says",
-   "published": "Mon, 21 Dec 2026 22:24:55 +0000",
-   "ts": "2026-12-21T22:24:55+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "d269e9dd78a8db9c",
-   "region": "Australia & NZ",
-   "source": "ABC News Australia",
-   "title": "The sand pile central to ending China's rare earths monopoly",
-   "link": "https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768",
-   "published": "Mon, 21 Dec 2026 21:59:37 +0000",
-   "ts": "2026-12-21T21:59:37+00:00",
-   "matched": [
-    "rare earths"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "c531549848aba61f",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "Houthi Strike Kills One Worker at Saudi Port of Jazan",
-   "link": "https://maritime-executive.com/article/houthi-strike-kills-one-worker-at-saudi-port-of-jazan",
-   "published": "2026-12-21T16:43:00-05:00",
-   "ts": "2026-12-21T21:43:00+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "41638fe7c095c2cc",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Famine threatens South Sudan as millions face worsening hunger",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 21:41:29 +0000",
-   "ts": "2026-12-21T21:41:29+00:00",
-   "matched": [
-    "famine"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "South Sudan"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "9938d4139f5ab5c6",
-   "region": "Maritime",
-   "source": "MarineLink",
-   "title": "NATO Allies Deploy Anti-Drone Equipment to Romania Amidst Black Sea Attacks",
-   "link": "https://www.marinelink.com/news/nato-allies-deploy-antidrone-equipment-545257",
-   "published": "Mon, 21 Dec 2026 21:40:53 Z",
-   "ts": "2026-12-21T21:40:53+00:00",
-   "matched": [
-    "drone strike",
-    "Black Sea shipping"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Romania"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "f9bd297580ec6254",
-   "region": "Global",
-   "source": "DW",
-   "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
-   "link": "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Mon, 21 Dec 2026 21:39:00 GMT",
-   "ts": "2026-12-21T21:39:00+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "5cbf19de1ee884c1",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 21:37:11 +0000",
-   "ts": "2026-12-21T21:37:11+00:00",
-   "matched": [
-    "political prisoners"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Venezuela"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "0d8ae6a32798c359",
-   "region": "Central America",
-   "source": "Breaking Belize News",
-   "title": "International News: Pope Leo welcomes Ukraine Christmas truce and Cuba’s release of 709 prisoners",
-   "link": "https://www.breakingbelizenews.com/2026/12/21/international-news-pope-leo-welcomes-ukraine-christmas-truce-and-cubas-release-of-709-prisoners/",
-   "published": "Mon, 21 Dec 2026 21:29:16 +0000",
-   "ts": "2026-12-21T21:29:16+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine",
-    "Cuba"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "08560a5021f4defd",
-   "region": "Southeast Asia",
-   "source": "Bangkok Post",
-   "title": "Hotels call for state help with cyber-threats",
-   "link": "https://www.bangkokpost.com/business/general/3376579/hotels-call-for-state-help-with-cyberthreats",
-   "published": "Tue, 22 Dec 2026 04:26:00 +0700",
-   "ts": "2026-12-21T21:26:00+00:00",
-   "matched": [
-    "ransomware attack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "7dda6c5c628489d4",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
-   "link": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece",
-   "published": "Tue, 22 Dec 2026 02:45:39 +0530",
-   "ts": "2026-12-21T21:15:39+00:00",
-   "matched": [
-    "water-sharing dispute"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "a3460eff3a62d3ca",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Four people killed in drone attack on Iraq highway",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 21:05:29 +0000",
-   "ts": "2026-12-21T21:05:29+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "10b920fd756190b4",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
-   "link": "https://www.middleeasteye.net/news/least-three-iranian-officials-killed-iraq-drone-strike-baghdad-slams-flagrant-violation",
-   "published": "Mon, 21 Dec 2026 21:00:59 +0000",
-   "ts": "2026-12-21T21:00:59+00:00",
-   "matched": [
-    "drone strike",
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iran",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "94e83eb8fafbe831",
-   "region": "Global",
-   "source": "DW",
-   "title": "UN food agency scales up efforts to prevent famine in South Sudan",
-   "link": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Mon, 21 Dec 2026 20:46:00 GMT",
-   "ts": "2026-12-21T20:46:00+00:00",
-   "matched": [
-    "famine"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "South Sudan"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "764763784125a85c",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-weapons-network-runs-through-djibouti-red-sea-country-us-naval",
-   "published": "Mon, 21 Dec 2026 20:39:38 +0000",
-   "ts": "2026-12-21T20:39:38+00:00",
-   "matched": [
-    "Houthi",
-    "Bab el-Mandeb"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Djibouti",
-    "Yemen"
-   ],
-   "seas": [
-    "Gulf of Aden",
-    "Red Sea"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "b4c083b92fcc6769",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike",
-   "link": "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
-   "published": "2026-12-21T15:30:37-0500",
-   "ts": "2026-12-21T20:30:37+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Iran",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "2ed32aba41dd0096",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-   "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-   "published": "Mon, 21 Dec 2026 20:27:31 +0000",
-   "ts": "2026-12-21T20:27:31+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Spain"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "6d5ac81b5be6dfcf",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "Pakistan says investigation links India and Afghanistan to mining camp attack that killed 8 hostages",
-   "link": "https://www.pbs.org/newshour/world/pakistan-says-investigation-links-india-and-afghanistan-to-mining-camp-attack-that-killed-8-hostages",
-   "published": "Mon, 21 Dec 2026 15:21:59 -0500",
-   "ts": "2026-12-21T20:21:59+00:00",
-   "matched": [
-    "hostage"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Afghanistan",
-    "Pakistan",
-    "India"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "300ec82eba3b90ac",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Sudan’s community kitchens struggle to survive as war and soaring food prices deepen hunger crisis",
-   "link": "http://www.africanews.com/2026/12/21/sudans-community-kitchens-struggle-to-survive-as-war-and-soaring-food-prices-deepen-hunger/",
-   "published": "Mon, 21 Dec 2026 20:17:09 +0000",
-   "ts": "2026-12-21T20:17:09+00:00",
-   "matched": [
-    "food price spike"
-   ],
-   "themes": [
-    "Economic"
-   ],
-   "high": false,
-   "countries": [
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "8c42678b84aaf263",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
-   "link": "https://www.hindustantimes.com/world-news/us-news/kataeb-hezbollah-commander-3-iranians-killed-in-iraq-drone-strike-sources-101797884054687.html",
-   "published": "Tue, 22 Dec 2026 01:44:14 +0530",
-   "ts": "2026-12-21T20:14:14+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Iran",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "c7a64f5394e21ed3",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Hamas calls on mediators to act as ceasefire violations increase under Eisenkot",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-calls-mediators-act-ceasefire-violations-increase-under-eisenkot",
-   "published": "Mon, 21 Dec 2026 20:09:30 +0000",
-   "ts": "2026-12-21T20:09:30+00:00",
-   "matched": [
-    "ceasefire violation"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "94df0ada7b7db274",
-   "region": "Europe",
-   "source": "Kyiv Independent",
-   "title": "Zelensky approves new long-range strikes against Russia",
-   "link": "https://kyivindependent.com/zelensky-approves-new-long-range-strikes-against-russia/",
-   "published": "Mon, 21 Dec 2026 19:43:47 GMT",
-   "ts": "2026-12-21T19:43:47+00:00",
-   "matched": [
-    "missile test",
-    "ballistic missile"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "countries": [
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "dfbdc11e88c83cf4",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Court sees evidence of Greek spyware deal in phone-hack scandal",
-   "link": "https://www.al-monitor.com/originals/2026/12/court-sees-evidence-greek-spyware-deal-phone-hack-scandal",
-   "published": "2026-12-21T14:30:27-0500",
-   "ts": "2026-12-21T19:30:27+00:00",
-   "matched": [
-    "spyware"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Greece"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "062bc5cb251712fc",
-   "region": "Caribbean",
-   "source": "Havana Times",
-   "title": "Amnesty’s Budour Hassan on Genocide in Gaza",
-   "link": "https://havanatimes.org/interviews/amnestys-budour-hassan-on-genocide-in-gaza/",
-   "published": "Mon, 21 Dec 2026 19:14:01 +0000",
-   "ts": "2026-12-21T19:14:01+00:00",
-   "matched": [
-    "genocide"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": true,
-   "countries": [
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "2078cc66a964fb09",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "Home Ministry bars foreigners/OCIs from taking part in anti-government protests",
-   "link": "https://www.thehindu.com/news/national/home-ministry-bars-foreignersocis-from-taking-part-in-anti-government-protests/article71842785.ece",
-   "published": "Tue, 22 Dec 2026 00:31:54 +0530",
-   "ts": "2026-12-21T19:01:54+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "f65c34e2d94dd1bd",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
-   "link": "https://www.middleeasteye.net/news/houthis-weapons-network-runs-through-djibouti-red-sea-country-us-naval-base-report",
-   "published": "Mon, 21 Dec 2026 18:59:25 +0000",
-   "ts": "2026-12-21T18:59:25+00:00",
-   "matched": [
-    "power struggle",
-    "drone strike",
-    "Houthi",
-    "Bab el-Mandeb"
-   ],
-   "themes": [
-    "Political",
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "United States",
-    "Djibouti",
-    "Yemen"
-   ],
-   "seas": [
-    "Gulf of Aden",
-    "Red Sea"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "263d505f91d4d24a",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Togo opposition calls nationwide protests over Bolloré corruption case",
-   "link": "http://www.africanews.com/2026/12/21/togo-opposition-calls-nationwide-protests-over-bollore-corruption-case/",
-   "published": "Mon, 21 Dec 2026 18:56:47 +0000",
-   "ts": "2026-12-21T18:56:47+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Togo"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-22T01:18:17+00:00"
-  },
-  {
-   "id": "43873424a7e3b649",
-   "region": "Analysis",
-   "source": "International Crisis Group",
-   "title": "Yemen at War: The Houthis Tighten Their Siege on Taiz",
-   "link": "https://www.crisisgroup.org/cmt/middle-east-north-africa/yemen-saudi-arabia/yemen-war-houthis-tighten-their-siege-taiz",
-   "published": "Friday, December 18, 2026 - 17:08",
-   "ts": "2026-12-21T18:50:34+00:00",
-   "matched": [
-    "siege",
-    "Houthi",
-    "humanitarian corridor"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints",
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "d0c74cba35d98367",
-   "region": "Analysis",
-   "source": "International Crisis Group",
-   "title": "After the Quad: What’s Next for Peace Efforts in Sudan?",
-   "link": "https://www.crisisgroup.org/qna/africa/sudan-united-arab-emirates/after-quad-whats-next-peace-efforts-sudan",
-   "published": "Friday, December 18, 2026 - 17:06",
-   "ts": "2026-12-21T18:50:34+00:00",
-   "matched": [
-    "civil war"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "83cb32c538229279",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "PM Shehbaz, Oman’s sultan hold delegation-level meeting at presidential palace in Muscat",
-   "link": "https://www.dawn.com/news/2052759/pm-shehbaz-omans-sultan-hold-delegation-level-meeting-at-presidential-palace-in-muscat",
-   "published": "Mon, 21 Dec 2026 23:38:35 +0500",
-   "ts": "2026-12-21T18:38:35+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Oman"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "26f3e5103655af9f",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Kataib Hezbollah commander killed in Iraq, tensions in Hormuz",
-   "link": "https://www.newarab.com/news/kataib-hezbollah-commander-killed-iraq-tensions-hormuz",
-   "published": "Mon, 21 Dec 2026 18:29:57 +0000",
-   "ts": "2026-12-21T18:29:57+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Iraq"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-21T18:50:34+00:00"
-  },
-  {
-   "id": "b116bbdbcb40dc0c",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Kataib Hezbollah commander, 3 Iranians killed in strike in Iraq",
-   "link": "https://www.newarab.com/news/kataib-hezbollah-commander-3-iranians-killed-strike-iraq",
-   "published": "Mon, 21 Dec 2026 18:29:57 +0000",
-   "ts": "2026-12-21T18:29:57+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Iran",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
    "fetched_at": "2026-12-22T01:18:17+00:00"
   }
  ]
