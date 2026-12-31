@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31T17:49:21+00:00",
+  "updated": "2026-12-31T23:25:17+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -188,8 +188,7 @@
    },
    "Splash247": {
     "region": "Maritime",
-    "ok": false,
-    "err": "HTTP 415"
+    "ok": true
    },
    "The Maritime Executive": {
     "region": "Maritime",
@@ -296,7 +295,8 @@
    },
    "Indian Express": {
     "region": "South Asia",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "Daily Star Bangladesh": {
     "region": "South Asia",
@@ -322,7 +322,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "timeout"
+    "err": "HTTP 404"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -346,8 +346,7 @@
    },
    "Rappler": {
     "region": "Southeast Asia",
-    "ok": false,
-    "err": "HTTP 403"
+    "ok": true
    },
    "VnExpress International": {
     "region": "Southeast Asia",
@@ -512,7 +511,7 @@
    "News24": {
     "region": "Southern Africa",
     "ok": false,
-    "err": "HTTP 403"
+    "err": "connection or DNS error"
    },
    "NewZimbabwe": {
     "region": "Southern Africa",
@@ -805,6 +804,428 @@
  },
  "items": [
   {
+   "id": "57b83c77215c59b2",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Ukraine says three people killed during new year truce with Russia",
+   "link": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+   "published": "Thu, 31 Dec 2026 22:40:07 +0000",
+   "ts": "2026-12-31T22:40:07+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "ad1ac8fb82022ec5",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "The future of AI is in China, says computational psychologist Michal Kosinski",
+   "link": "https://www.scmp.com/news/china/science/article/3379912/future-ai-china-says-computational-psychologist-michal-kosinski",
+   "published": "Thu, 31 Dec 2026 22:00:18 +0000",
+   "ts": "2026-12-31T22:00:18+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "7e582d74d4c7cccf",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
+   "link": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+   "published": "Fri, 01 Jan 2027 06:00:00 +0800",
+   "ts": "2026-12-31T22:00:00+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "af68943960686553",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Saudi-led coalition says it intercepted Houthi cruise missile, two drones and explosive boat",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-cruise-missile-two-drones",
+   "published": "Thu, 31 Dec 2026 21:58:05 +0000",
+   "ts": "2026-12-31T21:58:05+00:00",
+   "matched": [
+    "Houthi",
+    "unmanned surface vessel"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "94248fb9b1732ad9",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+   "link": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
+   "published": "Thu, 31 Dec 2026 21:51:20 GMT",
+   "ts": "2026-12-31T21:51:20+00:00",
+   "matched": [
+    "ceasefire",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "fab09969fa913f94",
+   "region": "Maritime",
+   "source": "The Maritime Executive",
+   "title": "Suez Canal to Increase Transit Surcharges in 2027 as Ship Volumes Rise",
+   "link": "https://maritime-executive.com/article/suez-canal-to-increase-transit-surcharges-in-2027-as-ship-volumes-rise",
+   "published": "2026-12-31T16:21:39-05:00",
+   "ts": "2026-12-31T21:21:39+00:00",
+   "matched": [
+    "Suez Canal"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [
+    "Suez Canal"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "cb769f2618bb3836",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 21:17:56 +0000",
+   "ts": "2026-12-31T21:17:56+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "74c91a97599105c9",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+   "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:46:16 +0000",
+   "ts": "2026-12-31T20:46:16+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "fdbd6a6fc17026a5",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+   "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+   "published": "Thu, 31 Dec 2026 20:34:16 +0000",
+   "ts": "2026-12-31T20:34:16+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Colombia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "9f8eea1e2a2ec18a",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "18 Pakistani soldiers killed in clashes with militants",
+   "link": "https://www.newarab.com/news/18-pakistani-soldiers-killed-clashes-militants",
+   "published": "Thu, 31 Dec 2026 20:06:39 +0000",
+   "ts": "2026-12-31T20:06:39+00:00",
+   "matched": [
+    "militants"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "9c178ac30b2acde0",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Virginia governor declares state of emergency in response to escalating cyber threats and attacks",
+   "link": "https://www.channelnewsasia.com/business/virginia-governor-declares-state-emergency-in-response-escalating-cyber-threats-and-attacks-6745256",
+   "published": "Fri, 01 Jan 2027 03:53:46 +0800",
+   "ts": "2026-12-31T19:53:46+00:00",
+   "matched": [
+    "state of emergency"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "7e82fffce2b3068e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran warns it is 'locked and loaded' as US weighs renewed attacks",
+   "link": "https://www.middleeasteye.net/news/iran-warns-it-locked-and-loaded-us-weighs-renewed-attacks",
+   "published": "Thu, 31 Dec 2026 19:42:23 +0000",
+   "ts": "2026-12-31T19:42:23+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "c02a5300a6f21ee1",
+   "region": "North America",
+   "source": "Global News Canada",
+   "title": "France suspends ID and passport website following data breach",
+   "link": "https://globalnews.ca/news/12211328/france-id-passport-website-hack/",
+   "published": "Thu, 31 Dec 2026 19:34:36 +0000",
+   "ts": "2026-12-31T19:34:36+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "db587880b9aabb9d",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Dramatic decline in West Bank terror attacks, with 30 recorded in 2026, marking lowest in 15 years",
+   "link": "https://www.jpost.com/israel-news/defense-news/article-920008",
+   "published": "Thu, 31 Dec 2026 19:33:11 GMT",
+   "ts": "2026-12-31T19:33:11+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "2962090f1226da1e",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "FO slams India's 'recurring practice of implicating Pakistan in every incident'",
+   "link": "https://www.dawn.com/news/2055013/fo-slams-indias-recurring-practice-of-implicating-pakistan-in-every-incident",
+   "published": "Fri, 01 Jan 2027 00:28:40 +0500",
+   "ts": "2026-12-31T19:28:40+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Pakistan",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "707b0a7846e9c73a",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "Sudan denies Ethiopian charge of killing civilians by shelling border town",
+   "link": "https://www.newarab.com/news/sudan-denies-ethiopian-charge-killing-civilians-shelling-border-town",
+   "published": "Thu, 31 Dec 2026 19:20:13 +0000",
+   "ts": "2026-12-31T19:20:13+00:00",
+   "matched": [
+    "shelling"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "1c3d0c8de6e96501",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "NDC General Secretary threatens sanctions against aspirants over premature campaigning",
+   "link": "https://www.myjoyonline.com/ndc-general-secretary-threatens-sanctions-against-aspirants-over-premature-campaigning/",
+   "published": "Thu, 31 Dec 2026 18:38:12 +0000",
+   "ts": "2026-12-31T18:38:12+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "b33eec986121b04d",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "Why Belize is fighting two separate territorial cases at the world’s highest court",
+   "link": "https://www.breakingbelizenews.com/2026/12/31/belize-two-icj-cases-guatemala-honduras-sapodilla-cayes/",
+   "published": "Thu, 31 Dec 2026 18:37:36 +0000",
+   "ts": "2026-12-31T18:37:36+00:00",
+   "matched": [
+    "International Court of Justice"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Guatemala"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
+   "id": "9f44414dd931b8a4",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Trump to 'decide within days' on Iran strikes amid escalation in Hormuz strait, sources tell 'Post'",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920000",
+   "published": "Thu, 31 Dec 2026 18:30:16 GMT",
+   "ts": "2026-12-31T18:30:16+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
+  },
+  {
    "id": "bda276a03128a395",
    "region": "Maritime",
    "source": "MarineLink",
@@ -1052,6 +1473,28 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-31T17:49:21+00:00"
+  },
+  {
+   "id": "c87fd076a5982a14",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "France suspends ID agency's online services until Monday after data breach",
+   "link": "https://www.channelnewsasia.com/business/france-suspends-id-agencys-online-services-until-monday-after-data-breach-6745061",
+   "published": "Thu, 31 Dec 2026 23:57:46 +0800",
+   "ts": "2026-12-31T15:57:46+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "France"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
   },
   {
    "id": "dfc8886c0a07b386",
@@ -1452,6 +1895,29 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-31T17:49:21+00:00"
+  },
+  {
+   "id": "98cb41a538ddd0ca",
+   "region": "Asia-Pacific",
+   "source": "The Diplomat",
+   "title": "Is the China-US Trade War About to Restart?",
+   "link": "https://thediplomat.com/2026/12/is-the-china-us-trade-war-about-to-restart/",
+   "published": "Thu, 31 Dec 2026 22:51:00 +0900",
+   "ts": "2026-12-31T13:51:00+00:00",
+   "matched": [
+    "rare earths"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2026-12-31T23:25:17+00:00"
   },
   {
    "id": "882b25e4ee7477b0",
@@ -23097,470 +23563,6 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "0b3d47faf56333c8",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
-   "link": "https://www.thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
-   "published": "Fri, 25 Dec 2026 12:16:15 +0530",
-   "ts": "2026-12-25T06:46:15+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "603aba079f27128d",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "California Governor Gavin Newsom declares state of emergency after Chiquita Canyon Landfill explosion",
-   "link": "https://www.hindustantimes.com/world-news/us-news/california-governor-gavin-newsom-declares-state-of-emergency-after-chiquita-canyon-landfill-explosion-101798178521785.html",
-   "published": "Fri, 25 Dec 2026 12:00:12 +0530",
-   "ts": "2026-12-25T06:30:12+00:00",
-   "matched": [
-    "state of emergency"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "4a81ab7dbd561784",
-   "region": "East Asia",
-   "source": "Yonhap",
-   "title": "Ukrainian suspect extradited to S. Korea over ransomware attacks on universities, companies",
-   "link": "https://en.yna.co.kr/view/AEN20261225002200315",
-   "published": "Fri, 25 Dec 2026 15:29:59 +0900",
-   "ts": "2026-12-25T06:29:59+00:00",
-   "matched": [
-    "ransomware attack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "6e332942392d9a67",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-   "link": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811",
-   "published": "Fri, 25 Dec 2026 14:27:00 +0800",
-   "ts": "2026-12-25T06:27:00+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "f183c7a6c3658248",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "US Buyer of Brazil Mine Sees Shares Fall 70%",
-   "link": "https://www.riotimesonline.com/the-big-read-brazil-25-december-2026/",
-   "published": "Fri, 25 Dec 2026 06:19:37 +0000",
-   "ts": "2026-12-25T06:19:37+00:00",
-   "matched": [
-    "rare earths"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Brazil"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "436322b97b429f9d",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
-   "link": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
-   "published": "Fri, 25 Dec 2026 06:18:22 GMT",
-   "ts": "2026-12-25T06:18:22+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "4dee6b8559c028b1",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "Gaza hostage Tamir Nimrodi was likely killed during airstrike on Hamas terrorists, IDF tells family",
-   "link": "https://www.jpost.com/israel-news/defense-news/article-919347",
-   "published": "Fri, 25 Dec 2026 06:14:44 GMT",
-   "ts": "2026-12-25T06:14:44+00:00",
-   "matched": [
-    "airstrike",
-    "hostage"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Palestine"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "523362927da6fdee",
-   "region": "Global",
-   "source": "BBC World",
-   "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-   "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "published": "Fri, 25 Dec 2026 05:56:40 GMT",
-   "ts": "2026-12-25T05:56:40+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "df2d49d9edf4d221",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "link": "https://www.dawn.com/news/2053698/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
-   "published": "Fri, 25 Dec 2026 10:56:00 +0500",
-   "ts": "2026-12-25T05:56:00+00:00",
-   "matched": [
-    "export controls",
-    "rare earths"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "e19dfd4711a5e63b",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Simultaneous Houthi Attacks Thwarted on Multiple Taiz Fronts",
-   "link": "https://english.aawsat.com/node/5356688",
-   "published": "Fri, 25 Dec 2026 05:53:22 +0000",
-   "ts": "2026-12-25T05:53:22+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "5df20acc683301e0",
-   "region": "Sub-Saharan Africa",
-   "source": "Capital FM Kenya",
-   "title": "Pope prays for ‘peace of Christmas’ as Ukraine and Russia truce holds",
-   "link": "https://capitalfm.africa/pope-prays-for-peace-of-christmas-as-ukraine-and-russia-truce-holds/?utm_source=rss&utm_medium=feed&utm_campaign=feed-news",
-   "published": "Fri, 25 Dec 2026 05:51:00 +0000",
-   "ts": "2026-12-25T05:51:00+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "ba3144f5f0dcd1bc",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Exposure of Sanaa’s Skies Prompts Houthis to Overhaul Security Strategy",
-   "link": "https://english.aawsat.com/node/5356686",
-   "published": "Fri, 25 Dec 2026 05:43:38 +0000",
-   "ts": "2026-12-25T05:43:38+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "75d1c3df78f804d9",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "From birth date to ham sandwiches: Unpacking myths about the Quaid",
-   "link": "https://www.dawn.com/news/2053479/from-birth-date-to-ham-sandwiches-unpacking-myths-about-the-quaid",
-   "published": "Fri, 25 Dec 2026 10:00:02 +0500",
-   "ts": "2026-12-25T05:00:02+00:00",
-   "matched": [
-    "buffer zone"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "65c72ea5bbef5673",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3379308/trump-signals-selective-china-chip-curbs-saying-only-elite-tech-limits",
-   "published": "Fri, 25 Dec 2026 04:21:36 +0000",
-   "ts": "2026-12-25T04:21:36+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "cd9214cc116e0842",
-   "region": "South Asia",
-   "source": "TOLOnews",
-   "title": "Islamic Emirate Launches Retaliatory Airstrike in North Waziristan - TOLOnews",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42U3g0T2x4X3BOU0xaUFdOeG9NRDNLY1A1TzlnZjJpTm5jaTktcmVfaTZJOGlPb0tLN2VKS3QxMi1EeTRyeV9Z?oc=5",
-   "published": "Fri, 25 Dec 2026 04:18:36 GMT",
-   "ts": "2026-12-25T04:18:36+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T01:38:03+00:00"
-  },
-  {
-   "id": "8a0567c4517759c3",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 03:58:01 +0000",
-   "ts": "2026-12-25T03:58:01+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "2a88e44d0f4aa125",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "The bailout equilibrium",
-   "link": "https://www.dawn.com/news/2053643/the-bailout-equilibrium",
-   "published": "Fri, 25 Dec 2026 08:54:19 +0500",
-   "ts": "2026-12-25T03:54:19+00:00",
-   "matched": [
-    "IMF bailout"
-   ],
-   "themes": [
-    "Economic"
-   ],
-   "high": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "098cbf6f3c728002",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Ukraine, Russia accuse each other of violations as Christmas truce begins",
-   "link": "https://www.dawn.com/news/2053605/ukraine-russia-accuse-each-other-of-violations-as-christmas-truce-begins",
-   "published": "Fri, 25 Dec 2026 08:52:31 +0500",
-   "ts": "2026-12-25T03:52:31+00:00",
-   "matched": [
-    "truce",
-    "drone strike",
-    "ballistic missile"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "countries": [
-    "Ukraine",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "50d55aca541d0c09",
-   "region": "Maritime",
-   "source": "The Maritime Executive",
-   "title": "Paul Ramirez Joins SEA.AI to Lead U.S. Maritime Security and Defense Growth",
-   "link": "https://maritime-executive.com/article/paul-ramirez-joins-sea-ai-to-lead-u-s-maritime-security-and-defense-growth",
-   "published": "2026-12-24T22:50:00-05:00",
-   "ts": "2026-12-25T03:50:00+00:00",
-   "matched": [
-    "maritime security"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "a580a2103aa0b5e3",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Terrorism, again",
-   "link": "https://www.dawn.com/news/2053637/terrorism-again",
-   "published": "Fri, 25 Dec 2026 08:37:22 +0500",
-   "ts": "2026-12-25T03:37:22+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T08:53:20+00:00"
-  },
-  {
-   "id": "613a6d8eaa0732fc",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Jinnah still steers Pakistan’s foreign policy",
-   "link": "https://www.dawn.com/news/2053665/jinnah-still-steers-pakistans-foreign-policy",
-   "published": "Fri, 25 Dec 2026 08:18:01 +0500",
-   "ts": "2026-12-25T03:18:01+00:00",
-   "matched": [
-    "territorial dispute"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
   }
  ]
 }
