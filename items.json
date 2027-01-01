@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01T12:35:35+00:00",
+  "updated": "2027-01-01T20:26:29+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -600,8 +600,7 @@
    },
    "Colombia Reports": {
     "region": "South America",
-    "ok": false,
-    "err": "timeout"
+    "ok": true
    },
    "InSight Crime": {
     "region": "Latin America",
@@ -806,6 +805,128 @@
  },
  "items": [
   {
+   "id": "d52ebbc36a84537e",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says",
+   "published": "Fri, 01 Jan 2027 19:42:08 +0000",
+   "ts": "2027-01-01T19:42:08+00:00",
+   "matched": [
+    "UKMTO"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Oman"
+   ],
+   "seas": [
+    "Gulf of Oman"
+   ],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "61fc1fa84fbc4b35",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Cuba showed the predator class doesn't always win. It's been punished ever since",
+   "link": "https://www.middleeasteye.net/opinion/cuba-showed-predator-class-doesnt-always-win-its-been-punished-ever",
+   "published": "Fri, 01 Jan 2027 19:28:21 +0000",
+   "ts": "2027-01-01T19:28:21+00:00",
+   "matched": [
+    "coup attempt",
+    "regime change",
+    "political assassination",
+    "nuclear warhead",
+    "economic sanctions",
+    "trade embargo"
+   ],
+   "themes": [
+    "Political",
+    "Weapons & nuclear",
+    "Trade, energy & supply chain"
+   ],
+   "high": true,
+   "countries": [
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "f742cc1bd22d23c8",
+   "region": "MENA",
+   "source": "The New Arab",
+   "title": "11 killed in Saudi airstrike north of Sanaa: Houthi media",
+   "link": "https://www.newarab.com/news/11-killed-saudi-airstrike-north-sanaa-houthi-media",
+   "published": "Fri, 01 Jan 2027 19:18:10 +0000",
+   "ts": "2027-01-01T19:18:10+00:00",
+   "matched": [
+    "airstrike",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "Yemen",
+    "Saudi Arabia"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "731b7aa217d90239",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Iran arrests dozens over alleged links to anti-government protests",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-arrests-dozens-over-alleged-links-anti-government-protests",
+   "published": "Fri, 01 Jan 2027 19:12:43 +0000",
+   "ts": "2027-01-01T19:12:43+00:00",
+   "matched": [
+    "mass protests"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "cae4caa06308f12d",
+   "region": "Australia & NZ",
+   "source": "ABC News Australia",
+   "title": "Marco Rubio wanted to take Cuba long before Trump became president",
+   "link": "https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574",
+   "published": "Fri, 01 Jan 2027 18:49:16 +0000",
+   "ts": "2027-01-01T18:49:16+00:00",
+   "matched": [
+    "regime change"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": false,
+   "countries": [
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
    "id": "3f9fc05d6fe0fd1e",
    "region": "Asia-Pacific",
    "source": "The Diplomat",
@@ -826,6 +947,389 @@
    "seas": [],
    "focus": false,
    "fetched_at": "2027-01-01T03:58:21+00:00"
+  },
+  {
+   "id": "1048512f76792a51",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-palestinian-gazas-deir-al-balah",
+   "published": "Fri, 01 Jan 2027 18:21:27 +0000",
+   "ts": "2027-01-01T18:21:27+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Palestine",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "570f5c3fc87e238f",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "link": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "published": "Fri, 01 Jan 2027 18:19:04 +0000",
+   "ts": "2027-01-01T18:19:04+00:00",
+   "matched": [
+    "shelling",
+    "Houthi"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "4761c0f5fb6e0cce",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "published": "Fri, 01 Jan 2027 18:18:02 GMT",
+   "ts": "2027-01-01T18:18:02+00:00",
+   "matched": [
+    "unmanned surface vessel"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "042d5497c9dc0481",
+   "region": "South Asia",
+   "source": "The Hindu",
+   "title": "State government sanctions establishment of four Regional Directorates of Medical Education across Tamil Nadu",
+   "link": "https://www.thehindu.com/news/cities/chennai/state-government-sanctions-establishment-of-four-regional-directorates-of-medical-education-across-tamil-nadu/article71880383.ece",
+   "published": "Fri, 01 Jan 2027 23:13:47 +0530",
+   "ts": "2027-01-01T17:43:47+00:00",
+   "matched": [
+    "sanctions"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "7b1e2e7d819034f5",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "link": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+   "published": "Fri, 01 Jan 2027 12:15:55 -0500",
+   "ts": "2027-01-01T17:15:55+00:00",
+   "matched": [
+    "ceasefire violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "3b395ee17ebd190d",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Russia, Ukraine accuse each other of ceasefire violations",
+   "link": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations",
+   "published": "Fri, 01 Jan 2027 16:50:24 GMT",
+   "ts": "2027-01-01T16:50:24+00:00",
+   "matched": [
+    "ceasefire violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "3b018f71d2f12534",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Kashmir's villagers left stranded for days by Indian authorities after devastating avalanche",
+   "link": "https://www.middleeasteye.net/news/authorities-indian-kashmir-accused-evacuating-tourists-locals-lay-buried-under-snow-days",
+   "published": "Fri, 01 Jan 2027 16:30:46 +0000",
+   "ts": "2027-01-01T16:30:46+00:00",
+   "matched": [
+    "Line of Control"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "7840381c4b86acff",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Houthi Offensive on Taiz Meets Fierce Resistance and Counterstrikes",
+   "link": "https://english.aawsat.com/node/5359257",
+   "published": "Fri, 01 Jan 2027 16:27:41 +0000",
+   "ts": "2027-01-01T16:27:41+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "ebe2f4628e960118",
+   "region": "North Asia",
+   "source": "Meduza",
+   "title": "The U.S. military has recorded no long-range strikes during Russia and Ukraine’s New Year’s truce, but Kyiv says Russian attacks have still killed six civilians",
+   "link": "https://meduza.io/en/feature/2027/01/01/the-u-s-military-has-recorded-no-long-range-strikes-during-russia-and-ukraine-s-new-year-s-truce-but-kyiv-says-russian-attacks-have-still-killed-six-civilians",
+   "published": "Fri, 01 Jan 2027 19:07:02 +0300",
+   "ts": "2027-01-01T16:07:02+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "bb9fd67e079090c2",
+   "region": "North America",
+   "source": "CBC World",
+   "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
+   "link": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss",
+   "published": "Fri, 01 Jan 2027 10:45:47 EST",
+   "ts": "2027-01-01T15:45:47+00:00",
+   "matched": [
+    "ceasefire violation"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "cf59c6b2997b53d1",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "London offers ‘message of togetherness’ as world welcomes in new year",
+   "link": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+   "published": "Fri, 01 Jan 2027 14:59:01 GMT",
+   "ts": "2027-01-01T14:59:01+00:00",
+   "matched": [
+    "disinformation campaign"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "United Kingdom"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "a9a0f12b5f5b9575",
+   "region": "Southeast Asia",
+   "source": "CNA",
+   "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+   "link": "https://www.channelnewsasia.com/business/italian-utility-a2a-says-customer-data-stolen-in-ai-assisted-cyberattack-6745936",
+   "published": "Fri, 01 Jan 2027 22:55:36 +0800",
+   "ts": "2027-01-01T14:55:36+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Italy"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "e9ba84ab95f03536",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan rejects Indian criticism of PSL's spending spree as 'misplaced and unwarranted'",
+   "link": "https://www.dawn.com/news/2055234/pakistan-rejects-indian-criticism-of-psls-spending-spree-as-misplaced-and-unwarranted",
+   "published": "Fri, 01 Jan 2027 19:52:15 +0500",
+   "ts": "2027-01-01T14:52:15+00:00",
+   "matched": [
+    "defence pact",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan",
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "4d97dbe8dbb50f05",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "African Union condemns terrorist attacks in Mozambique, expresses solidarity with victims",
+   "link": "https://www.myjoyonline.com/african-union-condemns-terrorist-attacks-in-mozambique-expresses-solidarity-with-victims/",
+   "published": "Fri, 01 Jan 2027 14:32:20 +0000",
+   "ts": "2027-01-01T14:32:20+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Mozambique"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "ab97a9948b902273",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "PTSB website taken offline after cyberattack",
+   "link": "https://www.thejournal.ie/ptsb-website-targeted-cyberattack-7272390-Jan2027/",
+   "published": "Fri, 01 Jan 2027 14:19:07 +0000",
+   "ts": "2027-01-01T14:19:07+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "48e395a5ec3617ac",
+   "region": "Global",
+   "source": "The Guardian",
+   "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "published": "Fri, 01 Jan 2027 13:26:36 GMT",
+   "ts": "2027-01-01T13:26:36+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
+  },
+  {
+   "id": "f80562ce1c2393ce",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Ben Gvir, who praised killing and torture of Palestinian children, now heads children's rights panel",
+   "link": "https://www.middleeasteye.net/news/israeli-minister-who-praised-killing-and-torture-palestinian-children-now-heads-childrens",
+   "published": "Fri, 01 Jan 2027 13:14:52 +0000",
+   "ts": "2027-01-01T13:14:52+00:00",
+   "matched": [
+    "war crimes"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Palestine"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
   },
   {
    "id": "d4f6e4c396550287",
@@ -914,6 +1418,30 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2027-01-01T12:35:35+00:00"
+  },
+  {
+   "id": "e56496bb6ebebf55",
+   "region": "Global",
+   "source": "France 24",
+   "title": "Six civilians killed in Ukraine truce",
+   "link": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+   "published": "Fri, 01 Jan 2027 11:44:04 GMT",
+   "ts": "2027-01-01T11:44:04+00:00",
+   "matched": [
+    "truce",
+    "civilian casualties"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-01T20:26:29+00:00"
   },
   {
    "id": "650116fa85b965c1",
@@ -23032,540 +23560,6 @@
     "Lebanon",
     "Kuwait",
     "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "bb2b23b6c259c4cb",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-   "link": "https://www.al-monitor.com/originals/2026/12/iran-backed-iraq-militia-says-it-attacked-us-base-kuwait",
-   "published": "2026-12-25T15:46:27-0500",
-   "ts": "2026-12-25T20:46:27+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "United States",
-    "Kuwait",
-    "Iran",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "0e84940655152b24",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Houthis accuse Saudi Arabia of killing two in attack on Yemen's Ras Isa port",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-accuse-saudi-arabia-killing-two-attack-yemens-ras-isa-port",
-   "published": "Fri, 25 Dec 2026 20:43:34 +0000",
-   "ts": "2026-12-25T20:43:34+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "55bdc09a58eaed25",
-   "region": "Africa",
-   "source": "Africanews",
-   "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-   "link": "http://www.africanews.com/2026/12/25/three-dead-as-sudan-army-says-rsf-attacked-from-ethiopia/",
-   "published": "Fri, 25 Dec 2026 20:24:41 +0000",
-   "ts": "2026-12-25T20:24:41+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Ethiopia",
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "f46817d3f9c27a9e",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "How Israeli universities are turning to India to offset academic boycotts in Europe",
-   "link": "https://www.middleeasteye.net/news/how-israeli-universities-are-looking-expand-their-footprint-india",
-   "published": "Fri, 25 Dec 2026 20:21:50 +0000",
-   "ts": "2026-12-25T20:21:50+00:00",
-   "matched": [
-    "International Court of Justice"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [
-    "Israel",
-    "India"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "bfdae7bb8b14b7a9",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 20:18:38 +0000",
-   "ts": "2026-12-25T20:18:38+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "a8172c45c0ec5084",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "More than three decades after Rwanda’s genocide, Israeli initiative gives survivor a new home",
-   "link": "https://www.jpost.com/israel-news/article-919376",
-   "published": "Fri, 25 Dec 2026 20:12:26 GMT",
-   "ts": "2026-12-25T20:12:26+00:00",
-   "matched": [
-    "genocide"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": true,
-   "countries": [
-    "Israel",
-    "Rwanda"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "84505acfa4250031",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait",
-   "published": "Fri, 25 Dec 2026 20:03:08 +0000",
-   "ts": "2026-12-25T20:03:08+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Kuwait",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "6abffe20977fa7c5",
-   "region": "North America",
-   "source": "Global News Canada",
-   "title": "2 killed in Ukraine by Russian attack amid disputed Christmas truce",
-   "link": "https://globalnews.ca/news/12206918/russia-ukraine-attack-christmas/",
-   "published": "Fri, 25 Dec 2026 20:00:03 +0000",
-   "ts": "2026-12-25T20:00:03+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "9cddf8d6fb14ffb9",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "Cubans find little to celebrate as hardships mount with sanctions and U.S. energy blockade",
-   "link": "https://www.pbs.org/newshour/world/cubans-find-little-to-celebrate-as-hardships-mount-with-sanctions-and-u-s-energy-blockade",
-   "published": "Fri, 25 Dec 2026 14:47:31 -0500",
-   "ts": "2026-12-25T19:47:31+00:00",
-   "matched": [
-    "sanctions",
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Cuba"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "3d57bbe681882384",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Govt withdraws Al Jazeera's operating permission over regulatory non-compliance",
-   "link": "https://www.dawn.com/news/2053739/govt-withdraws-al-jazeeras-operating-permission-over-regulatory-non-compliance",
-   "published": "Sat, 26 Dec 2026 00:32:38 +0500",
-   "ts": "2026-12-25T19:32:38+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Qatar"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "ed021e50d807243e",
-   "region": "MENA",
-   "source": "Jerusalem Post",
-   "title": "Over 70% of Israelis fear violent clashes between gov't supporters, opponents - poll",
-   "link": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919372",
-   "published": "Fri, 25 Dec 2026 19:27:10 GMT",
-   "ts": "2026-12-25T19:27:10+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "1843ff891422df8f",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger",
-   "link": "https://www.pbs.org/newshour/world/un-renews-african-union-peacekeeping-mission-in-somalia-as-funding-doubts-linger",
-   "published": "Fri, 25 Dec 2026 14:08:50 -0500",
-   "ts": "2026-12-25T19:08:50+00:00",
-   "matched": [
-    "troop withdrawal"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Somalia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "0cfc8af153f0818f",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of violating Christmas ceasefire",
-   "link": "https://www.pbs.org/newshour/world/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-violating-christmas-ceasefire",
-   "published": "Fri, 25 Dec 2026 13:53:46 -0500",
-   "ts": "2026-12-25T18:53:46+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "c5a492f9b774fdfa",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Three dead as Sudan army says RSF attacked from Ethiopia",
-   "link": "https://www.al-monitor.com/originals/2026/12/three-dead-sudan-army-says-rsf-attacked-ethiopia",
-   "published": "2026-12-25T13:30:22-0500",
-   "ts": "2026-12-25T18:30:22+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Ethiopia",
-    "Sudan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "49d43a65d5c36e03",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "El-Wak Airstrike Kills Two Women in Somalia",
-   "link": "https://www.riotimesonline.com/el-wak-airstrike-kills-two-women-gedo-somalia/",
-   "published": "Fri, 25 Dec 2026 18:25:10 +0000",
-   "ts": "2026-12-25T18:25:10+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Somalia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "6c09cbe58e764ee0",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Houthi attacks damage 121 houses in Yemen's Taiz since October",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october",
-   "published": "Fri, 25 Dec 2026 18:21:04 +0000",
-   "ts": "2026-12-25T18:21:04+00:00",
-   "matched": [
-    "terror attack",
-    "war crimes",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "d084d9967aa0b00f",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "How is Iran exporting oil despite the US naval blockade?",
-   "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 18:18:20 +0000",
-   "ts": "2026-12-25T18:18:20+00:00",
-   "matched": [
-    "naval blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": true,
-   "countries": [
-    "United States",
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "113eb3c551c1285a",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "Drone Strike on Colombian Home Hurts Two",
-   "link": "https://www.riotimesonline.com/colombia-el-tarra-drone-attack-christmas-injured/",
-   "published": "Fri, 25 Dec 2026 18:14:03 +0000",
-   "ts": "2026-12-25T18:14:03+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Colombia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "273ca390466248ad",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
-   "link": "https://www.hindustantimes.com/world-news/us-news/us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire-101798221446590.html",
-   "published": "Fri, 25 Dec 2026 23:31:10 +0530",
-   "ts": "2026-12-25T18:01:10+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "42b74fba9bce118c",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
-   "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
-   "published": "Fri, 25 Dec 2026 17:51:58 +0000",
-   "ts": "2026-12-25T17:51:58+00:00",
-   "matched": [
-    "airstrike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "481fbe0d2c77d5d6",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Strikes Force Houthis to Adopt Austerity Measures to Address Fuel Shortages",
-   "link": "https://english.aawsat.com/node/5356917",
-   "published": "Fri, 25 Dec 2026 17:51:27 +0000",
-   "ts": "2026-12-25T17:51:27+00:00",
-   "matched": [
-    "fuel shortage",
-    "Houthi"
-   ],
-   "themes": [
-    "Economic",
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "65eefd16abff8e1e",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-   "link": "https://www.middleeasteye.net/news/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
-   "published": "Fri, 25 Dec 2026 17:39:13 +0000",
-   "ts": "2026-12-25T17:39:13+00:00",
-   "matched": [
-    "war crimes",
-    "ICC arrest warrant",
-    "humanitarian crisis"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Diplomatic & legal",
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "United States"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-25T21:31:22+00:00"
-  },
-  {
-   "id": "93fad61b5fcb3700",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Drone Attacks on Kuwait Were Launched from Iraqi Territory, Kuwait Foreign Ministry Says",
-   "link": "https://english.aawsat.com/node/5356912",
-   "published": "Fri, 25 Dec 2026 17:29:21 +0000",
-   "ts": "2026-12-25T17:29:21+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Kuwait",
-    "Iraq"
    ],
    "seas": [],
    "focus": true,
