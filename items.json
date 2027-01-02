@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-02T08:24:08+00:00",
+  "updated": "2027-01-02T15:44:09+00:00",
   "schema": 5,
   "themes": [
    "Political",
@@ -176,7 +176,8 @@
    },
    "France 24": {
     "region": "Global",
-    "ok": true
+    "ok": false,
+    "err": "HTTP 403"
    },
    "UN News": {
     "region": "Global",
@@ -322,7 +323,7 @@
    "Kuensel (Bhutan)": {
     "region": "South Asia",
     "ok": false,
-    "err": "HTTP 404"
+    "err": "timeout"
    },
    "EconomyNext (Sri Lanka)": {
     "region": "South Asia",
@@ -497,7 +498,8 @@
    },
    "Nile Post": {
     "region": "Sub-Saharan Africa",
-    "ok": true
+    "ok": false,
+    "err": "timeout"
    },
    "Mail & Guardian": {
     "region": "Southern Africa",
@@ -804,6 +806,993 @@
   "last_subscriber_send": null
  },
  "items": [
+  {
+   "id": "20e8a18378f4b704",
+   "region": "South Asia",
+   "source": "Kathmandu Post",
+   "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+   "link": "https://kathmandupost.com/world/2027/01/02/un-watchdog-iaea-says-iran-confirms-attacks-on-fordow-nuclear-facility",
+   "published": "",
+   "ts": "2027-01-02T15:44:09+00:00",
+   "matched": [
+    "nuclear facility"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "4638a5f485513e79",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan condemns fresh escalation in Middle East following US-Israeli strikes, urges all to resume diplomacy",
+   "link": "https://www.dawn.com/news/2055511/pakistan-condemns-fresh-escalation-in-middle-east-following-us-israeli-strikes-urges-all-to-resume-diplomacy",
+   "published": "Sat, 02 Jan 2027 20:42:30 +0500",
+   "ts": "2027-01-02T15:42:30+00:00",
+   "matched": [
+    "drone strike",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Pakistan",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "38b5e44fe7167f9c",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Cyprus evacuates Akrotiri area after blasts near RAF base, possible missile interception",
+   "link": "https://www.euronews.com/2027/01/02/cyprus-evacuates-akrotiri-area-after-blasts-near-raf-base-possible-missile-interception",
+   "published": "Sat, 02 Jan 2027 16:33:26 +0100",
+   "ts": "2027-01-02T15:33:26+00:00",
+   "matched": [
+    "ballistic missile"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Cyprus"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "cb16be1c8881e9b7",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Highlights in Trump's televised address",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/highlights-trumps-televised-address",
+   "published": "Sat, 02 Jan 2027 15:25:30 +0000",
+   "ts": "2027-01-02T15:25:30+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "667a9b46a803c385",
+   "region": "Central America",
+   "source": "Breaking Belize News",
+   "title": "International News: U.S. and Israel launch renewed strikes on Iran as Trump vows ‘total victory’",
+   "link": "https://www.breakingbelizenews.com/2027/01/02/international-news-u-s-and-israel-launch-renewed-strikes-on-iran-as-trump-vows-total-victory/",
+   "published": "Sat, 02 Jan 2027 15:24:53 +0000",
+   "ts": "2027-01-02T15:24:53+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "53cd2ca41b3309c8",
+   "region": "Global",
+   "source": "BBC World",
+   "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+   "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+   "published": "Sat, 02 Jan 2027 15:20:32 GMT",
+   "ts": "2027-01-02T15:20:32+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "4161e59d7e1b19a5",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "Trump says 'devastating' strikes on Iran will continue until US achieves 'total victory'",
+   "link": "https://www.thejournal.ie/us-israel-launch-wave-of-new-strikes-on-iran-7272587-Jan2027/",
+   "published": "Sat, 02 Jan 2027 15:15:00 +0000",
+   "ts": "2027-01-02T15:15:00+00:00",
+   "matched": [
+    "nuclear warhead"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "19cf18f617754c8a",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+   "link": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 15:14:25 +0000",
+   "ts": "2027-01-02T15:14:25+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran",
+    "Qatar"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "40e2a8525bf3fa81",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Trump defends Iran strikes, cites alleged plots to assassinate him",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380134/trump-defends-iran-strikes-boasts-about-greenland-venezuela",
+   "published": "Sat, 02 Jan 2027 14:51:11 +0000",
+   "ts": "2027-01-02T14:51:11+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "5ecacad0c13269cc",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "Factbox-How many people have been killed in the renewed Iran war?",
+   "link": "https://www.al-monitor.com/originals/2027/01/factbox-how-many-people-have-been-killed-renewed-iran-war",
+   "published": "2027-01-02T09:46:29-0500",
+   "ts": "2027-01-02T14:46:29+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "e743d29b13025aed",
+   "region": "MENA",
+   "source": "Asharq Al-Awsat",
+   "title": "Houthis Voice Solidarity With Iran Without Signaling Military Support",
+   "link": "https://english.aawsat.com/node/5359526",
+   "published": "Sat, 02 Jan 2027 14:42:51 +0000",
+   "ts": "2027-01-02T14:42:51+00:00",
+   "matched": [
+    "Houthi"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Yemen",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "c78111fd39f4d712",
+   "region": "Southeast Asia",
+   "source": "Straits Times",
+   "title": "How many people have been killed in the renewed Iran war?",
+   "link": "https://www.straitstimes.com/asia/how-many-people-have-been-killed-in-the-renewed-iran-war",
+   "published": "Sat, 02 Jan 2027 22:42:09 +0800",
+   "ts": "2027-01-02T14:42:09+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "d9c47d99ed8c989b",
+   "region": "South America",
+   "source": "Rio Times",
+   "title": "Peru Weighs Fines for Bank After Cyberattack",
+   "link": "https://www.riotimesonline.com/peru-weighs-fines-for-bank-after-cyberattack/",
+   "published": "Sat, 02 Jan 2027 14:40:45 +0000",
+   "ts": "2027-01-02T14:40:45+00:00",
+   "matched": [
+    "cyberattack"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Peru"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "14c337e556fe3527",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Iraq’s US embassy targeted in Iranian drone attacks",
+   "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iraqs-us-embassy-targeted-in-iranian-drone-attacks?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 14:35:18 +0000",
+   "ts": "2027-01-02T14:35:18+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran",
+    "Iraq"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "dd31c7a9f239946b",
+   "region": "Europe",
+   "source": "Euronews",
+   "title": "Iran attacks school for students with disabilities, other civilian sites and US embassy in Doha",
+   "link": "https://www.euronews.com/2027/01/02/iran-attacks-school-for-students-with-disabilities-in-doha",
+   "published": "Sat, 02 Jan 2027 15:34:51 +0100",
+   "ts": "2027-01-02T14:34:51+00:00",
+   "matched": [
+    "peace talks",
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran",
+    "Qatar"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "9b6eedc254225df3",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Zelensky calls with Trump to discuss next ceasefire with Russia, air defenses",
+   "link": "https://kyivindependent.com/zelensky-calls-with-trump-to-discuss-next-ceasefire-with-russia-air-defenses/",
+   "published": "Sat, 02 Jan 2027 14:34:33 GMT",
+   "ts": "2027-01-02T14:34:33+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "2926ccdb4801c806",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "The US and Israel have again attacked Iran. This is what we know so far",
+   "link": "https://www.middleeasteye.net/news/us-and-israel-attack-iran-what-do-we-know-so-far",
+   "published": "Sat, 02 Jan 2027 14:25:22 +0000",
+   "ts": "2027-01-02T14:25:22+00:00",
+   "matched": [
+    "drone strike",
+    "missile test",
+    "nuclear facility",
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Security & conflict",
+    "Weapons & nuclear",
+    "Maritime & chokepoints"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Israel",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "44e50ec2c9179d6b",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Embassy advises Pakistanis in Saudi Arabia to stay alert, avoid sharing unverified reports",
+   "link": "https://www.dawn.com/news/2055576/embassy-advises-pakistanis-in-saudi-arabia-to-stay-alert-avoid-sharing-unverified-reports",
+   "published": "Sat, 02 Jan 2027 19:05:51 +0500",
+   "ts": "2027-01-02T14:05:51+00:00",
+   "matched": [
+    "ballistic missile",
+    "defence pact"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Saudi Arabia",
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "61154149be4c975e",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Beyond US’ Golden Dome: what China’s reported orbital test means for the space arms race",
+   "link": "https://www.scmp.com/news/china/military/article/3380082/beyond-us-golden-dome-what-chinas-reported-orbital-test-means-space-arms-race",
+   "published": "Sat, 02 Jan 2027 14:00:34 +0000",
+   "ts": "2027-01-02T14:00:34+00:00",
+   "matched": [
+    "missile defence"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "cacd5e7e3c401cb5",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "IRGC chief Vahidi speaks on state TV after reports of assassination",
+   "link": "https://www.middleeasteye.net/news/irans-revolutionary-guard-chief-appears-state-tv-after-reports-assassination",
+   "published": "Sat, 02 Jan 2027 13:55:45 +0000",
+   "ts": "2027-01-02T13:55:45+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "fa7ad11802498dd7",
+   "region": "North America",
+   "source": "PBS NewsHour",
+   "title": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+   "link": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+   "published": "Sat, 02 Jan 2027 08:39:22 -0500",
+   "ts": "2027-01-02T13:39:22+00:00",
+   "matched": [
+    "chemical weapons"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "89aee13f0e9a095b",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "Foodpanda Hong Kong data breach may affect 61,000 couriers, applicants",
+   "link": "https://www.scmp.com/news/hong-kong/society/article/3380131/foodpanda-hong-kong-data-breach-may-affect-61000-couriers-applicants",
+   "published": "Sat, 02 Jan 2027 13:18:04 +0000",
+   "ts": "2027-01-02T13:18:04+00:00",
+   "matched": [
+    "data breach"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": false,
+   "countries": [
+    "Hong Kong"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "225f5886d2bf437b",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "IRGC official says claims of Iran's supreme leader Khamenei death aims to create 'unrest'",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-official-says-claims-irans-supreme-leader-khamenei-death-aims",
+   "published": "Sat, 02 Jan 2027 13:14:25 +0000",
+   "ts": "2027-01-02T13:14:25+00:00",
+   "matched": [
+    "political assassination"
+   ],
+   "themes": [
+    "Political"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "3afbaf40669a0990",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Oil price seen surging towards $100 after US attacks on Iran",
+   "link": "https://www.dawn.com/news/2055556/oil-price-seen-surging-towards-100-after-us-attacks-on-iran",
+   "published": "Sat, 02 Jan 2027 18:00:25 +0500",
+   "ts": "2027-01-02T13:00:25+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "93efe8e702483fb6",
+   "region": "Sub-Saharan Africa",
+   "source": "MyJoyOnline",
+   "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+   "link": "https://www.myjoyonline.com/russian-attacks-killed-six-in-ukraine-during-new-year-ceasefire-kyiv-says/",
+   "published": "Sat, 02 Jan 2027 13:00:00 +0000",
+   "ts": "2027-01-02T13:00:00+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia",
+    "Ukraine"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "d763dbf5e9b6c10d",
+   "region": "MENA",
+   "source": "Middle East Eye",
+   "title": "Vessel hit by two 'unknown projectiles' in Gulf of Oman: UKMTO",
+   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/vessel-hit-two-unknown-projectiles-gulf-oman-ukmto",
+   "published": "Sat, 02 Jan 2027 12:55:37 +0000",
+   "ts": "2027-01-02T12:55:37+00:00",
+   "matched": [
+    "UKMTO"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Oman"
+   ],
+   "seas": [
+    "Gulf of Oman"
+   ],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "7b7534fc3851ce65",
+   "region": "Global",
+   "source": "Al Jazeera",
+   "title": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+   "link": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
+   "published": "Sat, 02 Jan 2027 12:36:43 +0000",
+   "ts": "2027-01-02T12:36:43+00:00",
+   "matched": [
+    "peace deal"
+   ],
+   "themes": [
+    "Diplomatic & legal"
+   ],
+   "high": false,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "9597e65f1fc3d157",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+   "link": "https://www.al-monitor.com/originals/2027/01/us-strikes-iran-what-mother-all-bombs",
+   "published": "2027-01-02T07:30:33-0500",
+   "ts": "2027-01-02T12:30:33+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "a28520f6b9a6ad7c",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russian strikes cause mass energy outages as truce ends, Kryvyi Rih 'completely without power'",
+   "link": "https://kyivindependent.com/mass-outages-hit-ukraine-after-russian-strikes-kryvyi-rih-completely-without-power/",
+   "published": "Sat, 02 Jan 2027 12:24:28 GMT",
+   "ts": "2027-01-02T12:24:28+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "a82776c154382ca5",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "US strikes in Iran: What is the 'Mother of All Bombs'?",
+   "link": "https://www.dawn.com/news/2055541/us-strikes-in-iran-what-is-the-mother-of-all-bombs",
+   "published": "Sat, 02 Jan 2027 17:02:34 +0500",
+   "ts": "2027-01-02T12:02:34+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "94682b21008b22e0",
+   "region": "East Asia",
+   "source": "SCMP Asia",
+   "title": "US pressure in South China Sea will not ease despite Cuba strikes, leading scholar says",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3380119/us-pressure-south-china-sea-will-not-ease-despite-cuba-strikes-leading-scholar-says",
+   "published": "Sat, 02 Jan 2027 12:00:10 +0000",
+   "ts": "2027-01-02T12:00:10+00:00",
+   "matched": [
+    "South China Sea"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "China",
+    "Cuba"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "63b28920a73b9965",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "The war we cannot see: What is happening behind Iran's internet blackout? - comment",
+   "link": "https://www.jpost.com/opinion/article-920109",
+   "published": "Sat, 02 Jan 2027 11:17:40 GMT",
+   "ts": "2027-01-02T11:17:40+00:00",
+   "matched": [
+    "internet shutdown"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "12281056002bd75c",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Israel strikes Iran's Natanz nuclear facility, IAEA confirms attacks on Isfahan and Fordow",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920108",
+   "published": "Sat, 02 Jan 2027 11:16:35 GMT",
+   "ts": "2027-01-02T11:16:35+00:00",
+   "matched": [
+    "uranium enrichment",
+    "nuclear facility"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Israel",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "4846e54ea29dec5f",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "Iran moves 16.5 million students to online classes despite near-total internet blackout",
+   "link": "https://www.jpost.com/middle-east/iran-news/article-920106",
+   "published": "Sat, 02 Jan 2027 11:09:12 GMT",
+   "ts": "2027-01-02T11:09:12+00:00",
+   "matched": [
+    "internet shutdown"
+   ],
+   "themes": [
+    "Cyber & information"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "0defc75ec53810c7",
+   "region": "South Asia",
+   "source": "Ariana News",
+   "title": "India’s Modi urges restraint in the Middle East, warns of risks to energy security, trade",
+   "link": "https://www.ariananews.af/indias-modi-urges-restraint-in-the-middle-east-warns-of-risks-to-energy-security-trade/",
+   "published": "Sat, 02 Jan 2027 10:41:12 +0000",
+   "ts": "2027-01-02T10:41:12+00:00",
+   "matched": [
+    "energy security"
+   ],
+   "themes": [
+    "Trade, energy & supply chain"
+   ],
+   "high": false,
+   "countries": [
+    "India"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "98e7c8ae4d24317c",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "PIA temporarily suspends flight operations to UAE, Dammam and Riyadh amid renewed hostilities in Middle East",
+   "link": "https://www.dawn.com/news/2055522/pia-temporarily-suspends-flight-operations-to-uae-dammam-and-riyadh-amid-renewed-hostilities-in-middle-east",
+   "published": "Sat, 02 Jan 2027 15:36:08 +0500",
+   "ts": "2027-01-02T10:36:08+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Saudi Arabia",
+    "United Arab Emirates"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "b30068a69aa8d85f",
+   "region": "MENA",
+   "source": "Egypt Independent",
+   "title": "Five drone strikes hit US Embassy in Baghdad amid Israeli offensive on Iran",
+   "link": "https://www.egyptindependent.com/five-drone-strikes-hit-us-embassy-in-baghdad-amid-israeli-offensive-on-iran/",
+   "published": "Sat, 02 Jan 2027 09:35:25 +0000",
+   "ts": "2027-01-02T09:35:25+00:00",
+   "matched": [
+    "drone strike"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iraq",
+    "Israel",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "43141ebbf9d58e81",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "President Zardari approves 8 ordinances for reforms in KP, including strengthening law and order",
+   "link": "https://www.dawn.com/news/2055503/president-zardari-approves-8-ordinances-for-reforms-in-kp-including-strengthening-law-and-order",
+   "published": "Sat, 02 Jan 2027 14:23:40 +0500",
+   "ts": "2027-01-02T09:23:40+00:00",
+   "matched": [
+    "terror attack"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": true,
+   "countries": [],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "84e399190f4a5a65",
+   "region": "Europe",
+   "source": "TheJournal.ie",
+   "title": "Fragile New Year truce between Ukraine and Russia comes to an end",
+   "link": "https://www.thejournal.ie/new-year-truce-ukraine-russia-ends-strikes-kyiv-7272626-Jan2027/",
+   "published": "Sat, 02 Jan 2027 08:54:20 +0000",
+   "ts": "2027-01-02T08:54:20+00:00",
+   "matched": [
+    "truce"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "e36436a36c21da1c",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "US military suspends Hormuz transit support for shipping companies, Bloomberg News reports",
+   "link": "https://www.al-monitor.com/originals/2027/01/us-military-suspends-hormuz-transit-support-shipping-companies-bloomberg-news",
+   "published": "2027-01-02T03:46:29-0500",
+   "ts": "2027-01-02T08:46:29+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "42937a5f411cdba6",
+   "region": "South Asia",
+   "source": "Hindustan Times",
+   "title": "Iran may try chemical attacks on US targets, but intelligence finds no imminent threat: Report",
+   "link": "https://www.hindustantimes.com/world-news/us-news/iran-may-try-chemical-attacks-on-us-targets-but-intelligence-finds-no-imminent-threat-report-101798877834579.html",
+   "published": "Sat, 02 Jan 2027 14:10:56 +0530",
+   "ts": "2027-01-02T08:40:56+00:00",
+   "matched": [
+    "chemical weapons"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "a5d1ac5fd1e99fcd",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "Russia kills 3, injures over 20 in Ukraine over past day despite New Year's ceasefire",
+   "link": "https://kyivindependent.com/russia-kills-3-injures-over-20-in-ukraine-over-past-day-despite-new-years-ceasefire/",
+   "published": "Sat, 02 Jan 2027 08:38:34 GMT",
+   "ts": "2027-01-02T08:38:34+00:00",
+   "matched": [
+    "ceasefire"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Ukraine",
+    "Russia"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
+   "id": "0ca0e1d98d0b9ffd",
+   "region": "South Asia",
+   "source": "Dawn",
+   "title": "Pakistan ready to 'thwart any misadventure' threatening the country, says naval chief",
+   "link": "https://www.dawn.com/news/2055496/pakistan-ready-to-thwart-any-misadventure-threatening-the-country-says-naval-chief",
+   "published": "Sat, 02 Jan 2027 13:35:15 +0500",
+   "ts": "2027-01-02T08:35:15+00:00",
+   "matched": [
+    "shipping lanes"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "Pakistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
   {
    "id": "a71572785ca016c4",
    "region": "South Asia",
@@ -1217,6 +2206,28 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2027-01-02T08:24:08+00:00"
+  },
+  {
+   "id": "ce323a313b779efd",
+   "region": "MENA",
+   "source": "Al-Monitor",
+   "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
+   "link": "https://www.al-monitor.com/originals/2027/01/un-watchdog-iaea-says-iran-confirms-attacks-fordow-nuclear-facility",
+   "published": "2027-01-02T01:46:30-0500",
+   "ts": "2027-01-02T06:46:30+00:00",
+   "matched": [
+    "nuclear facility"
+   ],
+   "themes": [
+    "Weapons & nuclear"
+   ],
+   "high": true,
+   "countries": [
+    "Iran"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
   },
   {
    "id": "3a88161db53e107e",
@@ -1869,6 +2880,31 @@
    "fetched_at": "2027-01-02T01:32:49+00:00"
   },
   {
+   "id": "75d635f21607e61c",
+   "region": "MENA",
+   "source": "Jerusalem Post",
+   "title": "US confirms it dropped ‘Mother of All Bombs’ on Iran for first time in war",
+   "link": "https://www.jpost.com/middle-east/article-920077",
+   "published": "Sat, 02 Jan 2027 01:29:04 GMT",
+   "ts": "2027-01-02T01:29:04+00:00",
+   "matched": [
+    "Strait of Hormuz"
+   ],
+   "themes": [
+    "Maritime & chokepoints"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran"
+   ],
+   "seas": [
+    "Strait of Hormuz"
+   ],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
    "id": "53a603f20a98703a",
    "region": "South Asia",
    "source": "The Hindu",
@@ -2366,6 +3402,30 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2027-01-02T08:24:08+00:00"
+  },
+  {
+   "id": "e4e8739a7b1a4cf9",
+   "region": "Europe",
+   "source": "Kyiv Independent",
+   "title": "US, Israel strike Iran as Tehran retaliates, reigniting Middle East war",
+   "link": "https://kyivindependent.com/trump-announces-new-us-strikes-on-iran-threatens-to-destroy-energy-infrastructure/",
+   "published": "Fri, 01 Jan 2027 23:20:00 GMT",
+   "ts": "2027-01-01T23:20:00+00:00",
+   "matched": [
+    "civilian casualties"
+   ],
+   "themes": [
+    "Humanitarian & social"
+   ],
+   "high": false,
+   "countries": [
+    "United States",
+    "Iran",
+    "Israel"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
   },
   {
    "id": "d18ad333c97aba6c",
@@ -3618,6 +4678,29 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2027-01-01T12:35:35+00:00"
+  },
+  {
+   "id": "c9ee95ff45b1cf56",
+   "region": "Central Asia",
+   "source": "Times of Central Asia",
+   "title": "What Did Central Asia Gain From Its Higher Profile in 2026?",
+   "link": "https://timesca.com/what-did-central-asia-gain-from-its-higher-profile-in-2026/",
+   "published": "Fri, 01 Jan 2027 10:18:57 +0000",
+   "ts": "2027-01-01T10:18:57+00:00",
+   "matched": [
+    "peace talks"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Azerbaijan",
+    "Kazakhstan"
+   ],
+   "seas": [],
+   "focus": false,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
   },
   {
    "id": "623e685f0f26c3cb",
@@ -20817,6 +21900,28 @@
    "fetched_at": "2026-12-27T16:54:30+00:00"
   },
   {
+   "id": "3ecfe0b6d210ea49",
+   "region": "South Asia",
+   "source": "TOLOnews",
+   "title": "47 Years On: The Lasting Impact of Soviet Invasion of Afghanistan - TOLOnews",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9LTVpFbjlVd0tzNWNWNlhxR3lrVHIzRVZTN1JZeXMtenB3RnRsTkZMTXVJLUdiNWdjM2VGM1RuakU0eFhheldF?oc=5",
+   "published": "Sun, 27 Dec 2026 13:36:28 GMT",
+   "ts": "2026-12-27T13:36:28+00:00",
+   "matched": [
+    "invasion"
+   ],
+   "themes": [
+    "Security & conflict"
+   ],
+   "high": false,
+   "countries": [
+    "Afghanistan"
+   ],
+   "seas": [],
+   "focus": true,
+   "fetched_at": "2027-01-02T15:44:09+00:00"
+  },
+  {
    "id": "4a435b914846c81e",
    "region": "MENA",
    "source": "Middle East Eye",
@@ -22488,1105 +23593,6 @@
    "seas": [],
    "focus": true,
    "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "545f97e1befff534",
-   "region": "Sub-Saharan Africa",
-   "source": "MyJoyOnline",
-   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "link": "https://www.myjoyonline.com/hezbollah-protests-hit-airport-again-after-christmas-pause-in-beirut/",
-   "published": "Sat, 26 Dec 2026 22:17:00 +0000",
-   "ts": "2026-12-26T22:17:00+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-27T02:47:48+00:00"
-  },
-  {
-   "id": "7338faf6322327e1",
-   "region": "Central America",
-   "source": "Breaking Belize News",
-   "title": "Five days on, still no full report on the Belize Bank cyberattack",
-   "link": "https://www.breakingbelizenews.com/2026/12/26/belize-bank-cyberattack-report/",
-   "published": "Sat, 26 Dec 2026 22:12:52 +0000",
-   "ts": "2026-12-26T22:12:52+00:00",
-   "matched": [
-    "cyberattack"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-27T02:47:48+00:00"
-  },
-  {
-   "id": "e31d59641e03b1ba",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
-   "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
-   "published": "Sat, 26 Dec 2026 21:51:28 GMT",
-   "ts": "2026-12-26T21:51:28+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Israel",
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "c94735e7761ef99d",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Israel’s new PM warns against incitement as anti-government protest turns violent",
-   "link": "https://www.scmp.com/news/world/middle-east/article/3379422/israels-new-pm-warns-against-incitement-anti-government-protest-turns-violent",
-   "published": "Sat, 26 Dec 2026 21:43:38 +0000",
-   "ts": "2026-12-26T21:43:38+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "c6caf96f59b1a341",
-   "region": "Global",
-   "source": "BBC World",
-   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "published": "Sat, 26 Dec 2026 21:38:10 GMT",
-   "ts": "2026-12-26T21:38:10+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "c26a277afc0d3441",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Poland and Finland report new Russian military airspace violations",
-   "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-   "published": "Sat, 26 Dec 2026 21:25:48 +0000",
-   "ts": "2026-12-26T21:25:48+00:00",
-   "matched": [
-    "airspace violation"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Finland",
-    "Russia",
-    "Poland"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "7784cd4d137bd583",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-   "link": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
-   "published": "Sat, 26 Dec 2026 21:11:33 GMT",
-   "ts": "2026-12-26T21:11:33+00:00",
-   "matched": [
-    "ceasefire"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "91492ed3c6b59174",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "Israel says it struck a Hezbollah official in the first attack near Lebanon's capital in months",
-   "link": "https://www.pbs.org/newshour/world/israel-says-it-struck-a-hezbollah-official-in-the-first-attack-near-lebanons-capital-in-months",
-   "published": "Sat, 26 Dec 2026 16:09:18 -0500",
-   "ts": "2026-12-26T21:09:18+00:00",
-   "matched": [
-    "power struggle"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon",
-    "Israel"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "bcb3794843eb153f",
-   "region": "Australia & NZ",
-   "source": "ABC News Australia",
-   "title": "Bunnings facial recognition rollout on track despite data breaches",
-   "link": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
-   "published": "Sat, 26 Dec 2026 21:02:18 +0000",
-   "ts": "2026-12-26T21:02:18+00:00",
-   "matched": [
-    "data breach"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "afbd9f3421243928",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Beirut airport suspends Sunday morning flights as Hezbollah supporters blockade roads",
-   "link": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade",
-   "published": "2026-12-26T15:30:23-0500",
-   "ts": "2026-12-26T20:30:23+00:00",
-   "matched": [
-    "mass protests",
-    "blockade"
-   ],
-   "themes": [
-    "Political",
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "7c6a852d07271c49",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Houthi missile debris kills 2 in Saudi capital",
-   "link": "https://www.al-monitor.com/originals/2026/12/houthi-missile-debris-kills-2-saudi-capital",
-   "published": "2026-12-26T15:30:23-0500",
-   "ts": "2026-12-26T20:30:23+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen",
-    "Saudi Arabia"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "5b003102de3bf6c4",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Hezbollah supporters to suspend Beirut airport road blockade",
-   "link": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-suspend-beirut-airport-road-blockade",
-   "published": "2026-12-26T15:30:23-0500",
-   "ts": "2026-12-26T20:30:23+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-27T10:02:55+00:00"
-  },
-  {
-   "id": "20c6e6ff2ed25b05",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Iran urges dialogue to end deadlock between Iraqi government and Kataeb Hezbollah",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
-   "published": "Sat, 26 Dec 2026 20:26:30 +0000",
-   "ts": "2026-12-26T20:26:30+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Lebanon",
-    "Iraq",
-    "Iran"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "5d01e67d8c073424",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-   "link": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-   "published": "Sat, 26 Dec 2026 19:35:39 GMT",
-   "ts": "2026-12-26T19:35:39+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T23:33:26+00:00"
-  },
-  {
-   "id": "9273d3427687463b",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "2 women killed, 24 injured in Riyadh by debris from intercepted Houthi missile",
-   "link": "https://www.dawn.com/news/2053952/2-women-killed-24-injured-in-riyadh-by-debris-from-intercepted-houthi-missile",
-   "published": "Sun, 27 Dec 2026 00:29:58 +0500",
-   "ts": "2026-12-26T19:29:58+00:00",
-   "matched": [
-    "civil war",
-    "defence pact",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Weapons & nuclear",
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "7bc9b3279b47368b",
-   "region": "South Asia",
-   "source": "Hindustan Times",
-   "title": "Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests",
-   "link": "https://www.hindustantimes.com/world-news/hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-anti-govt-protests-101798312816090.html",
-   "published": "Sun, 27 Dec 2026 00:50:15 +0530",
-   "ts": "2026-12-26T19:20:15+00:00",
-   "matched": [
-    "blockade"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "87a85563c61d8931",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-   "link": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
-   "published": "Sat, 26 Dec 2026 14:14:07 -0500",
-   "ts": "2026-12-26T19:14:07+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "8c25958ea3fa972b",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Can the US block China’s access to AI chips?",
-   "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "published": "Sat, 26 Dec 2026 19:04:00 +0000",
-   "ts": "2026-12-26T19:04:00+00:00",
-   "matched": [
-    "export controls"
-   ],
-   "themes": [
-    "Trade, energy & supply chain"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "China"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "725b982db46e7b01",
-   "region": "Global",
-   "source": "DW",
-   "title": "Mada Masr case puts press freedom on trial in Egypt",
-   "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Sat, 26 Dec 2026 18:59:00 GMT",
-   "ts": "2026-12-26T18:59:00+00:00",
-   "matched": [
-    "media censorship"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [
-    "Egypt"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "fb0760f7edf38aa4",
-   "region": "Southeast Asia",
-   "source": "CNA",
-   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-   "link": "https://www.channelnewsasia.com/world/two-women-killed-riyadh-houthi-missile-6737761",
-   "published": "Sun, 27 Dec 2026 02:17:35 +0800",
-   "ts": "2026-12-26T18:17:35+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "a70110a1326c80bf",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Syria recovers bodies from mass grave in Aleppo",
-   "link": "https://www.newarab.com/news/syria-recovers-bodies-mass-grave-aleppo",
-   "published": "Sat, 26 Dec 2026 17:55:21 +0000",
-   "ts": "2026-12-26T17:55:21+00:00",
-   "matched": [
-    "mass grave"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": true,
-   "countries": [
-    "Syria"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "86c9b1da4e3dea58",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
-   "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
-   "published": "Sat, 26 Dec 2026 17:54:47 +0000",
-   "ts": "2026-12-26T17:54:47+00:00",
-   "matched": [
-    "humanitarian crisis"
-   ],
-   "themes": [
-    "Humanitarian & social"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "7a9d08047e682047",
-   "region": "MENA",
-   "source": "Al-Monitor",
-   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
-   "link": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
-   "published": "2026-12-26T12:46:30-0500",
-   "ts": "2026-12-26T17:46:30+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "59055514c6002e92",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Seven Killed, 60 Wounded in Houthi Drone Strike on School in Yemen’s Taiz, Govt Says",
-   "link": "https://english.aawsat.com/node/5357172",
-   "published": "Sat, 26 Dec 2026 17:35:09 +0000",
-   "ts": "2026-12-26T17:35:09+00:00",
-   "matched": [
-    "drone strike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "1253a9168bbcb316",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Two killed in Riyadh by shrapnel from intercepted Houthi missile",
-   "link": "https://www.newarab.com/news/two-killed-riyadh-shrapnel-intercepted-houthi-missile",
-   "published": "Sat, 26 Dec 2026 17:16:46 +0000",
-   "ts": "2026-12-26T17:16:46+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "ecf2917232e8bb2a",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Houthi Siege on Taiz Tops Yemeni Diplomatic Efforts",
-   "link": "https://english.aawsat.com/node/5357167",
-   "published": "Sat, 26 Dec 2026 17:15:21 +0000",
-   "ts": "2026-12-26T17:15:21+00:00",
-   "matched": [
-    "siege",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "d1e143f3cc9cdcb9",
-   "region": "Global",
-   "source": "France 24",
-   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-   "published": "Sat, 26 Dec 2026 16:58:49 GMT",
-   "ts": "2026-12-26T16:58:49+00:00",
-   "matched": [
-    "ceasefire",
-    "ballistic missile"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Weapons & nuclear"
-   ],
-   "high": true,
-   "countries": [
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "84840bebecd1acdf",
-   "region": "Global",
-   "source": "Al Jazeera",
-   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
-   "published": "Sat, 26 Dec 2026 16:55:29 +0000",
-   "ts": "2026-12-26T16:55:29+00:00",
-   "matched": [
-    "Strait of Hormuz",
-    "naval mine"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Iran"
-   ],
-   "seas": [
-    "Strait of Hormuz"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "edbe494dba3c3443",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz",
-   "link": "https://www.newarab.com/news/seven-killed-60-wounded-houthi-drone-strike-school-yemens-taiz",
-   "published": "Sat, 26 Dec 2026 16:51:55 +0000",
-   "ts": "2026-12-26T16:51:55+00:00",
-   "matched": [
-    "drone strike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "491407faa66c7c9e",
-   "region": "North America",
-   "source": "PBS NewsHour",
-   "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
-   "link": "https://www.pbs.org/newshour/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-u-s-fuel-deal-unresolved",
-   "published": "Sat, 26 Dec 2026 11:27:07 -0500",
-   "ts": "2026-12-26T16:27:07+00:00",
-   "matched": [
-    "uranium enrichment"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "South Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "b548e10f6f860923",
-   "region": "Global",
-   "source": "The Guardian",
-   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
-   "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-   "published": "Sat, 26 Dec 2026 16:23:08 GMT",
-   "ts": "2026-12-26T16:23:08+00:00",
-   "matched": [
-    "drone strike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "c38c3601cd9bb5eb",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Coalition: Action Taken Against 4 Vessels Smuggling Vital Resources to Ras Isa Port for Houthis",
-   "link": "https://english.aawsat.com/node/5357154",
-   "published": "Sat, 26 Dec 2026 16:21:44 +0000",
-   "ts": "2026-12-26T16:21:44+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "f2ffb08d2f50013f",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "The Mississippi and the Indus: What two rivers can teach us about cooperation",
-   "link": "https://www.dawn.com/news/2053936/the-mississippi-and-the-indus-what-two-rivers-can-teach-us-about-cooperation",
-   "published": "Sat, 26 Dec 2026 21:20:09 +0500",
-   "ts": "2026-12-26T16:20:09+00:00",
-   "matched": [
-    "water-sharing dispute"
-   ],
-   "themes": [
-    "Diplomatic & legal"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "adaa2cca63c6415e",
-   "region": "MENA",
-   "source": "Asharq Al-Awsat",
-   "title": "Civil Defense: 2 Women Killed, 24 Injured by Debris from Intercepted Houthi Missile in Riyadh",
-   "link": "https://english.aawsat.com/node/5357151",
-   "published": "Sat, 26 Dec 2026 16:15:58 +0000",
-   "ts": "2026-12-26T16:15:58+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Saudi Arabia",
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "5de2ef813595967a",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
-   "link": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave",
-   "published": "Sat, 26 Dec 2026 16:09:07 +0000",
-   "ts": "2026-12-26T16:09:07+00:00",
-   "matched": [
-    "drone strike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "United States",
-    "Lebanon",
-    "Iraq"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "aa2bc1d883245481",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "Deepest-draft vessel in Karachi Port's history berths at South Asia Pakistan Terminal",
-   "link": "https://www.dawn.com/news/2053913/deepest-draft-vessel-in-karachi-ports-history-berths-at-south-asia-pakistan-terminal",
-   "published": "Sat, 26 Dec 2026 21:02:58 +0500",
-   "ts": "2026-12-26T16:02:58+00:00",
-   "matched": [
-    "Strait of Hormuz"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Pakistan"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "adb9fca2a35325eb",
-   "region": "North America",
-   "source": "Global News Canada",
-   "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
-   "link": "https://globalnews.ca/news/12207240/russia-ukraine-christmas-truce-ends/",
-   "published": "Sat, 26 Dec 2026 15:58:34 +0000",
-   "ts": "2026-12-26T15:58:34+00:00",
-   "matched": [
-    "truce"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Russia",
-    "Ukraine"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "2db56974360e2413",
-   "region": "MENA",
-   "source": "The New Arab",
-   "title": "Hezbollah blocks Beirut airport road, disrupts traveller access",
-   "link": "https://www.newarab.com/news/hezbollah-blocks-beirut-airport-road-disrupts-traveller-access",
-   "published": "Sat, 26 Dec 2026 15:56:00 +0000",
-   "ts": "2026-12-26T15:56:00+00:00",
-   "matched": [
-    "mass protests"
-   ],
-   "themes": [
-    "Political"
-   ],
-   "high": false,
-   "countries": [
-    "Lebanon"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T19:38:53+00:00"
-  },
-  {
-   "id": "7589d65b9327eb99",
-   "region": "Global",
-   "source": "DW",
-   "title": "Fact check: Did you fall for these viral fakes in 2026?",
-   "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-all-1573-xml-mrss",
-   "published": "Sat, 26 Dec 2026 15:50:00 GMT",
-   "ts": "2026-12-26T15:50:00+00:00",
-   "matched": [
-    "election interference"
-   ],
-   "themes": [
-    "Cyber & information"
-   ],
-   "high": false,
-   "countries": [],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "11f40b277ada7325",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces",
-   "published": "Sat, 26 Dec 2026 15:41:51 +0000",
-   "ts": "2026-12-26T15:41:51+00:00",
-   "matched": [
-    "Houthi"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "d81d6dea764cad20",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "South Korean begins work on nuclear submarine, seeks fuel from U.S.",
-   "link": "https://www.thehindu.com/news/international/south-korean-begins-work-on-nuclear-submarine-seeks-fuel-from-us/article71859818.ece",
-   "published": "Sat, 26 Dec 2026 21:02:40 +0530",
-   "ts": "2026-12-26T15:32:40+00:00",
-   "matched": [
-    "uranium enrichment"
-   ],
-   "themes": [
-    "Weapons & nuclear"
-   ],
-   "high": false,
-   "countries": [
-    "United States",
-    "South Korea"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "88c1a6937e026f91",
-   "region": "East Asia",
-   "source": "SCMP Asia",
-   "title": "Houthi drone strike on Yemen school kills 7, wounds 60",
-   "link": "https://www.scmp.com/news/world/middle-east/article/3379414/houthi-drone-strike-yemen-school-kills-7-wounds-60",
-   "published": "Sat, 26 Dec 2026 15:32:26 +0000",
-   "ts": "2026-12-26T15:32:26+00:00",
-   "matched": [
-    "drone strike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "09fcc06bb7feacb8",
-   "region": "South America",
-   "source": "Rio Times",
-   "title": "Suez Canal Lifts Toll Surcharges From March",
-   "link": "https://www.riotimesonline.com/egypt-suez-canal-toll-surcharges-rise-march-2027/",
-   "published": "Sat, 26 Dec 2026 15:21:38 +0000",
-   "ts": "2026-12-26T15:21:38+00:00",
-   "matched": [
-    "Suez Canal"
-   ],
-   "themes": [
-    "Maritime & chokepoints"
-   ],
-   "high": false,
-   "countries": [
-    "Egypt"
-   ],
-   "seas": [
-    "Suez Canal"
-   ],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "d4e7b26f9fa490f9",
-   "region": "South Asia",
-   "source": "Dawn",
-   "title": "PTI accuses India of fomenting terrorism in Pakistan, calls on govt to bring terror groups to justice",
-   "link": "https://www.dawn.com/news/2053937/pti-accuses-india-of-fomenting-terrorism-in-pakistan-calls-on-govt-to-bring-terror-groups-to-justice",
-   "published": "Sat, 26 Dec 2026 20:19:23 +0500",
-   "ts": "2026-12-26T15:19:23+00:00",
-   "matched": [
-    "terror attack"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Pakistan",
-    "India"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "38b6156b2941166b",
-   "region": "South Asia",
-   "source": "Kathmandu Post",
-   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen’s Taiz, government says",
-   "link": "https://kathmandupost.com/world/2026/12/26/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemen-s-taiz-government-says",
-   "published": "",
-   "ts": "2026-12-26T15:12:08+00:00",
-   "matched": [
-    "drone strike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:12:08+00:00"
-  },
-  {
-   "id": "c146531ac1baa6b5",
-   "region": "South Asia",
-   "source": "The Hindu",
-   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-   "link": "https://www.thehindu.com/news/international/seven-killed-60-wounded-in-houthi-drone-strike-on-school-in-yemens-taiz-government-says/article71859599.ece",
-   "published": "Sat, 26 Dec 2026 20:42:00 +0530",
-   "ts": "2026-12-26T15:12:00+00:00",
-   "matched": [
-    "drone strike",
-    "Houthi"
-   ],
-   "themes": [
-    "Security & conflict",
-    "Maritime & chokepoints"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:56:09+00:00"
-  },
-  {
-   "id": "9988fab6abfef89c",
-   "region": "Europe",
-   "source": "Kyiv Independent",
-   "title": "Finland investigates suspected Russian airspace violation on Christmas evening, minister says",
-   "link": "https://kyivindependent.com/finland-investigates-suspected-russian-airspace-violation-on-christmas-evening-minister-says/",
-   "published": "Sat, 26 Dec 2026 15:01:42 GMT",
-   "ts": "2026-12-26T15:01:42+00:00",
-   "matched": [
-    "airspace violation"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": false,
-   "countries": [
-    "Finland",
-    "Russia"
-   ],
-   "seas": [],
-   "focus": false,
-   "fetched_at": "2026-12-26T15:12:08+00:00"
-  },
-  {
-   "id": "de880498f8148150",
-   "region": "MENA",
-   "source": "Middle East Eye",
-   "title": "One killed and 16 injured in air strike on Sanaa",
-   "link": "https://www.middleeasteye.net/live-blog/live-blog-update/one-killed-and-16-injured-air-strike-sanaa",
-   "published": "Sat, 26 Dec 2026 14:16:34 +0000",
-   "ts": "2026-12-26T14:16:34+00:00",
-   "matched": [
-    "airstrike"
-   ],
-   "themes": [
-    "Security & conflict"
-   ],
-   "high": true,
-   "countries": [
-    "Yemen"
-   ],
-   "seas": [],
-   "focus": true,
-   "fetched_at": "2026-12-26T15:12:08+00:00"
   }
  ]
 }
